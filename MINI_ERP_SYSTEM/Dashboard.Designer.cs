@@ -29,9 +29,9 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Dashboard));
-            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea2 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
-            System.Windows.Forms.DataVisualization.Charting.Legend legend2 = new System.Windows.Forms.DataVisualization.Charting.Legend();
-            System.Windows.Forms.DataVisualization.Charting.Series series2 = new System.Windows.Forms.DataVisualization.Charting.Series();
+            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea1 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
+            System.Windows.Forms.DataVisualization.Charting.Legend legend1 = new System.Windows.Forms.DataVisualization.Charting.Legend();
+            System.Windows.Forms.DataVisualization.Charting.Series series1 = new System.Windows.Forms.DataVisualization.Charting.Series();
             pnlSide = new Panel();
             picLogo = new PictureBox();
             flowNavigation = new FlowLayoutPanel();
@@ -39,6 +39,11 @@
             btnDashboard = new Button();
             lblManagement = new Label();
             btnHR = new Button();
+            pnlHrSubMenu = new Panel();
+            btnPayroll = new Button();
+            btnAttendance = new Button();
+            btnDepartment = new Button();
+            btnEmployee = new Button();
             btnCustomers = new Button();
             btnSuppliers = new Button();
             btnPurchasing = new Button();
@@ -52,7 +57,12 @@
             btnLogout = new Button();
             pnltop = new Panel();
             pnlContent = new Panel();
+            pnlQuickActions = new Panel();
+            lblQuickActionsTitle = new Label();
+            pnlRecentOrders = new Panel();
+            lblRecentOrdersTitle = new Label();
             panelproduction = new Panel();
+            chartProduction = new System.Windows.Forms.DataVisualization.Charting.Chart();
             lblProductionTitle = new Label();
             flpSummaryCards = new FlowLayoutPanel();
             pnlEmployeeCard = new Panel();
@@ -99,17 +109,16 @@
             label1 = new Label();
             lblWelcome = new Label();
             backgroundWorker1 = new System.ComponentModel.BackgroundWorker();
-            chartProduction = new System.Windows.Forms.DataVisualization.Charting.Chart();
-            pnlRecentOrders = new Panel();
-            lblRecentOrdersTitle = new Label();
-            pnlQuickActions = new Panel();
-            lblQuickActionsTitle = new Label();
             pnlSide.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)picLogo).BeginInit();
             flowNavigation.SuspendLayout();
+            pnlHrSubMenu.SuspendLayout();
             pnlFooter.SuspendLayout();
             pnlContent.SuspendLayout();
+            pnlQuickActions.SuspendLayout();
+            pnlRecentOrders.SuspendLayout();
             panelproduction.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)chartProduction).BeginInit();
             flpSummaryCards.SuspendLayout();
             pnlEmployeeCard.SuspendLayout();
             panel1.SuspendLayout();
@@ -128,9 +137,6 @@
             panel13.SuspendLayout();
             panel14.SuspendLayout();
             pnlHeader.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)chartProduction).BeginInit();
-            pnlRecentOrders.SuspendLayout();
-            pnlQuickActions.SuspendLayout();
             SuspendLayout();
             // 
             // pnlSide
@@ -165,6 +171,7 @@
             flowNavigation.Controls.Add(btnDashboard);
             flowNavigation.Controls.Add(lblManagement);
             flowNavigation.Controls.Add(btnHR);
+            flowNavigation.Controls.Add(pnlHrSubMenu);
             flowNavigation.Controls.Add(btnCustomers);
             flowNavigation.Controls.Add(btnSuppliers);
             flowNavigation.Controls.Add(btnPurchasing);
@@ -250,6 +257,102 @@
             btnHR.TextAlign = ContentAlignment.MiddleLeft;
             btnHR.TextImageRelation = TextImageRelation.ImageBeforeText;
             btnHR.UseVisualStyleBackColor = false;
+            btnHR.Click += btnHR_Click;
+            // 
+            // pnlHrSubMenu
+            // 
+            pnlHrSubMenu.Controls.Add(btnPayroll);
+            pnlHrSubMenu.Controls.Add(btnAttendance);
+            pnlHrSubMenu.Controls.Add(btnDepartment);
+            pnlHrSubMenu.Controls.Add(btnEmployee);
+            pnlHrSubMenu.Location = new Point(8, 180);
+            pnlHrSubMenu.Name = "pnlHrSubMenu";
+            pnlHrSubMenu.Size = new Size(178, 187);
+            pnlHrSubMenu.TabIndex = 1;
+            pnlHrSubMenu.Visible = false;
+            pnlHrSubMenu.Paint += pnlHrSubMenu_Paint;
+            // 
+            // btnPayroll
+            // 
+            btnPayroll.BackColor = Color.FromArgb(16, 44, 41);
+            btnPayroll.Cursor = Cursors.Hand;
+            btnPayroll.FlatAppearance.BorderSize = 0;
+            btnPayroll.FlatAppearance.MouseOverBackColor = Color.FromArgb(25, 70, 61);
+            btnPayroll.FlatStyle = FlatStyle.Flat;
+            btnPayroll.Font = new Font("Segoe UI", 8.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnPayroll.ForeColor = Color.FromArgb(220, 232, 227);
+            btnPayroll.ImageAlign = ContentAlignment.MiddleLeft;
+            btnPayroll.Location = new Point(-6, 131);
+            btnPayroll.Name = "btnPayroll";
+            btnPayroll.Padding = new Padding(12, 0, 0, 0);
+            btnPayroll.Size = new Size(193, 44);
+            btnPayroll.TabIndex = 5;
+            btnPayroll.Text = "Payroll";
+            btnPayroll.TextAlign = ContentAlignment.MiddleLeft;
+            btnPayroll.TextImageRelation = TextImageRelation.ImageBeforeText;
+            btnPayroll.UseVisualStyleBackColor = false;
+            // 
+            // btnAttendance
+            // 
+            btnAttendance.BackColor = Color.FromArgb(16, 44, 41);
+            btnAttendance.Cursor = Cursors.Hand;
+            btnAttendance.FlatAppearance.BorderSize = 0;
+            btnAttendance.FlatAppearance.MouseOverBackColor = Color.FromArgb(25, 70, 61);
+            btnAttendance.FlatStyle = FlatStyle.Flat;
+            btnAttendance.Font = new Font("Segoe UI", 8.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnAttendance.ForeColor = Color.FromArgb(220, 232, 227);
+            btnAttendance.ImageAlign = ContentAlignment.MiddleLeft;
+            btnAttendance.Location = new Point(-8, 93);
+            btnAttendance.Name = "btnAttendance";
+            btnAttendance.Padding = new Padding(12, 0, 0, 0);
+            btnAttendance.Size = new Size(193, 44);
+            btnAttendance.TabIndex = 4;
+            btnAttendance.Text = "Attendance";
+            btnAttendance.TextAlign = ContentAlignment.MiddleLeft;
+            btnAttendance.TextImageRelation = TextImageRelation.ImageBeforeText;
+            btnAttendance.UseVisualStyleBackColor = false;
+            btnAttendance.Click += button2_Click;
+            // 
+            // btnDepartment
+            // 
+            btnDepartment.BackColor = Color.FromArgb(16, 44, 41);
+            btnDepartment.Cursor = Cursors.Hand;
+            btnDepartment.FlatAppearance.BorderSize = 0;
+            btnDepartment.FlatAppearance.MouseOverBackColor = Color.FromArgb(25, 70, 61);
+            btnDepartment.FlatStyle = FlatStyle.Flat;
+            btnDepartment.Font = new Font("Segoe UI", 8.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnDepartment.ForeColor = Color.FromArgb(220, 232, 227);
+            btnDepartment.ImageAlign = ContentAlignment.MiddleLeft;
+            btnDepartment.Location = new Point(-7, 46);
+            btnDepartment.Name = "btnDepartment";
+            btnDepartment.Padding = new Padding(12, 0, 0, 0);
+            btnDepartment.Size = new Size(193, 44);
+            btnDepartment.TabIndex = 3;
+            btnDepartment.Text = "Department";
+            btnDepartment.TextAlign = ContentAlignment.MiddleLeft;
+            btnDepartment.TextImageRelation = TextImageRelation.ImageBeforeText;
+            btnDepartment.UseVisualStyleBackColor = false;
+            // 
+            // btnEmployee
+            // 
+            btnEmployee.BackColor = Color.FromArgb(16, 44, 41);
+            btnEmployee.Cursor = Cursors.Hand;
+            btnEmployee.FlatAppearance.BorderSize = 0;
+            btnEmployee.FlatAppearance.MouseOverBackColor = Color.FromArgb(25, 70, 61);
+            btnEmployee.FlatStyle = FlatStyle.Flat;
+            btnEmployee.Font = new Font("Segoe UI", 8.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnEmployee.ForeColor = Color.FromArgb(220, 232, 227);
+            btnEmployee.ImageAlign = ContentAlignment.MiddleLeft;
+            btnEmployee.Location = new Point(-6, 4);
+            btnEmployee.Name = "btnEmployee";
+            btnEmployee.Padding = new Padding(12, 0, 0, 0);
+            btnEmployee.Size = new Size(193, 44);
+            btnEmployee.TabIndex = 2;
+            btnEmployee.Text = "Employee";
+            btnEmployee.TextAlign = ContentAlignment.MiddleLeft;
+            btnEmployee.TextImageRelation = TextImageRelation.ImageBeforeText;
+            btnEmployee.UseVisualStyleBackColor = false;
+            btnEmployee.Click += btnEmployee_Click;
             // 
             // btnCustomers
             // 
@@ -261,7 +364,7 @@
             btnCustomers.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnCustomers.ForeColor = Color.FromArgb(220, 232, 227);
             btnCustomers.ImageAlign = ContentAlignment.MiddleLeft;
-            btnCustomers.Location = new Point(8, 180);
+            btnCustomers.Location = new Point(8, 373);
             btnCustomers.Name = "btnCustomers";
             btnCustomers.Padding = new Padding(12, 0, 0, 0);
             btnCustomers.Size = new Size(193, 44);
@@ -281,7 +384,7 @@
             btnSuppliers.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnSuppliers.ForeColor = Color.FromArgb(220, 232, 227);
             btnSuppliers.ImageAlign = ContentAlignment.MiddleLeft;
-            btnSuppliers.Location = new Point(8, 230);
+            btnSuppliers.Location = new Point(8, 423);
             btnSuppliers.Name = "btnSuppliers";
             btnSuppliers.Padding = new Padding(12, 0, 0, 0);
             btnSuppliers.Size = new Size(193, 44);
@@ -301,7 +404,7 @@
             btnPurchasing.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnPurchasing.ForeColor = Color.FromArgb(220, 232, 227);
             btnPurchasing.ImageAlign = ContentAlignment.MiddleLeft;
-            btnPurchasing.Location = new Point(8, 280);
+            btnPurchasing.Location = new Point(8, 473);
             btnPurchasing.Name = "btnPurchasing";
             btnPurchasing.Padding = new Padding(12, 0, 0, 0);
             btnPurchasing.Size = new Size(193, 44);
@@ -321,7 +424,7 @@
             btnOrders.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnOrders.ForeColor = Color.FromArgb(220, 232, 227);
             btnOrders.ImageAlign = ContentAlignment.MiddleLeft;
-            btnOrders.Location = new Point(8, 330);
+            btnOrders.Location = new Point(8, 523);
             btnOrders.Name = "btnOrders";
             btnOrders.Padding = new Padding(12, 0, 0, 0);
             btnOrders.Size = new Size(193, 44);
@@ -341,7 +444,7 @@
             btnProduction.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnProduction.ForeColor = Color.FromArgb(220, 232, 227);
             btnProduction.ImageAlign = ContentAlignment.MiddleLeft;
-            btnProduction.Location = new Point(8, 380);
+            btnProduction.Location = new Point(8, 573);
             btnProduction.Name = "btnProduction";
             btnProduction.Padding = new Padding(12, 0, 0, 0);
             btnProduction.Size = new Size(193, 44);
@@ -361,7 +464,7 @@
             btnInventory.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnInventory.ForeColor = Color.FromArgb(220, 232, 227);
             btnInventory.ImageAlign = ContentAlignment.MiddleLeft;
-            btnInventory.Location = new Point(8, 430);
+            btnInventory.Location = new Point(8, 623);
             btnInventory.Name = "btnInventory";
             btnInventory.Padding = new Padding(12, 0, 0, 0);
             btnInventory.Size = new Size(193, 44);
@@ -376,7 +479,7 @@
             lblSystem.BackColor = Color.Transparent;
             lblSystem.Font = new Font("Segoe UI", 8.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblSystem.ForeColor = Color.FromArgb(130, 156, 146);
-            lblSystem.Location = new Point(10, 485);
+            lblSystem.Location = new Point(10, 678);
             lblSystem.Margin = new Padding(5, 8, 0, 2);
             lblSystem.Name = "lblSystem";
             lblSystem.Size = new Size(100, 23);
@@ -394,7 +497,7 @@
             btnReports.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnReports.ForeColor = Color.FromArgb(220, 232, 227);
             btnReports.ImageAlign = ContentAlignment.MiddleLeft;
-            btnReports.Location = new Point(8, 513);
+            btnReports.Location = new Point(8, 706);
             btnReports.Name = "btnReports";
             btnReports.Padding = new Padding(12, 0, 0, 0);
             btnReports.Size = new Size(193, 44);
@@ -414,7 +517,7 @@
             btnSettings.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnSettings.ForeColor = Color.FromArgb(220, 232, 227);
             btnSettings.ImageAlign = ContentAlignment.MiddleLeft;
-            btnSettings.Location = new Point(8, 563);
+            btnSettings.Location = new Point(8, 756);
             btnSettings.Name = "btnSettings";
             btnSettings.Padding = new Padding(12, 0, 0, 0);
             btnSettings.Size = new Size(193, 44);
@@ -428,7 +531,7 @@
             // 
             pnlFooter.Controls.Add(btnLogout);
             pnlFooter.Dock = DockStyle.Bottom;
-            pnlFooter.Location = new Point(8, 613);
+            pnlFooter.Location = new Point(8, 806);
             pnlFooter.Name = "pnlFooter";
             pnlFooter.Size = new Size(214, 137);
             pnlFooter.TabIndex = 10;
@@ -475,6 +578,46 @@
             pnlContent.Size = new Size(1223, 779);
             pnlContent.TabIndex = 1;
             // 
+            // pnlQuickActions
+            // 
+            pnlQuickActions.BackColor = Color.FromArgb(16, 37, 40);
+            pnlQuickActions.BorderStyle = BorderStyle.FixedSingle;
+            pnlQuickActions.Controls.Add(lblQuickActionsTitle);
+            pnlQuickActions.Location = new Point(771, 525);
+            pnlQuickActions.Name = "pnlQuickActions";
+            pnlQuickActions.Size = new Size(435, 230);
+            pnlQuickActions.TabIndex = 4;
+            // 
+            // lblQuickActionsTitle
+            // 
+            lblQuickActionsTitle.AutoSize = true;
+            lblQuickActionsTitle.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblQuickActionsTitle.Location = new Point(22, 22);
+            lblQuickActionsTitle.Name = "lblQuickActionsTitle";
+            lblQuickActionsTitle.Size = new Size(167, 21);
+            lblQuickActionsTitle.TabIndex = 1;
+            lblQuickActionsTitle.Text = "Quick Actions & Alerts";
+            // 
+            // pnlRecentOrders
+            // 
+            pnlRecentOrders.BackColor = Color.FromArgb(16, 37, 40);
+            pnlRecentOrders.BorderStyle = BorderStyle.FixedSingle;
+            pnlRecentOrders.Controls.Add(lblRecentOrdersTitle);
+            pnlRecentOrders.Location = new Point(8, 525);
+            pnlRecentOrders.Name = "pnlRecentOrders";
+            pnlRecentOrders.Size = new Size(730, 230);
+            pnlRecentOrders.TabIndex = 3;
+            // 
+            // lblRecentOrdersTitle
+            // 
+            lblRecentOrdersTitle.AutoSize = true;
+            lblRecentOrdersTitle.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblRecentOrdersTitle.Location = new Point(13, 23);
+            lblRecentOrdersTitle.Name = "lblRecentOrdersTitle";
+            lblRecentOrdersTitle.Size = new Size(116, 21);
+            lblRecentOrdersTitle.TabIndex = 0;
+            lblRecentOrdersTitle.Text = "Recent Orders";
+            // 
             // panelproduction
             // 
             panelproduction.BackColor = Color.FromArgb(16, 37, 40);
@@ -485,6 +628,29 @@
             panelproduction.Name = "panelproduction";
             panelproduction.Size = new Size(1200, 220);
             panelproduction.TabIndex = 2;
+            // 
+            // chartProduction
+            // 
+            chartProduction.BackColor = Color.FromArgb(16, 37, 40);
+            chartProduction.BorderlineColor = Color.FromArgb(16, 37, 40);
+            chartProduction.BorderlineWidth = 0;
+            chartArea1.BackColor = Color.FromArgb(16, 37, 40);
+            chartArea1.BorderColor = Color.FromArgb(16, 37, 40);
+            chartArea1.Name = "ChartArea1";
+            chartProduction.ChartAreas.Add(chartArea1);
+            legend1.Name = "Legend1";
+            chartProduction.Legends.Add(legend1);
+            chartProduction.Location = new Point(21, 50);
+            chartProduction.Name = "chartProduction";
+            chartProduction.Palette = System.Windows.Forms.DataVisualization.Charting.ChartColorPalette.None;
+            series1.ChartArea = "ChartArea1";
+            series1.ChartType = System.Windows.Forms.DataVisualization.Charting.SeriesChartType.Spline;
+            series1.Legend = "Legend1";
+            series1.Name = "Series1";
+            series1.YValuesPerPoint = 2;
+            chartProduction.Series.Add(series1);
+            chartProduction.Size = new Size(1150, 150);
+            chartProduction.TabIndex = 4;
             // 
             // lblProductionTitle
             // 
@@ -981,69 +1147,6 @@
             lblWelcome.Text = "Welcome Back, Admin!";
             lblWelcome.UseMnemonic = false;
             // 
-            // chartProduction
-            // 
-            chartProduction.BackColor = Color.FromArgb(16, 37, 40);
-            chartProduction.BorderlineColor = Color.FromArgb(16, 37, 40);
-            chartProduction.BorderlineWidth = 0;
-            chartArea2.BackColor = Color.FromArgb(16, 37, 40);
-            chartArea2.BorderColor = Color.FromArgb(16, 37, 40);
-            chartArea2.Name = "ChartArea1";
-            chartProduction.ChartAreas.Add(chartArea2);
-            legend2.Name = "Legend1";
-            chartProduction.Legends.Add(legend2);
-            chartProduction.Location = new Point(21, 50);
-            chartProduction.Name = "chartProduction";
-            chartProduction.Palette = System.Windows.Forms.DataVisualization.Charting.ChartColorPalette.None;
-            series2.ChartArea = "ChartArea1";
-            series2.ChartType = System.Windows.Forms.DataVisualization.Charting.SeriesChartType.Spline;
-            series2.Legend = "Legend1";
-            series2.Name = "Series1";
-            series2.YValuesPerPoint = 2;
-            chartProduction.Series.Add(series2);
-            chartProduction.Size = new Size(1150, 150);
-            chartProduction.TabIndex = 4;
-            // 
-            // pnlRecentOrders
-            // 
-            pnlRecentOrders.BackColor = Color.FromArgb(16, 37, 40);
-            pnlRecentOrders.BorderStyle = BorderStyle.FixedSingle;
-            pnlRecentOrders.Controls.Add(lblRecentOrdersTitle);
-            pnlRecentOrders.Location = new Point(8, 525);
-            pnlRecentOrders.Name = "pnlRecentOrders";
-            pnlRecentOrders.Size = new Size(730, 230);
-            pnlRecentOrders.TabIndex = 3;
-            // 
-            // lblRecentOrdersTitle
-            // 
-            lblRecentOrdersTitle.AutoSize = true;
-            lblRecentOrdersTitle.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblRecentOrdersTitle.Location = new Point(13, 23);
-            lblRecentOrdersTitle.Name = "lblRecentOrdersTitle";
-            lblRecentOrdersTitle.Size = new Size(116, 21);
-            lblRecentOrdersTitle.TabIndex = 0;
-            lblRecentOrdersTitle.Text = "Recent Orders";
-            // 
-            // pnlQuickActions
-            // 
-            pnlQuickActions.BackColor = Color.FromArgb(16, 37, 40);
-            pnlQuickActions.BorderStyle = BorderStyle.FixedSingle;
-            pnlQuickActions.Controls.Add(lblQuickActionsTitle);
-            pnlQuickActions.Location = new Point(771, 525);
-            pnlQuickActions.Name = "pnlQuickActions";
-            pnlQuickActions.Size = new Size(435, 230);
-            pnlQuickActions.TabIndex = 4;
-            // 
-            // lblQuickActionsTitle
-            // 
-            lblQuickActionsTitle.AutoSize = true;
-            lblQuickActionsTitle.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblQuickActionsTitle.Location = new Point(22, 22);
-            lblQuickActionsTitle.Name = "lblQuickActionsTitle";
-            lblQuickActionsTitle.Size = new Size(167, 21);
-            lblQuickActionsTitle.TabIndex = 1;
-            lblQuickActionsTitle.Text = "Quick Actions & Alerts";
-            // 
             // Dashboard
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -1062,10 +1165,16 @@
             pnlSide.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)picLogo).EndInit();
             flowNavigation.ResumeLayout(false);
+            pnlHrSubMenu.ResumeLayout(false);
             pnlFooter.ResumeLayout(false);
             pnlContent.ResumeLayout(false);
+            pnlQuickActions.ResumeLayout(false);
+            pnlQuickActions.PerformLayout();
+            pnlRecentOrders.ResumeLayout(false);
+            pnlRecentOrders.PerformLayout();
             panelproduction.ResumeLayout(false);
             panelproduction.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)chartProduction).EndInit();
             flpSummaryCards.ResumeLayout(false);
             pnlEmployeeCard.ResumeLayout(false);
             pnlEmployeeCard.PerformLayout();
@@ -1093,11 +1202,6 @@
             panel14.ResumeLayout(false);
             pnlHeader.ResumeLayout(false);
             pnlHeader.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)chartProduction).EndInit();
-            pnlRecentOrders.ResumeLayout(false);
-            pnlRecentOrders.PerformLayout();
-            pnlQuickActions.ResumeLayout(false);
-            pnlQuickActions.PerformLayout();
             ResumeLayout(false);
         }
 
@@ -1177,5 +1281,10 @@
         private Panel pnlRecentOrders;
         private Label lblRecentOrdersTitle;
         private Label lblQuickActionsTitle;
+        private Panel pnlHrSubMenu;
+        private Button btnEmployee;
+        private Button btnAttendance;
+        private Button btnPayroll;
+        private Button btnDepartment;
     }
 }

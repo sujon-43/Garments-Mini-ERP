@@ -19,5 +19,27 @@ namespace MINI_ERP_SYSTEM
         {
 
         }
+
+        private void pnlHrSubMenu_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnHR_Click(object sender, EventArgs e)
+        {
+            pnlHrSubMenu.Visible = !pnlHrSubMenu.Visible;
+        }
+
+        private void btnEmployee_Click(object sender, EventArgs e)
+        {
+            EmployeeControl employee = new EmployeeControl();
+            pnlContent.Controls.Add(employee);
+            employee.Show();
+        }
     }
 }
