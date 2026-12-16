@@ -37,9 +37,9 @@ namespace MINI_ERP_SYSTEM
 
         private void btnEmployee_Click(object sender, EventArgs e)
         {
-            EmployeeControl employee = new EmployeeControl();
-            pnlContent.Controls.Add(employee);
-            employee.Show();
+            AddEmployeeForm employee = new AddEmployeeForm();
+            employee.ShowDialog();
+            
         }
     }
 }

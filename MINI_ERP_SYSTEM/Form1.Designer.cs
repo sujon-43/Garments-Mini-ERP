@@ -34,15 +34,17 @@
             lblUsername = new Label();
             txtUsername = new TextBox();
             lblPassword = new Label();
-            textBox1 = new TextBox();
+            textpass = new TextBox();
             button1 = new Button();
             chkRemember = new CheckBox();
             lnksignup = new LinkLabel();
             lblContinueWith = new Label();
             btnGoogle = new Button();
             picGoogle = new PictureBox();
-            pnllogin = new Panel();
             label2 = new Label();
+            pnllogin = new Panel();
+            lblPasswordError = new Label();
+            lblUsernameError = new Label();
             ((System.ComponentModel.ISupportInitialize)picLogo).BeginInit();
             ((System.ComponentModel.ISupportInitialize)picGoogle).BeginInit();
             pnllogin.SuspendLayout();
@@ -112,14 +114,14 @@
             lblPassword.TabIndex = 8;
             lblPassword.Text = "Password";
             // 
-            // textBox1
+            // textpass
             // 
-            textBox1.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            textBox1.Location = new Point(20, 120);
-            textBox1.Name = "textBox1";
-            textBox1.PlaceholderText = "Enter your password";
-            textBox1.Size = new Size(325, 25);
-            textBox1.TabIndex = 9;
+            textpass.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            textpass.Location = new Point(20, 120);
+            textpass.Name = "textpass";
+            textpass.PlaceholderText = "Enter your password";
+            textpass.Size = new Size(325, 25);
+            textpass.TabIndex = 9;
             // 
             // button1
             // 
@@ -200,24 +202,6 @@
             picGoogle.TabIndex = 6;
             picGoogle.TabStop = false;
             // 
-            // pnllogin
-            // 
-            pnllogin.Controls.Add(label2);
-            pnllogin.Controls.Add(picGoogle);
-            pnllogin.Controls.Add(btnGoogle);
-            pnllogin.Controls.Add(lblContinueWith);
-            pnllogin.Controls.Add(lnksignup);
-            pnllogin.Controls.Add(chkRemember);
-            pnllogin.Controls.Add(button1);
-            pnllogin.Controls.Add(textBox1);
-            pnllogin.Controls.Add(lblPassword);
-            pnllogin.Controls.Add(txtUsername);
-            pnllogin.Controls.Add(lblUsername);
-            pnllogin.Location = new Point(402, 199);
-            pnllogin.Name = "pnllogin";
-            pnllogin.Size = new Size(365, 337);
-            pnllogin.TabIndex = 0;
-            // 
             // label2
             // 
             label2.AutoSize = true;
@@ -227,6 +211,44 @@
             label2.Size = new Size(115, 15);
             label2.TabIndex = 6;
             label2.Text = "Dont have account?";
+            // 
+            // pnllogin
+            // 
+            pnllogin.Controls.Add(lblPasswordError);
+            pnllogin.Controls.Add(lblUsernameError);
+            pnllogin.Controls.Add(label2);
+            pnllogin.Controls.Add(picGoogle);
+            pnllogin.Controls.Add(btnGoogle);
+            pnllogin.Controls.Add(lblContinueWith);
+            pnllogin.Controls.Add(lnksignup);
+            pnllogin.Controls.Add(chkRemember);
+            pnllogin.Controls.Add(button1);
+            pnllogin.Controls.Add(textpass);
+            pnllogin.Controls.Add(lblPassword);
+            pnllogin.Controls.Add(txtUsername);
+            pnllogin.Controls.Add(lblUsername);
+            pnllogin.Location = new Point(402, 199);
+            pnllogin.Name = "pnllogin";
+            pnllogin.Size = new Size(365, 337);
+            pnllogin.TabIndex = 0;
+            // 
+            // lblPasswordError
+            // 
+            lblPasswordError.BackColor = Color.Transparent;
+            lblPasswordError.ForeColor = Color.FromArgb(255, 107, 107);
+            lblPasswordError.Location = new Point(20, 151);
+            lblPasswordError.Name = "lblPasswordError";
+            lblPasswordError.Size = new Size(178, 17);
+            lblPasswordError.TabIndex = 10;
+            // 
+            // lblUsernameError
+            // 
+            lblUsernameError.BackColor = Color.Transparent;
+            lblUsernameError.ForeColor = Color.FromArgb(255, 107, 107);
+            lblUsernameError.Location = new Point(20, 73);
+            lblUsernameError.Name = "lblUsernameError";
+            lblUsernameError.Size = new Size(178, 17);
+            lblUsernameError.TabIndex = 6;
             // 
             // LoginForm
             // 
@@ -259,14 +281,16 @@
         private Label lblUsername;
         private TextBox txtUsername;
         private Label lblPassword;
-        private TextBox textBox1;
+        private TextBox textpass;
         private Button button1;
         private CheckBox chkRemember;
         private LinkLabel lnksignup;
         private Label lblContinueWith;
         private Button btnGoogle;
         private PictureBox picGoogle;
-        private Panel pnllogin;
         private Label label2;
+        private Panel pnllogin;
+        private Label lblPasswordError;
+        private Label lblUsernameError;
     }
 }

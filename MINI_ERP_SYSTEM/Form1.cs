@@ -2,6 +2,7 @@ namespace MINI_ERP_SYSTEM
 {
     public partial class LoginForm : Form
     {
+        private string uname = "Sujon", pass = "1234";
         public LoginForm()
         {
 
@@ -34,10 +35,32 @@ namespace MINI_ERP_SYSTEM
 
         private void button1_Click(object sender, EventArgs e)
         {
-            Dashboard Dashboardlogin = new Dashboard();
-            Dashboardlogin.Show();
+            lblUsernameError.Text = lblPasswordError.Text = "";
+            if (txtUsername.Text =="" && textpass.Text == "")
+            {
+                lblUsernameError.Text = "Please enter your username";
+                lblPasswordError.Text = "please enter your password";
+            }
+            else if(txtUsername.Text=="")
+            {
+                lblUsernameError.Text = "Please enter your username";
+            }
+            else if (textpass.Text == "")
+            {
+                lblPasswordError.Text = "please enter your password";
+            }
 
-            this.Hide();
+            else if (txtUsername.Text == uname && textpass.Text == pass)
+            {
+                Dashboard Dashboardlogin = new Dashboard();
+                Dashboardlogin.Show();
+
+                this.Hide();
+            }
+            else
+            {
+                MessageBox.Show("Invalid username or password");
+            }
         }
     }
 }
