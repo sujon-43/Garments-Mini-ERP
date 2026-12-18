@@ -13,6 +13,7 @@ namespace MINI_ERP_SYSTEM
         public Dashboard()
         {
             InitializeComponent();
+            this.FormClosed += (s, e) => Application.Exit();
         }
 
         private void flowNavigation_Paint(object sender, PaintEventArgs e)
@@ -37,6 +38,7 @@ namespace MINI_ERP_SYSTEM
 
         private void btnEmployee_Click(object sender, EventArgs e)
         {
+<<<<<<< HEAD
             AddEmployeeForm employee = new AddEmployeeForm();
             employee.ShowDialog();
 
@@ -45,6 +47,22 @@ namespace MINI_ERP_SYSTEM
         private void lblManagement_Click(object sender, EventArgs e)
         {
 
+=======
+
+            pnlContent.Controls.Clear();
+            EmployeeControl employee = new EmployeeControl();
+            employee.Dock = DockStyle.Fill;
+            pnlContent.Controls.Add(employee);
+
+        }
+
+        private void btnDepartment_Click(object sender, EventArgs e)
+        {
+            pnlContent.Controls.Clear();
+            DepartmentControl department = new DepartmentControl();
+            department.Dock = DockStyle.Fill;
+            pnlContent.Controls.Add(department);
+>>>>>>> a4ec930 (Department control -add department form design added)
         }
     }
 }

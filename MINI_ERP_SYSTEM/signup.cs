@@ -50,6 +50,7 @@ namespace MINI_ERP_SYSTEM
         public signup()
         {
             InitializeComponent();
+            this.FormClosed += (s, e) => Application.Exit();
         }
 
         private void btnsignup_Click_1(object sender, EventArgs e)

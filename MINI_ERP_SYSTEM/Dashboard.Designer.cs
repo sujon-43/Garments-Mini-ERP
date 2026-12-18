@@ -340,6 +340,7 @@
             btnDepartment.TextAlign = ContentAlignment.MiddleLeft;
             btnDepartment.TextImageRelation = TextImageRelation.ImageBeforeText;
             btnDepartment.UseVisualStyleBackColor = false;
+            btnDepartment.Click += btnDepartment_Click;
             // 
             // btnEmployee
             // 

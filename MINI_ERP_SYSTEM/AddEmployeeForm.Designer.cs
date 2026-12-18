@@ -52,8 +52,8 @@
             label11 = new Label();
             cmbStatus = new ComboBox();
             pnlButtonArea = new Panel();
-            btnSave = new Button();
             btnCancel = new Button();
+            btnSave = new Button();
             pnlHeader.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)numSalary).BeginInit();
             pnlButtonArea.SuspendLayout();
@@ -342,22 +342,6 @@
             pnlButtonArea.Size = new Size(706, 107);
             pnlButtonArea.TabIndex = 21;
             // 
-            // btnSave
-            // 
-            btnSave.BackColor = Color.FromArgb(23, 98, 78);
-            btnSave.Cursor = Cursors.Hand;
-            btnSave.FlatAppearance.BorderSize = 0;
-            btnSave.FlatAppearance.MouseOverBackColor = Color.FromArgb(33, 134, 107);
-            btnSave.FlatStyle = FlatStyle.Flat;
-            btnSave.Font = new Font("Segoe UI", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnSave.ForeColor = Color.White;
-            btnSave.Location = new Point(367, 33);
-            btnSave.Name = "btnSave";
-            btnSave.Size = new Size(165, 45);
-            btnSave.TabIndex = 22;
-            btnSave.Text = "💾 Save Employee";
-            btnSave.UseVisualStyleBackColor = false;
-            // 
             // btnCancel
             // 
             btnCancel.BackColor = Color.FromArgb(52, 71, 70);
@@ -373,6 +357,24 @@
             btnCancel.TabIndex = 23;
             btnCancel.Text = "Cancel";
             btnCancel.UseVisualStyleBackColor = false;
+            btnCancel.Click += this.btnCancel_Click;
+            // 
+            // btnSave
+            // 
+            btnSave.BackColor = Color.FromArgb(23, 98, 78);
+            btnSave.Cursor = Cursors.Hand;
+            btnSave.FlatAppearance.BorderSize = 0;
+            btnSave.FlatAppearance.MouseOverBackColor = Color.FromArgb(33, 134, 107);
+            btnSave.FlatStyle = FlatStyle.Flat;
+            btnSave.Font = new Font("Segoe UI", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnSave.ForeColor = Color.White;
+            btnSave.Location = new Point(367, 33);
+            btnSave.Name = "btnSave";
+            btnSave.Size = new Size(165, 45);
+            btnSave.TabIndex = 22;
+            btnSave.Text = "💾 Save Employee";
+            btnSave.UseVisualStyleBackColor = false;
+            //btnSave.Click += btnSave_Click;
             // 
             // AddEmployeeForm
             // 

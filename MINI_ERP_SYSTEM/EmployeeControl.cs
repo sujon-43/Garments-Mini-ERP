@@ -17,8 +17,8 @@ namespace MINI_ERP_SYSTEM
 
         private void InitializeComponent()
         {
-            DataGridViewCellStyle dataGridViewCellStyle3 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle4 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
             pnlEmployeeHeader = new Panel();
             lblEmployeeSubtitle = new Label();
             lblEmployeeTitle = new Label();
@@ -39,10 +39,9 @@ namespace MINI_ERP_SYSTEM
             label3 = new Label();
             label4 = new Label();
             pnlEmployeeToolbar = new Panel();
-            txtSearch = new TextBox();
             btnAddEmployee = new Button();
+            txtSearch = new TextBox();
             pnlEmployeeList = new Panel();
-            lblDirectoryTitle = new Label();
             dgvEmployees = new DataGridView();
             colEmpID = new DataGridViewTextBoxColumn();
             colEmpName = new DataGridViewTextBoxColumn();
@@ -50,6 +49,7 @@ namespace MINI_ERP_SYSTEM
             colPhone = new DataGridViewTextBoxColumn();
             colStatus = new DataGridViewTextBoxColumn();
             colDesignation = new DataGridViewTextBoxColumn();
+            lblDirectoryTitle = new Label();
             pnlEmployeeHeader.SuspendLayout();
             pnlEmployeeCards.SuspendLayout();
             pnlInactiveEmployees.SuspendLayout();
@@ -68,8 +68,7 @@ namespace MINI_ERP_SYSTEM
             pnlEmployeeHeader.BackColor = Color.FromArgb(11, 32, 34);
             pnlEmployeeHeader.Controls.Add(lblEmployeeSubtitle);
             pnlEmployeeHeader.Controls.Add(lblEmployeeTitle);
-            pnlEmployeeHeader.Dock = DockStyle.Top;
-            pnlEmployeeHeader.Location = new Point(0, 0);
+            pnlEmployeeHeader.Location = new Point(96, 3);
             pnlEmployeeHeader.Name = "pnlEmployeeHeader";
             pnlEmployeeHeader.Size = new Size(1895, 118);
             pnlEmployeeHeader.TabIndex = 0;
@@ -103,7 +102,7 @@ namespace MINI_ERP_SYSTEM
             pnlEmployeeCards.Controls.Add(pnlInactiveEmployees);
             pnlEmployeeCards.Controls.Add(pnlActiveEmployees);
             pnlEmployeeCards.Controls.Add(pnlTotalEmployees);
-            pnlEmployeeCards.Location = new Point(0, 160);
+            pnlEmployeeCards.Location = new Point(96, 162);
             pnlEmployeeCards.Name = "pnlEmployeeCards";
             pnlEmployeeCards.Size = new Size(1895, 149);
             pnlEmployeeCards.TabIndex = 1;
@@ -114,7 +113,7 @@ namespace MINI_ERP_SYSTEM
             pnlInactiveEmployees.Controls.Add(lblInactiveInfo);
             pnlInactiveEmployees.Controls.Add(panel3);
             pnlInactiveEmployees.Controls.Add(label7);
-            pnlInactiveEmployees.Location = new Point(963, 14);
+            pnlInactiveEmployees.Location = new Point(900, 14);
             pnlInactiveEmployees.Name = "pnlInactiveEmployees";
             pnlInactiveEmployees.Size = new Size(280, 120);
             pnlInactiveEmployees.TabIndex = 3;
@@ -171,7 +170,7 @@ namespace MINI_ERP_SYSTEM
             pnlActiveEmployees.Controls.Add(lblActiveCount);
             pnlActiveEmployees.Controls.Add(panel1);
             pnlActiveEmployees.Controls.Add(lblActiveTitle);
-            pnlActiveEmployees.Location = new Point(509, 14);
+            pnlActiveEmployees.Location = new Point(433, 14);
             pnlActiveEmployees.Name = "pnlActiveEmployees";
             pnlActiveEmployees.Size = new Size(280, 120);
             pnlActiveEmployees.TabIndex = 3;
@@ -227,7 +226,7 @@ namespace MINI_ERP_SYSTEM
             pnlTotalEmployees.Controls.Add(label2);
             pnlTotalEmployees.Controls.Add(panel2);
             pnlTotalEmployees.Controls.Add(label4);
-            pnlTotalEmployees.Location = new Point(33, 14);
+            pnlTotalEmployees.Location = new Point(3, 14);
             pnlTotalEmployees.Name = "pnlTotalEmployees";
             pnlTotalEmployees.Size = new Size(280, 120);
             pnlTotalEmployees.TabIndex = 2;
@@ -282,22 +281,10 @@ namespace MINI_ERP_SYSTEM
             pnlEmployeeToolbar.BackColor = Color.FromArgb(16, 37, 40);
             pnlEmployeeToolbar.Controls.Add(btnAddEmployee);
             pnlEmployeeToolbar.Controls.Add(txtSearch);
-            pnlEmployeeToolbar.Location = new Point(3, 348);
+            pnlEmployeeToolbar.Location = new Point(96, 348);
             pnlEmployeeToolbar.Name = "pnlEmployeeToolbar";
             pnlEmployeeToolbar.Size = new Size(1180, 65);
             pnlEmployeeToolbar.TabIndex = 2;
-            // 
-            // txtSearch
-            // 
-            txtSearch.BackColor = Color.FromArgb(36, 59, 64);
-            txtSearch.BorderStyle = BorderStyle.FixedSingle;
-            txtSearch.Font = new Font("Segoe UI", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            txtSearch.ForeColor = Color.White;
-            txtSearch.Location = new Point(22, 19);
-            txtSearch.Name = "txtSearch";
-            txtSearch.PlaceholderText = "Search by name or ID...";
-            txtSearch.Size = new Size(920, 27);
-            txtSearch.TabIndex = 0;
             // 
             // btnAddEmployee
             // 
@@ -317,27 +304,27 @@ namespace MINI_ERP_SYSTEM
             btnAddEmployee.UseVisualStyleBackColor = false;
             btnAddEmployee.Click += btnAddEmployee_Click;
             // 
+            // txtSearch
+            // 
+            txtSearch.BackColor = Color.FromArgb(36, 59, 64);
+            txtSearch.BorderStyle = BorderStyle.FixedSingle;
+            txtSearch.Font = new Font("Segoe UI", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            txtSearch.ForeColor = Color.White;
+            txtSearch.Location = new Point(22, 19);
+            txtSearch.Name = "txtSearch";
+            txtSearch.PlaceholderText = "Search by name or ID...";
+            txtSearch.Size = new Size(920, 27);
+            txtSearch.TabIndex = 0;
+            // 
             // pnlEmployeeList
             // 
             pnlEmployeeList.BackColor = Color.FromArgb(16, 37, 40);
             pnlEmployeeList.Controls.Add(dgvEmployees);
             pnlEmployeeList.Controls.Add(lblDirectoryTitle);
-            pnlEmployeeList.Location = new Point(3, 419);
+            pnlEmployeeList.Location = new Point(96, 419);
             pnlEmployeeList.Name = "pnlEmployeeList";
             pnlEmployeeList.Size = new Size(1180, 400);
             pnlEmployeeList.TabIndex = 3;
-            // 
-            // lblDirectoryTitle
-            // 
-            lblDirectoryTitle.AutoSize = true;
-            lblDirectoryTitle.BackColor = Color.Transparent;
-            lblDirectoryTitle.Font = new Font("Segoe UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblDirectoryTitle.ForeColor = Color.White;
-            lblDirectoryTitle.Location = new Point(20, 18);
-            lblDirectoryTitle.Name = "lblDirectoryTitle";
-            lblDirectoryTitle.Size = new Size(241, 30);
-            lblDirectoryTitle.TabIndex = 0;
-            lblDirectoryTitle.Text = "👥 Employee Directory";
             // 
             // dgvEmployees
             // 
@@ -345,24 +332,24 @@ namespace MINI_ERP_SYSTEM
             dgvEmployees.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             dgvEmployees.BackgroundColor = Color.FromArgb(16, 37, 40);
             dgvEmployees.BorderStyle = BorderStyle.None;
-            dataGridViewCellStyle3.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle3.BackColor = Color.FromArgb(23, 98, 78);
-            dataGridViewCellStyle3.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            dataGridViewCellStyle3.ForeColor = Color.White;
-            dataGridViewCellStyle3.SelectionBackColor = SystemColors.Highlight;
-            dataGridViewCellStyle3.SelectionForeColor = SystemColors.HighlightText;
-            dataGridViewCellStyle3.WrapMode = DataGridViewTriState.True;
-            dgvEmployees.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle3;
+            dataGridViewCellStyle1.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle1.BackColor = Color.FromArgb(23, 98, 78);
+            dataGridViewCellStyle1.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            dataGridViewCellStyle1.ForeColor = Color.White;
+            dataGridViewCellStyle1.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle1.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle1.WrapMode = DataGridViewTriState.True;
+            dgvEmployees.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
             dgvEmployees.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dgvEmployees.Columns.AddRange(new DataGridViewColumn[] { colEmpID, colEmpName, colDepartment, colPhone, colStatus, colDesignation });
-            dataGridViewCellStyle4.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle4.BackColor = Color.FromArgb(16, 37, 40);
-            dataGridViewCellStyle4.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            dataGridViewCellStyle4.ForeColor = Color.White;
-            dataGridViewCellStyle4.SelectionBackColor = Color.FromArgb(23, 98, 78);
-            dataGridViewCellStyle4.SelectionForeColor = Color.White;
-            dataGridViewCellStyle4.WrapMode = DataGridViewTriState.False;
-            dgvEmployees.DefaultCellStyle = dataGridViewCellStyle4;
+            dataGridViewCellStyle2.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle2.BackColor = Color.FromArgb(16, 37, 40);
+            dataGridViewCellStyle2.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            dataGridViewCellStyle2.ForeColor = Color.White;
+            dataGridViewCellStyle2.SelectionBackColor = Color.FromArgb(23, 98, 78);
+            dataGridViewCellStyle2.SelectionForeColor = Color.White;
+            dataGridViewCellStyle2.WrapMode = DataGridViewTriState.False;
+            dgvEmployees.DefaultCellStyle = dataGridViewCellStyle2;
             dgvEmployees.EnableHeadersVisualStyles = false;
             dgvEmployees.GridColor = Color.FromArgb(49, 80, 75);
             dgvEmployees.Location = new Point(3, 65);
@@ -371,7 +358,7 @@ namespace MINI_ERP_SYSTEM
             dgvEmployees.RowHeadersVisible = false;
             dgvEmployees.RowTemplate.Height = 42;
             dgvEmployees.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dgvEmployees.Size = new Size(1174, 310);
+            dgvEmployees.Size = new Size(1177, 310);
             dgvEmployees.TabIndex = 1;
             // 
             // colEmpID
@@ -404,6 +391,18 @@ namespace MINI_ERP_SYSTEM
             colDesignation.HeaderText = "Designation";
             colDesignation.Name = "colDesignation";
             // 
+            // lblDirectoryTitle
+            // 
+            lblDirectoryTitle.AutoSize = true;
+            lblDirectoryTitle.BackColor = Color.Transparent;
+            lblDirectoryTitle.Font = new Font("Segoe UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblDirectoryTitle.ForeColor = Color.White;
+            lblDirectoryTitle.Location = new Point(20, 18);
+            lblDirectoryTitle.Name = "lblDirectoryTitle";
+            lblDirectoryTitle.Size = new Size(241, 30);
+            lblDirectoryTitle.TabIndex = 0;
+            lblDirectoryTitle.Text = "👥 Employee Directory";
+            // 
             // EmployeeControl
             // 
             AutoScroll = true;
@@ -413,7 +412,7 @@ namespace MINI_ERP_SYSTEM
             Controls.Add(pnlEmployeeCards);
             Controls.Add(pnlEmployeeHeader);
             Name = "EmployeeControl";
-            Size = new Size(1657, 798);
+            Size = new Size(1623, 764);
             pnlEmployeeHeader.ResumeLayout(false);
             pnlEmployeeHeader.PerformLayout();
             pnlEmployeeCards.ResumeLayout(false);

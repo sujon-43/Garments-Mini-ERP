@@ -14,5 +14,10 @@ namespace MINI_ERP_SYSTEM
         {
             InitializeComponent();
         }
+
+        private void btnCancel_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
     }
 }
