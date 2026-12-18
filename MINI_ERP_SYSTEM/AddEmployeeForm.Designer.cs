@@ -123,7 +123,6 @@
             txtEmpID.ForeColor = Color.White;
             txtEmpID.Location = new Point(41, 163);
             txtEmpID.Name = "txtEmpID";
-            txtEmpID.ReadOnly = true;
             txtEmpID.Size = new Size(318, 25);
             txtEmpID.TabIndex = 3;
             // 
@@ -135,7 +134,6 @@
             txtEmpName.ForeColor = Color.White;
             txtEmpName.Location = new Point(41, 255);
             txtEmpName.Name = "txtEmpName";
-            txtEmpName.ReadOnly = true;
             txtEmpName.Size = new Size(318, 25);
             txtEmpName.TabIndex = 4;
             // 
@@ -158,7 +156,6 @@
             txtEmail.ForeColor = Color.White;
             txtEmail.Location = new Point(41, 336);
             txtEmail.Name = "txtEmail";
-            txtEmail.ReadOnly = true;
             txtEmail.Size = new Size(318, 25);
             txtEmail.TabIndex = 6;
             // 
@@ -181,7 +178,6 @@
             txtPhone.ForeColor = Color.White;
             txtPhone.Location = new Point(41, 435);
             txtPhone.Name = "txtPhone";
-            txtPhone.ReadOnly = true;
             txtPhone.Size = new Size(318, 25);
             txtPhone.TabIndex = 8;
             // 
@@ -357,7 +353,7 @@
             btnCancel.TabIndex = 23;
             btnCancel.Text = "Cancel";
             btnCancel.UseVisualStyleBackColor = false;
-            btnCancel.Click += this.btnCancel_Click;
+            btnCancel.Click += btnCancel_Click;
             // 
             // btnSave
             // 
@@ -374,7 +370,6 @@
             btnSave.TabIndex = 22;
             btnSave.Text = "💾 Save Employee";
             btnSave.UseVisualStyleBackColor = false;
-            //btnSave.Click += btnSave_Click;
             // 
             // AddEmployeeForm
             // 

@@ -26,10 +26,7 @@ namespace MINI_ERP_SYSTEM
 
         }
 
-        private void button2_Click(object sender, EventArgs e)
-        {
 
-        }
 
         private void btnHR_Click(object sender, EventArgs e)
         {
@@ -38,16 +35,15 @@ namespace MINI_ERP_SYSTEM
 
         private void btnEmployee_Click(object sender, EventArgs e)
         {
-<<<<<<< HEAD
-            AddEmployeeForm employee = new AddEmployeeForm();
-            employee.ShowDialog();
+            pnlContent.Controls.Clear();
+            EmployeeControl employee = new EmployeeControl();
+            employee.Dock = DockStyle.Fill;
+            pnlContent.Controls.Add(employee);
 
         }
 
         private void lblManagement_Click(object sender, EventArgs e)
         {
-
-=======
 
             pnlContent.Controls.Clear();
             EmployeeControl employee = new EmployeeControl();
@@ -62,7 +58,33 @@ namespace MINI_ERP_SYSTEM
             DepartmentControl department = new DepartmentControl();
             department.Dock = DockStyle.Fill;
             pnlContent.Controls.Add(department);
->>>>>>> a4ec930 (Department control -add department form design added)
+
+        }
+
+        private void btnLogout_Click(object sender, EventArgs e)
+        {
+            this.Hide();
+            LoginForm logout = new LoginForm();
+            logout.Dock = DockStyle.Fill;
+            //logout.WindowState = FormWindowState.Maximized;
+            logout.Show();
+
+        }
+
+        private void btnPayroll_Click(object sender, EventArgs e)
+        {
+            pnlContent.Controls.Clear();
+            PayrollControl payroll = new PayrollControl();
+            payroll.Dock = DockStyle.Fill;
+            pnlContent.Controls.Add(payroll);
+        }
+
+        private void btnAttendance_Click(object sender, EventArgs e)
+        {
+            pnlContent.Controls.Clear();
+            AttendanceControl attendance = new AttendanceControl();
+            attendance.Dock = DockStyle.Fill;
+            pnlContent.Controls.Add(attendance);
         }
     }
 }
