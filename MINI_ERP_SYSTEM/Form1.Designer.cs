@@ -55,9 +55,10 @@
             picLogo.BackColor = Color.Transparent;
             picLogo.BackgroundImage = Properties.Resources.erp_logo;
             picLogo.BackgroundImageLayout = ImageLayout.Zoom;
-            picLogo.Location = new Point(546, 89);
+            picLogo.Location = new Point(624, 119);
+            picLogo.Margin = new Padding(3, 4, 3, 4);
             picLogo.Name = "picLogo";
-            picLogo.Size = new Size(74, 35);
+            picLogo.Size = new Size(85, 47);
             picLogo.SizeMode = PictureBoxSizeMode.Zoom;
             picLogo.TabIndex = 2;
             picLogo.TabStop = false;
@@ -67,9 +68,9 @@
             label1.BackColor = Color.Transparent;
             label1.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label1.ForeColor = Color.Transparent;
-            label1.Location = new Point(488, 127);
+            label1.Location = new Point(558, 169);
             label1.Name = "label1";
-            label1.Size = new Size(190, 28);
+            label1.Size = new Size(217, 37);
             label1.TabIndex = 3;
             label1.Text = "Welcome Back";
             label1.TextAlign = ContentAlignment.MiddleCenter;
@@ -80,9 +81,9 @@
             signintext.BackColor = Color.Transparent;
             signintext.Font = new Font("Segoe UI Semilight", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
             signintext.ForeColor = Color.Transparent;
-            signintext.Location = new Point(472, 155);
+            signintext.Location = new Point(539, 207);
             signintext.Name = "signintext";
-            signintext.Size = new Size(215, 25);
+            signintext.Size = new Size(246, 33);
             signintext.TabIndex = 5;
             signintext.Text = "Sign in to access your dashboard";
             signintext.TextAlign = ContentAlignment.MiddleCenter;
@@ -90,37 +91,39 @@
             // lblUsername
             // 
             lblUsername.AutoSize = true;
-            lblUsername.Location = new Point(20, 20);
+            lblUsername.Location = new Point(23, 27);
             lblUsername.Name = "lblUsername";
-            lblUsername.Size = new Size(100, 15);
+            lblUsername.Size = new Size(126, 20);
             lblUsername.TabIndex = 6;
             lblUsername.Text = "Username / Email";
             // 
             // txtUsername
             // 
             txtUsername.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            txtUsername.Location = new Point(20, 45);
+            txtUsername.Location = new Point(23, 60);
+            txtUsername.Margin = new Padding(3, 4, 3, 4);
             txtUsername.Name = "txtUsername";
             txtUsername.PlaceholderText = "Enter your email or username";
-            txtUsername.Size = new Size(325, 25);
+            txtUsername.Size = new Size(371, 29);
             txtUsername.TabIndex = 7;
             // 
             // lblPassword
             // 
             lblPassword.AutoSize = true;
-            lblPassword.Location = new Point(20, 90);
+            lblPassword.Location = new Point(23, 120);
             lblPassword.Name = "lblPassword";
-            lblPassword.Size = new Size(57, 15);
+            lblPassword.Size = new Size(70, 20);
             lblPassword.TabIndex = 8;
             lblPassword.Text = "Password";
             // 
             // textpass
             // 
             textpass.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            textpass.Location = new Point(20, 120);
+            textpass.Location = new Point(23, 160);
+            textpass.Margin = new Padding(3, 4, 3, 4);
             textpass.Name = "textpass";
             textpass.PlaceholderText = "Enter your password";
-            textpass.Size = new Size(325, 25);
+            textpass.Size = new Size(371, 29);
             textpass.TabIndex = 9;
             // 
             // button1
@@ -129,9 +132,10 @@
             button1.FlatAppearance.BorderSize = 0;
             button1.FlatStyle = FlatStyle.Flat;
             button1.ForeColor = Color.White;
-            button1.Location = new Point(20, 194);
+            button1.Location = new Point(23, 259);
+            button1.Margin = new Padding(3, 4, 3, 4);
             button1.Name = "button1";
-            button1.Size = new Size(325, 38);
+            button1.Size = new Size(371, 51);
             button1.TabIndex = 6;
             button1.Text = "sign in";
             button1.UseVisualStyleBackColor = false;
@@ -140,9 +144,10 @@
             // chkRemember
             // 
             chkRemember.Font = new Font("Segoe UI Semilight", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            chkRemember.Location = new Point(20, 164);
+            chkRemember.Location = new Point(23, 219);
+            chkRemember.Margin = new Padding(3, 4, 3, 4);
             chkRemember.Name = "chkRemember";
-            chkRemember.Size = new Size(111, 24);
+            chkRemember.Size = new Size(127, 32);
             chkRemember.TabIndex = 6;
             chkRemember.Text = "Remember me";
             chkRemember.UseVisualStyleBackColor = true;
@@ -154,9 +159,9 @@
             lnksignup.BackColor = Color.WhiteSmoke;
             lnksignup.LinkBehavior = LinkBehavior.NeverUnderline;
             lnksignup.LinkColor = Color.FromArgb(22, 143, 122);
-            lnksignup.Location = new Point(289, 167);
+            lnksignup.Location = new Point(330, 223);
             lnksignup.Name = "lnksignup";
-            lnksignup.Size = new Size(47, 15);
+            lnksignup.Size = new Size(59, 20);
             lnksignup.TabIndex = 6;
             lnksignup.TabStop = true;
             lnksignup.Text = "Sign up";
@@ -167,9 +172,9 @@
             lblContinueWith.BackColor = SystemColors.ButtonFace;
             lblContinueWith.Font = new Font("Segoe UI", 8.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             lblContinueWith.ForeColor = SystemColors.ActiveBorder;
-            lblContinueWith.Location = new Point(14, 247);
+            lblContinueWith.Location = new Point(16, 329);
             lblContinueWith.Name = "lblContinueWith";
-            lblContinueWith.Size = new Size(331, 23);
+            lblContinueWith.Size = new Size(378, 31);
             lblContinueWith.TabIndex = 6;
             lblContinueWith.Text = "───────── OR CONTINUE WITH ─────────";
             lblContinueWith.TextAlign = ContentAlignment.MiddleCenter;
@@ -184,9 +189,10 @@
             btnGoogle.FlatStyle = FlatStyle.Flat;
             btnGoogle.Font = new Font("Segoe UI Semibold", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnGoogle.ForeColor = Color.FromArgb(51, 51, 51);
-            btnGoogle.Location = new Point(48, 282);
+            btnGoogle.Location = new Point(55, 376);
+            btnGoogle.Margin = new Padding(3, 4, 3, 4);
             btnGoogle.Name = "btnGoogle";
-            btnGoogle.Size = new Size(269, 34);
+            btnGoogle.Size = new Size(307, 55);
             btnGoogle.TabIndex = 6;
             btnGoogle.Text = "Continue with Google";
             btnGoogle.UseVisualStyleBackColor = false;
@@ -195,9 +201,10 @@
             // 
             picGoogle.BackColor = Color.Transparent;
             picGoogle.Image = Properties.Resources.google_logi;
-            picGoogle.Location = new Point(90, 290);
+            picGoogle.Location = new Point(80, 389);
+            picGoogle.Margin = new Padding(3, 4, 3, 4);
             picGoogle.Name = "picGoogle";
-            picGoogle.Size = new Size(22, 22);
+            picGoogle.Size = new Size(25, 29);
             picGoogle.SizeMode = PictureBoxSizeMode.Zoom;
             picGoogle.TabIndex = 6;
             picGoogle.TabStop = false;
@@ -206,9 +213,9 @@
             // 
             label2.AutoSize = true;
             label2.Font = new Font("Times New Roman", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label2.Location = new Point(171, 168);
+            label2.Location = new Point(195, 224);
             label2.Name = "label2";
-            label2.Size = new Size(115, 15);
+            label2.Size = new Size(141, 19);
             label2.TabIndex = 6;
             label2.Text = "Dont have account?";
             // 
@@ -227,42 +234,44 @@
             pnllogin.Controls.Add(lblPassword);
             pnllogin.Controls.Add(txtUsername);
             pnllogin.Controls.Add(lblUsername);
-            pnllogin.Location = new Point(402, 199);
+            pnllogin.Location = new Point(459, 265);
+            pnllogin.Margin = new Padding(3, 4, 3, 4);
             pnllogin.Name = "pnllogin";
-            pnllogin.Size = new Size(365, 337);
+            pnllogin.Size = new Size(417, 449);
             pnllogin.TabIndex = 0;
             // 
             // lblPasswordError
             // 
             lblPasswordError.BackColor = Color.Transparent;
             lblPasswordError.ForeColor = Color.FromArgb(255, 107, 107);
-            lblPasswordError.Location = new Point(20, 151);
+            lblPasswordError.Location = new Point(23, 201);
             lblPasswordError.Name = "lblPasswordError";
-            lblPasswordError.Size = new Size(178, 17);
+            lblPasswordError.Size = new Size(203, 23);
             lblPasswordError.TabIndex = 10;
             // 
             // lblUsernameError
             // 
             lblUsernameError.BackColor = Color.Transparent;
             lblUsernameError.ForeColor = Color.FromArgb(255, 107, 107);
-            lblUsernameError.Location = new Point(20, 73);
+            lblUsernameError.Location = new Point(23, 97);
             lblUsernameError.Name = "lblUsernameError";
-            lblUsernameError.Size = new Size(178, 17);
+            lblUsernameError.Size = new Size(203, 23);
             lblUsernameError.TabIndex = 6;
             // 
             // LoginForm
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackgroundImage = Properties.Resources.bg_image;
             BackgroundImageLayout = ImageLayout.Stretch;
-            ClientSize = new Size(1242, 711);
+            ClientSize = new Size(1419, 948);
             Controls.Add(signintext);
             Controls.Add(label1);
             Controls.Add(picLogo);
             Controls.Add(pnllogin);
             ForeColor = Color.FromArgb(16, 19, 33);
             FormBorderStyle = FormBorderStyle.FixedSingle;
+            Margin = new Padding(3, 4, 3, 4);
             MaximizeBox = false;
             Name = "LoginForm";
             StartPosition = FormStartPosition.CenterParent;

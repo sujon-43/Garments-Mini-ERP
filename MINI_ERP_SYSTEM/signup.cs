@@ -17,9 +17,9 @@ namespace MINI_ERP_SYSTEM
                     conn.Open();
 
                     string query = @"INSERT INTO Users
-                    (FullName, Email, Phone, CompanyName, PasswordHash)
+                    (FullName, Email, Phone, CompanyName, Password)
                     VALUES
-                    (@FullName, @Email, @Phone, @CompanyName, @PasswordHash)";
+                    (@FullName, @Email, @Phone, @CompanyName, @Password)";
 
                     SqlCommand cmd = new SqlCommand(query, conn);
 
@@ -27,7 +27,7 @@ namespace MINI_ERP_SYSTEM
                     cmd.Parameters.AddWithValue("@Email", txtemail.Text.Trim());
                     cmd.Parameters.AddWithValue("@Phone", tetnumber.Text.Trim());
                     cmd.Parameters.AddWithValue("@CompanyName", txtcompany.Text.Trim());
-                    cmd.Parameters.AddWithValue("@PasswordHash", txtpass.Text);
+                    cmd.Parameters.AddWithValue("@Password", txtpass.Text);
 
                     cmd.ExecuteNonQuery();
 

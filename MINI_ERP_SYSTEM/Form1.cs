@@ -1,3 +1,4 @@
+using System.Data.SqlClient;
 namespace MINI_ERP_SYSTEM
 {
     public partial class LoginForm : Form

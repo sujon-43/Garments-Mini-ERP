@@ -39,7 +39,12 @@ namespace MINI_ERP_SYSTEM
         {
             AddEmployeeForm employee = new AddEmployeeForm();
             employee.ShowDialog();
-            
+
+        }
+
+        private void lblManagement_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }
