@@ -3,49 +3,31 @@ using Microsoft.Data.SqlClient;
 using System;
 using System.Windows.Forms;
 
+
 namespace MINI_ERP_SYSTEM
 {
     public partial class signup : Form
     {
+
+        string name, email, phone, companyname, pass;
+
         private void Connect()
         {
-            try
-            {
-                using (SqlConnection conn = new SqlConnection(
-                    @"Data Source=localhost\SQLEXPRESS;Initial Catalog=GarmentsERP;Integrated Security=True;TrustServerCertificate=True;"))
-                {
-                    conn.Open();
+            SqlConnection conn = new SqlConnection(
+                @"Data Source=localhost\SQLEXPRESS;Initial Catalog=GarmentsERP;Integrated Security=True;TrustServerCertificate=True;");
 
-                    string query = @"INSERT INTO Users
-                    (FullName, Email, Phone, CompanyName, Password)
-                    VALUES
-                    (@FullName, @Email, @Phone, @CompanyName, @Password)";
+            conn.Open();
 
-                    SqlCommand cmd = new SqlCommand(query, conn);
+            string query = "INSERT INTO Users (FullName, Email, Phone, CompanyName, Password) VALUES ('" + name + "','" + email + "','" + phone + "','" + companyname + "','" + pass + "')";
 
-                    cmd.Parameters.AddWithValue("@FullName", txtname.Text.Trim());
-                    cmd.Parameters.AddWithValue("@Email", txtemail.Text.Trim());
-                    cmd.Parameters.AddWithValue("@Phone", tetnumber.Text.Trim());
-                    cmd.Parameters.AddWithValue("@CompanyName", txtcompany.Text.Trim());
-                    cmd.Parameters.AddWithValue("@Password", txtpass.Text);
-
-                    cmd.ExecuteNonQuery();
-
-                    MessageBox.Show("Account Created Successfully!");
-
-                    txtname.Clear();
-                    txtemail.Clear();
-                    tetnumber.Clear();
-                    txtcompany.Clear();
-                    txtpass.Clear();
-                    txtconfirmpass.Clear();
-                }
-            }
-            catch (Exception ex)
-            {
-                MessageBox.Show("Error: " + ex.Message);
-            }
+            SqlCommand cmd = new SqlCommand(query, conn);
+            cmd.ExecuteNonQuery();
+            MessageBox.Show("Account Created");
+            conn.Close();
         }
+
+
+
 
         public signup()
         {
@@ -55,24 +37,50 @@ namespace MINI_ERP_SYSTEM
 
         private void btnsignup_Click_1(object sender, EventArgs e)
         {
-            if (txtname.Text.Trim() == "" ||
-                txtemail.Text.Trim() == "" ||
-                tetnumber.Text.Trim() == "" ||
-                txtcompany.Text.Trim() == "" ||
-                txtpass.Text == "" ||
-                txtconfirmpass.Text == "")
-            {
-                MessageBox.Show("Please fill all fields.");
-                return;
-            }
+            lblcompanynameerror.Text = lblUsernameError.Text = lblemailerror.Text = lblnumbererror.Text = lblpasserror.Text = lblconfirmpasserror.Text = "";
 
-            if (txtpass.Text != txtconfirmpass.Text)
-            {
-                MessageBox.Show("Passwords do not match!");
-                return;
-            }
+            if (txtname.Text == "")
+                lblUsernameError.Text = "Please enter your name";
+            else
+                name = txtname.Text;
 
-            Connect();
+            if (txtemail.Text == "")
+                lblemailerror.Text = "Please enter your email";
+            else
+                email = txtemail.Text;
+
+            if (txtnumber.Text == "")
+                lblnumbererror.Text = "Please enter your number";
+            else
+                phone = txtnumber.Text;
+
+            if (txtcompany.Text == "")
+                lblcompanynameerror.Text = "Please enter your company name";
+            else
+                companyname = txtcompany.Text;
+
+            if (txtpass.Text == "")
+                lblpasserror.Text = "Please enter password";
+            else
+                pass = txtpass.Text;
+
+            if (txtconfirmpass.Text == "")
+                lblconfirmpasserror.Text = "Please confirm your password";
+            else if (txtpass.Text != txtconfirmpass.Text)
+                lblconfirmpasserror.Text = "Password do not match";
+
+            if (lblcompanynameerror.Text == "" &&
+                lblUsernameError.Text == "" &&
+                lblemailerror.Text == "" &&
+                lblnumbererror.Text == "" &&
+                lblpasserror.Text == "" &&
+                lblconfirmpasserror.Text == "")
+            {
+                MessageBox.Show(name + "\n" + email + "\n" + phone + "\n" + companyname + "\n" + pass);
+
+                Connect();
+            }
         }
     }
 }
+    

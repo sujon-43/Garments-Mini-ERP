@@ -1,9 +1,41 @@
-using System.Data.SqlClient;
+
+using Microsoft.Data.SqlClient;
+using System;
+using System.Windows.Forms;
 namespace MINI_ERP_SYSTEM
 {
     public partial class LoginForm : Form
     {
-        private string uname = "Sujon", pass = "1234";
+        //private string uname = "Sujon", pass = "1234";
+        private void Connect()
+        {
+            SqlConnection conn = new SqlConnection(
+                @"Data Source=localhost\SQLEXPRESS;Initial Catalog=GarmentsERP;Integrated Security=True;TrustServerCertificate=True;");
+
+            conn.Open();
+
+            string query = "SELECT COUNT(*) FROM Users WHERE Email = '" + txtUsername.Text + "' AND Password = '" + textpass.Text + "'";
+
+            SqlCommand cmd = new SqlCommand(query, conn);
+
+            int result = (int)cmd.ExecuteScalar();
+
+            conn.Close();
+
+            if (result > 0)
+            {
+                MessageBox.Show("Login Successful");
+
+                Dashboard Dashboardlogin = new Dashboard();
+                Dashboardlogin.Show();
+
+                this.Hide();
+            }
+            else
+            {
+                MessageBox.Show("Invalid Email or Password");
+            }
+        }
         public LoginForm()
         {
 
@@ -50,17 +82,9 @@ namespace MINI_ERP_SYSTEM
             {
                 lblPasswordError.Text = "please enter your password";
             }
-
-            else if (txtUsername.Text == uname && textpass.Text == pass)
-            {
-                Dashboard Dashboardlogin = new Dashboard();
-                Dashboardlogin.Show();
-
-                this.Hide();
-            }
             else
             {
-                MessageBox.Show("Invalid username or password");
+                Connect();
             }
         }
     }

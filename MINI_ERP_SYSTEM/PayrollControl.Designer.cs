@@ -272,9 +272,9 @@
             pnlForm.Controls.Add(txtEmpId);
             pnlForm.Controls.Add(label5);
             pnlForm.Dock = DockStyle.Right;
-            pnlForm.Location = new Point(812, 218);
+            pnlForm.Location = new Point(814, 218);
             pnlForm.Name = "pnlForm";
-            pnlForm.Size = new Size(410, 574);
+            pnlForm.Size = new Size(408, 574);
             pnlForm.TabIndex = 6;
             // 
             // cmbPayStatus
@@ -286,7 +286,7 @@
             cmbPayStatus.ForeColor = Color.White;
             cmbPayStatus.FormattingEnabled = true;
             cmbPayStatus.Items.AddRange(new object[] { "Paid", "Pending" });
-            cmbPayStatus.Location = new Point(24, 458);
+            cmbPayStatus.Location = new Point(24, 402);
             cmbPayStatus.Name = "cmbPayStatus";
             cmbPayStatus.Size = new Size(202, 25);
             cmbPayStatus.TabIndex = 30;
@@ -297,7 +297,7 @@
             txtDeduction.BorderStyle = BorderStyle.FixedSingle;
             txtDeduction.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             txtDeduction.ForeColor = Color.White;
-            txtDeduction.Location = new Point(24, 290);
+            txtDeduction.Location = new Point(24, 257);
             txtDeduction.Name = "txtDeduction";
             txtDeduction.ReadOnly = true;
             txtDeduction.Size = new Size(318, 25);
@@ -309,7 +309,7 @@
             txtOvertime.BorderStyle = BorderStyle.FixedSingle;
             txtOvertime.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             txtOvertime.ForeColor = Color.White;
-            txtOvertime.Location = new Point(22, 217);
+            txtOvertime.Location = new Point(24, 185);
             txtOvertime.Name = "txtOvertime";
             txtOvertime.ReadOnly = true;
             txtOvertime.Size = new Size(318, 25);
@@ -321,7 +321,7 @@
             txtBasic.BorderStyle = BorderStyle.FixedSingle;
             txtBasic.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             txtBasic.ForeColor = Color.White;
-            txtBasic.Location = new Point(24, 136);
+            txtBasic.Location = new Point(22, 116);
             txtBasic.Name = "txtBasic";
             txtBasic.ReadOnly = true;
             txtBasic.Size = new Size(318, 25);
@@ -332,7 +332,7 @@
             label1.AutoSize = true;
             label1.BackColor = Color.Transparent;
             label1.ForeColor = Color.White;
-            label1.Location = new Point(22, 95);
+            label1.Location = new Point(24, 86);
             label1.Name = "label1";
             label1.Size = new Size(67, 15);
             label1.TabIndex = 26;
@@ -347,12 +347,13 @@
             btnClear.FlatStyle = FlatStyle.Flat;
             btnClear.Font = new Font("Segoe UI", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnClear.ForeColor = Color.White;
-            btnClear.Location = new Point(24, 515);
+            btnClear.Location = new Point(21, 455);
             btnClear.Name = "btnClear";
-            btnClear.Size = new Size(148, 48);
+            btnClear.Size = new Size(148, 41);
             btnClear.TabIndex = 25;
             btnClear.Text = "Clear";
             btnClear.UseVisualStyleBackColor = false;
+            btnClear.Click += btnClear_Click;
             // 
             // btnSave
             // 
@@ -363,9 +364,9 @@
             btnSave.FlatStyle = FlatStyle.Flat;
             btnSave.Font = new Font("Segoe UI", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnSave.ForeColor = Color.White;
-            btnSave.Location = new Point(222, 515);
+            btnSave.Location = new Point(225, 455);
             btnSave.Name = "btnSave";
-            btnSave.Size = new Size(154, 48);
+            btnSave.Size = new Size(154, 41);
             btnSave.TabIndex = 24;
             btnSave.Text = "Save";
             btnSave.UseVisualStyleBackColor = false;
@@ -379,7 +380,7 @@
             cmbMonth.ForeColor = Color.White;
             cmbMonth.FormattingEnabled = true;
             cmbMonth.Items.AddRange(new object[] { "January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December" });
-            cmbMonth.Location = new Point(24, 372);
+            cmbMonth.Location = new Point(24, 328);
             cmbMonth.Name = "cmbMonth";
             cmbMonth.Size = new Size(202, 25);
             cmbMonth.TabIndex = 23;
@@ -389,7 +390,7 @@
             label9.AutoSize = true;
             label9.BackColor = Color.Transparent;
             label9.ForeColor = Color.White;
-            label9.Location = new Point(22, 422);
+            label9.Location = new Point(24, 369);
             label9.Name = "label9";
             label9.Size = new Size(88, 15);
             label9.TabIndex = 22;
@@ -400,7 +401,7 @@
             label7.AutoSize = true;
             label7.BackColor = Color.Transparent;
             label7.ForeColor = Color.White;
-            label7.Location = new Point(22, 336);
+            label7.Location = new Point(24, 299);
             label7.Name = "label7";
             label7.Size = new Size(43, 15);
             label7.TabIndex = 19;
@@ -411,7 +412,7 @@
             label6.AutoSize = true;
             label6.BackColor = Color.Transparent;
             label6.ForeColor = Color.White;
-            label6.Location = new Point(24, 259);
+            label6.Location = new Point(21, 226);
             label6.Name = "label6";
             label6.Size = new Size(67, 15);
             label6.TabIndex = 17;
@@ -422,7 +423,7 @@
             label8.AutoSize = true;
             label8.BackColor = Color.Transparent;
             label8.ForeColor = Color.White;
-            label8.Location = new Point(22, 181);
+            label8.Location = new Point(21, 155);
             label8.Name = "label8";
             label8.Size = new Size(89, 15);
             label8.TabIndex = 15;
@@ -434,7 +435,7 @@
             txtEmpId.BorderStyle = BorderStyle.FixedSingle;
             txtEmpId.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             txtEmpId.ForeColor = Color.FromArgb(230, 241, 239);
-            txtEmpId.Location = new Point(24, 53);
+            txtEmpId.Location = new Point(24, 44);
             txtEmpId.Name = "txtEmpId";
             txtEmpId.Size = new Size(318, 25);
             txtEmpId.TabIndex = 8;
@@ -444,7 +445,7 @@
             label5.AutoSize = true;
             label5.BackColor = Color.Transparent;
             label5.ForeColor = Color.White;
-            label5.Location = new Point(22, 25);
+            label5.Location = new Point(22, 13);
             label5.Name = "label5";
             label5.Size = new Size(73, 15);
             label5.TabIndex = 5;
@@ -488,7 +489,7 @@
             dgvPayroll.RowHeadersVisible = false;
             dgvPayroll.RowTemplate.Height = 40;
             dgvPayroll.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dgvPayroll.Size = new Size(812, 574);
+            dgvPayroll.Size = new Size(814, 574);
             dgvPayroll.TabIndex = 14;
             // 
             // colEmpId

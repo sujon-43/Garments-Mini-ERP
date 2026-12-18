@@ -86,5 +86,13 @@ namespace MINI_ERP_SYSTEM
             attendance.Dock = DockStyle.Fill;
             pnlContent.Controls.Add(attendance);
         }
+
+        private void btnCustomers_Click(object sender, EventArgs e)
+        {
+            pnlContent.Controls.Clear();
+            CustomerControl customer = new CustomerControl();
+            customer.Dock = DockStyle.Fill;
+            pnlContent.Controls.Add(customer);
+        }
     }
 }

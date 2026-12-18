@@ -14,5 +14,15 @@ namespace MINI_ERP_SYSTEM
         {
             InitializeComponent();
         }
+
+        private void btnClear_Click(object sender, EventArgs e)
+        {
+            txtEmpId.Clear();
+            txtBasic.Clear();
+            txtOvertime.Clear();
+            txtDeduction.Clear();
+            cmbMonth.SelectedIndex = -1;
+            cmbPayStatus.SelectedIndex = -1;
+        }
     }
 }
