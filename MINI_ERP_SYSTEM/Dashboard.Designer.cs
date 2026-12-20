@@ -398,6 +398,7 @@
             btnSuppliers.TextAlign = ContentAlignment.MiddleLeft;
             btnSuppliers.TextImageRelation = TextImageRelation.ImageBeforeText;
             btnSuppliers.UseVisualStyleBackColor = false;
+            btnSuppliers.Click += btnSuppliers_Click;
             // 
             // btnPurchasing
             // 
@@ -418,6 +419,7 @@
             btnPurchasing.TextAlign = ContentAlignment.MiddleLeft;
             btnPurchasing.TextImageRelation = TextImageRelation.ImageBeforeText;
             btnPurchasing.UseVisualStyleBackColor = false;
+            btnPurchasing.Click += btnPurchasing_Click;
             // 
             // btnOrders
             // 
@@ -438,6 +440,7 @@
             btnOrders.TextAlign = ContentAlignment.MiddleLeft;
             btnOrders.TextImageRelation = TextImageRelation.ImageBeforeText;
             btnOrders.UseVisualStyleBackColor = false;
+            btnOrders.Click += btnOrders_Click;
             // 
             // btnProduction
             // 
@@ -458,6 +461,7 @@
             btnProduction.TextAlign = ContentAlignment.MiddleLeft;
             btnProduction.TextImageRelation = TextImageRelation.ImageBeforeText;
             btnProduction.UseVisualStyleBackColor = false;
+            btnProduction.Click += btnProduction_Click;
             // 
             // btnInventory
             // 
@@ -478,6 +482,7 @@
             btnInventory.TextAlign = ContentAlignment.MiddleLeft;
             btnInventory.TextImageRelation = TextImageRelation.ImageBeforeText;
             btnInventory.UseVisualStyleBackColor = false;
+            btnInventory.Click += btnInventory_Click;
             // 
             // lblSystem
             // 

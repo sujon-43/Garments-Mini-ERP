@@ -42,16 +42,11 @@ namespace MINI_ERP_SYSTEM
 
         }
 
+
         private void lblManagement_Click(object sender, EventArgs e)
         {
 
-            pnlContent.Controls.Clear();
-            EmployeeControl employee = new EmployeeControl();
-            employee.Dock = DockStyle.Fill;
-            pnlContent.Controls.Add(employee);
-
         }
-
         private void btnDepartment_Click(object sender, EventArgs e)
         {
             pnlContent.Controls.Clear();
@@ -93,6 +88,46 @@ namespace MINI_ERP_SYSTEM
             CustomerControl customer = new CustomerControl();
             customer.Dock = DockStyle.Fill;
             pnlContent.Controls.Add(customer);
+        }
+
+        private void btnSuppliers_Click(object sender, EventArgs e)
+        {
+            pnlContent.Controls.Clear();
+            SuppliersControl suppliers = new SuppliersControl();
+            suppliers.Dock = DockStyle.Fill;
+            pnlContent.Controls.Add(suppliers);
+        }
+
+        private void btnPurchasing_Click(object sender, EventArgs e)
+        {
+            pnlContent.Controls.Clear();
+            PurchasingControl purchasing = new PurchasingControl();
+            purchasing.Dock = DockStyle.Fill;
+            pnlContent.Controls.Add(purchasing);
+        }
+
+        private void btnOrders_Click(object sender, EventArgs e)
+        {
+            pnlContent.Controls.Clear();
+            OrderControl order = new OrderControl();
+            order.Dock = DockStyle.Fill;
+            pnlContent.Controls.Add(order);
+        }
+
+        private void btnProduction_Click(object sender, EventArgs e)
+        {
+            pnlContent.Controls.Clear();
+            ProductionControl production = new ProductionControl();
+            production.Dock = DockStyle.Fill;
+            pnlContent.Controls.Add(production);
+        }
+
+        private void btnInventory_Click(object sender, EventArgs e)
+        {
+            pnlContent.Controls.Clear();
+            InventoryControl inventory = new InventoryControl();
+            inventory.Dock = DockStyle.Fill;
+            pnlContent.Controls.Add(inventory);
         }
     }
 }
