@@ -76,7 +76,7 @@ namespace MINI_ERP_SYSTEM
                 lblpasserror.Text == "" &&
                 lblconfirmpasserror.Text == "")
             {
-                MessageBox.Show(name + "\n" + email + "\n" + phone + "\n" + companyname + "\n" + pass);
+                MessageBox.Show("Registation Successful");
 
                 Connect();
             }
