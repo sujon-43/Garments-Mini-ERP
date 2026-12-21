@@ -28,25 +28,28 @@
         /// </summary>
         private void InitializeComponent()
         {
-            DataGridViewCellStyle dataGridViewCellStyle4 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle5 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle6 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle3 = new DataGridViewCellStyle();
             pnlHeader = new Panel();
+            label1 = new Label();
             btnAdd = new Button();
             lblEmployeeSubtitle = new Label();
             lblEmployeeTitle = new Label();
-            label1 = new Label();
             tlpcard = new TableLayoutPanel();
-            pnlCard1 = new Panel();
-            lblTotal = new Label();
-            label4 = new Label();
-            pnlCard2 = new Panel();
-            lblActive = new Label();
-            label3 = new Label();
             pnlCard3 = new Panel();
             lblNewCount = new Label();
             label2 = new Label();
+            pnlCard2 = new Panel();
+            lblActive = new Label();
+            label3 = new Label();
+            pnlCard1 = new Panel();
+            lblTotal = new Label();
+            label4 = new Label();
             pnlForm = new Panel();
+            label11 = new Label();
+            txtAddress = new TextBox();
+            txtCountry = new TextBox();
             txtEmail = new TextBox();
             txtPhone = new TextBox();
             txtCompany = new TextBox();
@@ -59,20 +62,23 @@
             label8 = new Label();
             txtName = new TextBox();
             label10 = new Label();
-            txtCountry = new TextBox();
-            txtAddress = new TextBox();
-            label11 = new Label();
             dgvCustomers = new DataGridView();
             colName = new DataGridViewTextBoxColumn();
             ColCompany = new DataGridViewTextBoxColumn();
             Colphone = new DataGridViewTextBoxColumn();
             ColCountry = new DataGridViewTextBoxColumn();
             colStatus = new DataGridViewTextBoxColumn();
+            lblEmpNameError = new Label();
+            labeCompanyerror = new Label();
+            lblphoneerror = new Label();
+            lblerror = new Label();
+            lblcountry = new Label();
+            lbladress = new Label();
             pnlHeader.SuspendLayout();
             tlpcard.SuspendLayout();
-            pnlCard1.SuspendLayout();
-            pnlCard2.SuspendLayout();
             pnlCard3.SuspendLayout();
+            pnlCard2.SuspendLayout();
+            pnlCard1.SuspendLayout();
             pnlForm.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)dgvCustomers).BeginInit();
             SuspendLayout();
@@ -89,6 +95,17 @@
             pnlHeader.Name = "pnlHeader";
             pnlHeader.Size = new Size(1200, 89);
             pnlHeader.TabIndex = 2;
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.BackColor = Color.Transparent;
+            label1.ForeColor = Color.FromArgb(184, 209, 206);
+            label1.Location = new Point(24, 54);
+            label1.Name = "label1";
+            label1.Size = new Size(203, 15);
+            label1.TabIndex = 5;
+            label1.Text = "Manage your buyers and their Details";
             // 
             // btnAdd
             // 
@@ -130,17 +147,6 @@
             lblEmployeeTitle.Text = "Customer Directory";
             lblEmployeeTitle.TextAlign = ContentAlignment.MiddleLeft;
             // 
-            // label1
-            // 
-            label1.AutoSize = true;
-            label1.BackColor = Color.Transparent;
-            label1.ForeColor = Color.FromArgb(184, 209, 206);
-            label1.Location = new Point(24, 54);
-            label1.Name = "label1";
-            label1.Size = new Size(203, 15);
-            label1.TabIndex = 5;
-            label1.Text = "Manage your buyers and their Details";
-            // 
             // tlpcard
             // 
             tlpcard.BackColor = Color.FromArgb(13, 31, 38);
@@ -161,41 +167,41 @@
             tlpcard.Size = new Size(1200, 132);
             tlpcard.TabIndex = 6;
             // 
-            // pnlCard1
+            // pnlCard3
             // 
-            pnlCard1.BackColor = Color.FromArgb(19, 64, 55);
-            pnlCard1.Controls.Add(lblTotal);
-            pnlCard1.Controls.Add(label4);
-            pnlCard1.Dock = DockStyle.Fill;
-            pnlCard1.Location = new Point(0, 8);
-            pnlCard1.Margin = new Padding(0, 8, 8, 8);
-            pnlCard1.Name = "pnlCard1";
-            pnlCard1.Size = new Size(392, 116);
-            pnlCard1.TabIndex = 2;
+            pnlCard3.BackColor = Color.FromArgb(53, 47, 34);
+            pnlCard3.Controls.Add(lblNewCount);
+            pnlCard3.Controls.Add(label2);
+            pnlCard3.Dock = DockStyle.Fill;
+            pnlCard3.Location = new Point(800, 8);
+            pnlCard3.Margin = new Padding(0, 8, 8, 8);
+            pnlCard3.Name = "pnlCard3";
+            pnlCard3.Size = new Size(392, 116);
+            pnlCard3.TabIndex = 4;
             // 
-            // lblTotal
+            // lblNewCount
             // 
-            lblTotal.AutoSize = true;
-            lblTotal.BackColor = Color.Transparent;
-            lblTotal.Font = new Font("Segoe UI", 24F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblTotal.ForeColor = SystemColors.ButtonHighlight;
-            lblTotal.Location = new Point(137, 52);
-            lblTotal.Name = "lblTotal";
-            lblTotal.Size = new Size(56, 45);
-            lblTotal.TabIndex = 8;
-            lblTotal.Text = "00";
+            lblNewCount.AutoSize = true;
+            lblNewCount.BackColor = Color.Transparent;
+            lblNewCount.Font = new Font("Segoe UI", 24F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblNewCount.ForeColor = SystemColors.ButtonHighlight;
+            lblNewCount.Location = new Point(154, 47);
+            lblNewCount.Name = "lblNewCount";
+            lblNewCount.Size = new Size(56, 45);
+            lblNewCount.TabIndex = 12;
+            lblNewCount.Text = "00";
             // 
-            // label4
+            // label2
             // 
-            label4.AutoSize = true;
-            label4.BackColor = Color.Transparent;
-            label4.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label4.ForeColor = Color.FromArgb(213, 227, 224);
-            label4.Location = new Point(112, 16);
-            label4.Name = "label4";
-            label4.Size = new Size(132, 21);
-            label4.TabIndex = 9;
-            label4.Text = "Total Customers";
+            label2.AutoSize = true;
+            label2.BackColor = Color.Transparent;
+            label2.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label2.ForeColor = Color.FromArgb(213, 227, 224);
+            label2.Location = new Point(119, 16);
+            label2.Name = "label2";
+            label2.Size = new Size(135, 21);
+            label2.TabIndex = 13;
+            label2.Text = "New This Month";
             // 
             // pnlCard2
             // 
@@ -234,45 +240,51 @@
             label3.TabIndex = 11;
             label3.Text = "Active Customers";
             // 
-            // pnlCard3
+            // pnlCard1
             // 
-            pnlCard3.BackColor = Color.FromArgb(53, 47, 34);
-            pnlCard3.Controls.Add(lblNewCount);
-            pnlCard3.Controls.Add(label2);
-            pnlCard3.Dock = DockStyle.Fill;
-            pnlCard3.Location = new Point(800, 8);
-            pnlCard3.Margin = new Padding(0, 8, 8, 8);
-            pnlCard3.Name = "pnlCard3";
-            pnlCard3.Size = new Size(392, 116);
-            pnlCard3.TabIndex = 4;
+            pnlCard1.BackColor = Color.FromArgb(19, 64, 55);
+            pnlCard1.Controls.Add(lblTotal);
+            pnlCard1.Controls.Add(label4);
+            pnlCard1.Dock = DockStyle.Fill;
+            pnlCard1.Location = new Point(0, 8);
+            pnlCard1.Margin = new Padding(0, 8, 8, 8);
+            pnlCard1.Name = "pnlCard1";
+            pnlCard1.Size = new Size(392, 116);
+            pnlCard1.TabIndex = 2;
             // 
-            // lblNewCount
+            // lblTotal
             // 
-            lblNewCount.AutoSize = true;
-            lblNewCount.BackColor = Color.Transparent;
-            lblNewCount.Font = new Font("Segoe UI", 24F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblNewCount.ForeColor = SystemColors.ButtonHighlight;
-            lblNewCount.Location = new Point(154, 47);
-            lblNewCount.Name = "lblNewCount";
-            lblNewCount.Size = new Size(56, 45);
-            lblNewCount.TabIndex = 12;
-            lblNewCount.Text = "00";
+            lblTotal.AutoSize = true;
+            lblTotal.BackColor = Color.Transparent;
+            lblTotal.Font = new Font("Segoe UI", 24F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblTotal.ForeColor = SystemColors.ButtonHighlight;
+            lblTotal.Location = new Point(137, 52);
+            lblTotal.Name = "lblTotal";
+            lblTotal.Size = new Size(56, 45);
+            lblTotal.TabIndex = 8;
+            lblTotal.Text = "00";
             // 
-            // label2
+            // label4
             // 
-            label2.AutoSize = true;
-            label2.BackColor = Color.Transparent;
-            label2.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label2.ForeColor = Color.FromArgb(213, 227, 224);
-            label2.Location = new Point(119, 16);
-            label2.Name = "label2";
-            label2.Size = new Size(135, 21);
-            label2.TabIndex = 13;
-            label2.Text = "New This Month";
+            label4.AutoSize = true;
+            label4.BackColor = Color.Transparent;
+            label4.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label4.ForeColor = Color.FromArgb(213, 227, 224);
+            label4.Location = new Point(112, 16);
+            label4.Name = "label4";
+            label4.Size = new Size(132, 21);
+            label4.TabIndex = 9;
+            label4.Text = "Total Customers";
             // 
             // pnlForm
             // 
             pnlForm.AutoScroll = true;
+            pnlForm.Controls.Add(lbladress);
+            pnlForm.Controls.Add(lblcountry);
+            pnlForm.Controls.Add(lblerror);
+            pnlForm.Controls.Add(lblphoneerror);
+            pnlForm.Controls.Add(labeCompanyerror);
+            pnlForm.Controls.Add(lblEmpNameError);
             pnlForm.Controls.Add(label11);
             pnlForm.Controls.Add(txtAddress);
             pnlForm.Controls.Add(txtCountry);
@@ -294,13 +306,47 @@
             pnlForm.Size = new Size(400, 520);
             pnlForm.TabIndex = 7;
             // 
+            // label11
+            // 
+            label11.AutoSize = true;
+            label11.BackColor = Color.Transparent;
+            label11.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label11.ForeColor = Color.FromArgb(213, 227, 224);
+            label11.Location = new Point(21, 3);
+            label11.Name = "label11";
+            label11.Size = new Size(140, 25);
+            label11.TabIndex = 33;
+            label11.Text = "Add Customer";
+            // 
+            // txtAddress
+            // 
+            txtAddress.BackColor = Color.FromArgb(36, 59, 64);
+            txtAddress.BorderStyle = BorderStyle.FixedSingle;
+            txtAddress.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            txtAddress.ForeColor = Color.White;
+            txtAddress.Location = new Point(20, 381);
+            txtAddress.Name = "txtAddress";
+            txtAddress.Size = new Size(318, 25);
+            txtAddress.TabIndex = 32;
+            // 
+            // txtCountry
+            // 
+            txtCountry.BackColor = Color.FromArgb(36, 59, 64);
+            txtCountry.BorderStyle = BorderStyle.FixedSingle;
+            txtCountry.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            txtCountry.ForeColor = Color.White;
+            txtCountry.Location = new Point(20, 315);
+            txtCountry.Name = "txtCountry";
+            txtCountry.Size = new Size(318, 25);
+            txtCountry.TabIndex = 31;
+            // 
             // txtEmail
             // 
             txtEmail.BackColor = Color.FromArgb(36, 59, 64);
             txtEmail.BorderStyle = BorderStyle.FixedSingle;
             txtEmail.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             txtEmail.ForeColor = Color.White;
-            txtEmail.Location = new Point(24, 274);
+            txtEmail.Location = new Point(21, 245);
             txtEmail.Name = "txtEmail";
             txtEmail.Size = new Size(318, 25);
             txtEmail.TabIndex = 29;
@@ -311,7 +357,7 @@
             txtPhone.BorderStyle = BorderStyle.FixedSingle;
             txtPhone.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             txtPhone.ForeColor = Color.White;
-            txtPhone.Location = new Point(24, 206);
+            txtPhone.Location = new Point(21, 176);
             txtPhone.Name = "txtPhone";
             txtPhone.Size = new Size(318, 25);
             txtPhone.TabIndex = 28;
@@ -322,7 +368,7 @@
             txtCompany.BorderStyle = BorderStyle.FixedSingle;
             txtCompany.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             txtCompany.ForeColor = Color.White;
-            txtCompany.Location = new Point(21, 139);
+            txtCompany.Location = new Point(21, 116);
             txtCompany.Name = "txtCompany";
             txtCompany.Size = new Size(318, 25);
             txtCompany.TabIndex = 27;
@@ -332,7 +378,7 @@
             label5.AutoSize = true;
             label5.BackColor = Color.Transparent;
             label5.ForeColor = Color.White;
-            label5.Location = new Point(21, 106);
+            label5.Location = new Point(21, 98);
             label5.Name = "label5";
             label5.Size = new Size(59, 15);
             label5.TabIndex = 26;
@@ -347,7 +393,7 @@
             btnClear.FlatStyle = FlatStyle.Flat;
             btnClear.Font = new Font("Segoe UI", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnClear.ForeColor = Color.White;
-            btnClear.Location = new Point(181, 449);
+            btnClear.Location = new Point(24, 436);
             btnClear.Name = "btnClear";
             btnClear.Size = new Size(109, 41);
             btnClear.TabIndex = 25;
@@ -364,7 +410,7 @@
             btnSave.FlatStyle = FlatStyle.Flat;
             btnSave.Font = new Font("Segoe UI", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnSave.ForeColor = Color.White;
-            btnSave.Location = new Point(24, 449);
+            btnSave.Location = new Point(216, 436);
             btnSave.Name = "btnSave";
             btnSave.Size = new Size(105, 41);
             btnSave.TabIndex = 24;
@@ -376,7 +422,7 @@
             label9.AutoSize = true;
             label9.BackColor = Color.Transparent;
             label9.ForeColor = Color.White;
-            label9.Location = new Point(21, 380);
+            label9.Location = new Point(20, 363);
             label9.Name = "label9";
             label9.Size = new Size(49, 15);
             label9.TabIndex = 22;
@@ -387,7 +433,7 @@
             label7.AutoSize = true;
             label7.BackColor = Color.Transparent;
             label7.ForeColor = Color.White;
-            label7.Location = new Point(24, 311);
+            label7.Location = new Point(20, 297);
             label7.Name = "label7";
             label7.Size = new Size(50, 15);
             label7.TabIndex = 19;
@@ -398,7 +444,7 @@
             label6.AutoSize = true;
             label6.BackColor = Color.Transparent;
             label6.ForeColor = Color.White;
-            label6.Location = new Point(23, 244);
+            label6.Location = new Point(21, 227);
             label6.Name = "label6";
             label6.Size = new Size(36, 15);
             label6.TabIndex = 17;
@@ -409,7 +455,7 @@
             label8.AutoSize = true;
             label8.BackColor = Color.Transparent;
             label8.ForeColor = Color.White;
-            label8.Location = new Point(24, 176);
+            label8.Location = new Point(24, 158);
             label8.Name = "label8";
             label8.Size = new Size(41, 15);
             label8.TabIndex = 15;
@@ -421,7 +467,7 @@
             txtName.BorderStyle = BorderStyle.FixedSingle;
             txtName.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             txtName.ForeColor = Color.FromArgb(230, 241, 239);
-            txtName.Location = new Point(21, 66);
+            txtName.Location = new Point(21, 56);
             txtName.Name = "txtName";
             txtName.Size = new Size(318, 25);
             txtName.TabIndex = 8;
@@ -437,69 +483,35 @@
             label10.TabIndex = 5;
             label10.Text = "Full Name";
             // 
-            // txtCountry
-            // 
-            txtCountry.BackColor = Color.FromArgb(36, 59, 64);
-            txtCountry.BorderStyle = BorderStyle.FixedSingle;
-            txtCountry.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            txtCountry.ForeColor = Color.White;
-            txtCountry.Location = new Point(24, 343);
-            txtCountry.Name = "txtCountry";
-            txtCountry.Size = new Size(318, 25);
-            txtCountry.TabIndex = 31;
-            // 
-            // txtAddress
-            // 
-            txtAddress.BackColor = Color.FromArgb(36, 59, 64);
-            txtAddress.BorderStyle = BorderStyle.FixedSingle;
-            txtAddress.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            txtAddress.ForeColor = Color.White;
-            txtAddress.Location = new Point(23, 409);
-            txtAddress.Name = "txtAddress";
-            txtAddress.Size = new Size(318, 25);
-            txtAddress.TabIndex = 32;
-            // 
-            // label11
-            // 
-            label11.AutoSize = true;
-            label11.BackColor = Color.Transparent;
-            label11.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label11.ForeColor = Color.FromArgb(213, 227, 224);
-            label11.Location = new Point(21, 3);
-            label11.Name = "label11";
-            label11.Size = new Size(140, 25);
-            label11.TabIndex = 33;
-            label11.Text = "Add Customer";
-            // 
             // dgvCustomers
             // 
             dgvCustomers.AllowUserToAddRows = false;
             dgvCustomers.AllowUserToDeleteRows = false;
-            dataGridViewCellStyle4.BackColor = Color.FromArgb(27, 51, 46);
-            dataGridViewCellStyle4.ForeColor = Color.White;
-            dgvCustomers.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle4;
+            dataGridViewCellStyle1.BackColor = Color.FromArgb(27, 51, 46);
+            dataGridViewCellStyle1.ForeColor = Color.White;
+            dgvCustomers.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
             dgvCustomers.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             dgvCustomers.BackgroundColor = Color.FromArgb(23, 42, 39);
             dgvCustomers.BorderStyle = BorderStyle.None;
-            dataGridViewCellStyle5.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle5.BackColor = Color.FromArgb(16, 44, 41);
-            dataGridViewCellStyle5.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            dataGridViewCellStyle5.ForeColor = Color.White;
-            dataGridViewCellStyle5.SelectionBackColor = SystemColors.Highlight;
-            dataGridViewCellStyle5.SelectionForeColor = SystemColors.HighlightText;
-            dataGridViewCellStyle5.WrapMode = DataGridViewTriState.True;
-            dgvCustomers.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle5;
+            dataGridViewCellStyle2.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle2.BackColor = Color.FromArgb(16, 44, 41);
+            dataGridViewCellStyle2.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            dataGridViewCellStyle2.ForeColor = Color.White;
+            dataGridViewCellStyle2.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle2.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle2.WrapMode = DataGridViewTriState.True;
+            dgvCustomers.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
             dgvCustomers.ColumnHeadersHeight = 45;
             dgvCustomers.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
             dgvCustomers.Columns.AddRange(new DataGridViewColumn[] { colName, ColCompany, Colphone, ColCountry, colStatus });
-            dataGridViewCellStyle6.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle6.BackColor = Color.FromArgb(23, 42, 39);
-            dataGridViewCellStyle6.Font = new Font("Segoe UI", 9F);
-            dataGridViewCellStyle6.ForeColor = Color.White;
-            dataGridViewCellStyle6.SelectionBackColor = Color.FromArgb(8, 123, 87);
-            dataGridViewCellStyle6.SelectionForeColor = Color.White;
-            dataGridViewCellStyle6.WrapMode = DataGridViewTriState.False;
-            dgvCustomers.DefaultCellStyle = dataGridViewCellStyle6;
+            dataGridViewCellStyle3.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle3.BackColor = Color.FromArgb(23, 42, 39);
+            dataGridViewCellStyle3.Font = new Font("Segoe UI", 9F);
+            dataGridViewCellStyle3.ForeColor = Color.White;
+            dataGridViewCellStyle3.SelectionBackColor = Color.FromArgb(8, 123, 87);
+            dataGridViewCellStyle3.SelectionForeColor = Color.White;
+            dataGridViewCellStyle3.WrapMode = DataGridViewTriState.False;
+            dgvCustomers.DefaultCellStyle = dataGridViewCellStyle3;
             dgvCustomers.Dock = DockStyle.Fill;
             dgvCustomers.EnableHeadersVisualStyles = false;
             dgvCustomers.GridColor = Color.FromArgb(41, 65, 59);
@@ -542,6 +554,61 @@
             colStatus.Name = "colStatus";
             colStatus.ReadOnly = true;
             // 
+            // lblEmpNameError
+            // 
+            lblEmpNameError.BackColor = Color.Transparent;
+            lblEmpNameError.ForeColor = Color.FromArgb(255, 107, 107);
+            lblEmpNameError.Location = new Point(21, 84);
+            lblEmpNameError.Name = "lblEmpNameError";
+            lblEmpNameError.Size = new Size(178, 14);
+            lblEmpNameError.TabIndex = 34;
+            // 
+            // labeCompanyerror
+            // 
+            labeCompanyerror.BackColor = Color.Transparent;
+            labeCompanyerror.ForeColor = Color.FromArgb(255, 107, 107);
+            labeCompanyerror.Location = new Point(21, 144);
+            labeCompanyerror.Name = "labeCompanyerror";
+            labeCompanyerror.Size = new Size(178, 14);
+            labeCompanyerror.TabIndex = 35;
+            // 
+            // lblphoneerror
+            // 
+            lblphoneerror.BackColor = Color.Transparent;
+            lblphoneerror.ForeColor = Color.FromArgb(255, 107, 107);
+            lblphoneerror.Location = new Point(23, 204);
+            lblphoneerror.Name = "lblphoneerror";
+            lblphoneerror.Size = new Size(178, 14);
+            lblphoneerror.TabIndex = 36;
+            lblphoneerror.Click += label12_Click;
+            // 
+            // lblerror
+            // 
+            lblerror.BackColor = Color.Transparent;
+            lblerror.ForeColor = Color.FromArgb(255, 107, 107);
+            lblerror.Location = new Point(21, 273);
+            lblerror.Name = "lblerror";
+            lblerror.Size = new Size(178, 14);
+            lblerror.TabIndex = 37;
+            // 
+            // lblcountry
+            // 
+            lblcountry.BackColor = Color.Transparent;
+            lblcountry.ForeColor = Color.FromArgb(255, 107, 107);
+            lblcountry.Location = new Point(20, 343);
+            lblcountry.Name = "lblcountry";
+            lblcountry.Size = new Size(178, 20);
+            lblcountry.TabIndex = 38;
+            // 
+            // lbladress
+            // 
+            lbladress.BackColor = Color.Transparent;
+            lbladress.ForeColor = Color.FromArgb(255, 107, 107);
+            lbladress.Location = new Point(23, 409);
+            lbladress.Name = "lbladress";
+            lbladress.Size = new Size(178, 14);
+            lbladress.TabIndex = 39;
+            // 
             // CustomerControl
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -556,12 +623,12 @@
             pnlHeader.ResumeLayout(false);
             pnlHeader.PerformLayout();
             tlpcard.ResumeLayout(false);
-            pnlCard1.ResumeLayout(false);
-            pnlCard1.PerformLayout();
-            pnlCard2.ResumeLayout(false);
-            pnlCard2.PerformLayout();
             pnlCard3.ResumeLayout(false);
             pnlCard3.PerformLayout();
+            pnlCard2.ResumeLayout(false);
+            pnlCard2.PerformLayout();
+            pnlCard1.ResumeLayout(false);
+            pnlCard1.PerformLayout();
             pnlForm.ResumeLayout(false);
             pnlForm.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)dgvCustomers).EndInit();
@@ -607,5 +674,11 @@
         private DataGridViewTextBoxColumn Colphone;
         private DataGridViewTextBoxColumn ColCountry;
         private DataGridViewTextBoxColumn colStatus;
+        private Label lblEmpNameError;
+        private Label lblphoneerror;
+        private Label labeCompanyerror;
+        private Label lbladress;
+        private Label lblcountry;
+        private Label lblerror;
     }
 }

@@ -12,9 +12,15 @@ namespace MINI_ERP_SYSTEM
         string name, email, phone, companyname, pass;
 
         private void Connect()
-        {
+        { 
+        //    SqlConnection conn = new SqlConnection(
+        //        @"Data Source=localhost\SQLEXPRESS;Initial Catalog=GarmentsERP;Integrated Security=True;TrustServerCertificate=True;");
             SqlConnection conn = new SqlConnection(
-                @"Data Source=localhost\SQLEXPRESS;Initial Catalog=GarmentsERP;Integrated Security=True;TrustServerCertificate=True;");
+               @"Data Source=192.168.0.191,1433;
+Initial Catalog=GarmentsERP;
+User ID=erpuser;
+Password=1234;
+TrustServerCertificate=True;");
 
             conn.Open();
 
@@ -46,6 +52,11 @@ namespace MINI_ERP_SYSTEM
 
             if (txtemail.Text == "")
                 lblemailerror.Text = "Please enter your email";
+
+            else if (!System.Text.RegularExpressions.Regex.IsMatch(
+                txtemail.Text.Trim(),
+                @"^[^@\s]+@[^@\s]+\.[^@\s]+$")) ;
+
             else
                 email = txtemail.Text;
 
@@ -79,9 +90,10 @@ namespace MINI_ERP_SYSTEM
                 MessageBox.Show("Registation Successful");
 
                 Connect();
+                //LoginForm login = new LoginForm();
+                //login.ShowDialog();
             }
-            LoginForm login=new LoginForm();
-            login.ShowDialog();
+           
         }
     }
 }

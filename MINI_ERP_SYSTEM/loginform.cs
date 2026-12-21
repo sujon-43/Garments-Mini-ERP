@@ -9,8 +9,14 @@ namespace MINI_ERP_SYSTEM
         //private string uname = "Sujon", pass = "1234";
         private void Connect()
         {
+            //    SqlConnection conn = new SqlConnection(
+            //        @"Data Source=localhost\SQLEXPRESS;Initial Catalog=GarmentsERP;Integrated Security=True;TrustServerCertificate=True;");
             SqlConnection conn = new SqlConnection(
-                @"Data Source=localhost\SQLEXPRESS;Initial Catalog=GarmentsERP;Integrated Security=True;TrustServerCertificate=True;");
+                 @"Data Source=192.168.0.191,1433;
+      Initial Catalog=GarmentsERP;
+      User ID=erpuser;
+      Password=1234;
+      TrustServerCertificate=True;");
 
             conn.Open();
 
