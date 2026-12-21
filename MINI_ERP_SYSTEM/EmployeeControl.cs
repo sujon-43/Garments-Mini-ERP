@@ -5,15 +5,40 @@ using System.Data;
 using System.Drawing;
 using System.Text;
 using System.Windows.Forms;
+using Microsoft.Data.SqlClient;
 
 namespace MINI_ERP_SYSTEM
 {
     public partial class EmployeeControl : UserControl
     {
-        //public EmployeeControl()
-        //{
-        //    InitializeComponent();
-        //}
+        public EmployeeControl()
+        {
+            InitializeComponent();
+            LoadEmployees();
+            this.Dock = DockStyle.Fill;
+            this.BackColor = Color.FromArgb(16, 25, 24);
+        }
+        private void LoadEmployees()
+        {
+            SqlConnection conn = new SqlConnection(@"Data Source=localhost\SQLEXPRESS;Initial Catalog=GarmentsERP;Integrated Security=True;TrustServerCertificate=True;");
+            conn.Open();
+            string query = "SELECT * FROM Employees";
+            SqlCommand cmd = new SqlCommand(query, conn);
+            SqlDataReader reader = cmd.ExecuteReader();
+            dgvEmployees.Rows.Clear();
+            while (reader.Read())
+            {
+                dgvEmployees.Rows.Add(
+                    reader["EmployeeID"],
+                    reader["EmployeeName"],
+                    reader["Department"],
+                    reader["Phone"],
+                    reader["Status"],
+                    reader["Designation"]
+                );
+            }
+            conn.Close();
+        }
 
         private void InitializeComponent()
         {

@@ -20,13 +20,7 @@
             base.Dispose(disposing);
         }
 
-        public EmployeeControl()
-        {
-            InitializeComponent();
-
-            this.Dock = DockStyle.Fill;
-            this.BackColor = Color.FromArgb(16, 25, 24);
-        }
+        
         private Panel pnlEmployeeHeader;
         private Label lblEmployeeSubtitle;
         private Label lblEmployeeTitle;

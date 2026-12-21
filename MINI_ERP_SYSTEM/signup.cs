@@ -22,7 +22,7 @@ namespace MINI_ERP_SYSTEM
 
             SqlCommand cmd = new SqlCommand(query, conn);
             cmd.ExecuteNonQuery();
-            MessageBox.Show("Account Created");
+            //MessageBox.Show("Account Created");
             conn.Close();
         }
 
@@ -80,6 +80,8 @@ namespace MINI_ERP_SYSTEM
 
                 Connect();
             }
+            LoginForm login=new LoginForm();
+            login.ShowDialog();
         }
     }
 }
