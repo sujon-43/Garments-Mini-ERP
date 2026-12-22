@@ -40,5 +40,7 @@ namespace MINI_ERP_SYSTEM
             cmbStatus.SelectedIndex = -1;
 
         }
+
+        
     }
 }

@@ -29,8 +29,8 @@
         private void InitializeComponent()
         {
             pnlDepartmentHeader = new Panel();
-            label1 = new Label();
             label2 = new Label();
+            label1 = new Label();
             txtDepartmentName = new TextBox();
             label3 = new Label();
             label4 = new Label();
@@ -55,6 +55,16 @@
             pnlDepartmentHeader.Size = new Size(610, 100);
             pnlDepartmentHeader.TabIndex = 0;
             // 
+            // label2
+            // 
+            label2.AutoSize = true;
+            label2.ForeColor = Color.FromArgb(167, 189, 181);
+            label2.Location = new Point(27, 55);
+            label2.Name = "label2";
+            label2.Size = new Size(293, 23);
+            label2.TabIndex = 1;
+            label2.Text = "Create a new company department";
+            // 
             // label1
             // 
             label1.AutoSize = true;
@@ -62,19 +72,9 @@
             label1.ForeColor = Color.White;
             label1.Location = new Point(25, 20);
             label1.Name = "label1";
-            label1.Size = new Size(248, 31);
+            label1.Size = new Size(318, 40);
             label1.TabIndex = 1;
             label1.Text = "Add New Department";
-            // 
-            // label2
-            // 
-            label2.AutoSize = true;
-            label2.ForeColor = Color.FromArgb(167, 189, 181);
-            label2.Location = new Point(27, 55);
-            label2.Name = "label2";
-            label2.Size = new Size(223, 17);
-            label2.TabIndex = 1;
-            label2.Text = "Create a new company department";
             // 
             // txtDepartmentName
             // 
@@ -84,8 +84,7 @@
             txtDepartmentName.ForeColor = Color.White;
             txtDepartmentName.Location = new Point(30, 158);
             txtDepartmentName.Name = "txtDepartmentName";
-            txtDepartmentName.ReadOnly = true;
-            txtDepartmentName.Size = new Size(475, 25);
+            txtDepartmentName.Size = new Size(475, 29);
             txtDepartmentName.TabIndex = 5;
             // 
             // label3
@@ -95,7 +94,7 @@
             label3.ForeColor = Color.White;
             label3.Location = new Point(30, 125);
             label3.Name = "label3";
-            label3.Size = new Size(122, 17);
+            label3.Size = new Size(160, 23);
             label3.TabIndex = 4;
             label3.Text = "Department Name";
             // 
@@ -106,7 +105,7 @@
             label4.ForeColor = Color.White;
             label4.Location = new Point(30, 203);
             label4.Name = "label4";
-            label4.Size = new Size(118, 17);
+            label4.Size = new Size(155, 23);
             label4.TabIndex = 6;
             label4.Text = "Department Head";
             // 
@@ -120,7 +119,7 @@
             cmbDepartmentHead.FormattingEnabled = true;
             cmbDepartmentHead.Location = new Point(30, 238);
             cmbDepartmentHead.Name = "cmbDepartmentHead";
-            cmbDepartmentHead.Size = new Size(173, 25);
+            cmbDepartmentHead.Size = new Size(173, 29);
             cmbDepartmentHead.TabIndex = 10;
             // 
             // label5
@@ -130,7 +129,7 @@
             label5.ForeColor = Color.White;
             label5.Location = new Point(30, 289);
             label5.Name = "label5";
-            label5.Size = new Size(79, 17);
+            label5.Size = new Size(102, 23);
             label5.TabIndex = 11;
             label5.Text = "Description";
             // 
@@ -152,7 +151,7 @@
             label6.ForeColor = Color.White;
             label6.Location = new Point(30, 455);
             label6.Name = "label6";
-            label6.Size = new Size(124, 17);
+            label6.Size = new Size(163, 23);
             label6.TabIndex = 13;
             label6.Text = "Department Status";
             // 
@@ -167,7 +166,7 @@
             cmbStatus.Items.AddRange(new object[] { "Active", "Inactive" });
             cmbStatus.Location = new Point(30, 495);
             cmbStatus.Name = "cmbStatus";
-            cmbStatus.Size = new Size(173, 25);
+            cmbStatus.Size = new Size(173, 29);
             cmbStatus.TabIndex = 14;
             // 
             // btnCancelDepartment
@@ -202,10 +201,11 @@
             btnSaveDepartment.TabIndex = 24;
             btnSaveDepartment.Text = "Save Department";
             btnSaveDepartment.UseVisualStyleBackColor = false;
+            btnSaveDepartment.Click += btnSaveDepartment_Click;
             // 
             // AddDepartmentForm
             // 
-            AutoScaleDimensions = new SizeF(8F, 17F);
+            AutoScaleDimensions = new SizeF(10F, 21F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.FromArgb(13, 27, 25);
             ClientSize = new Size(610, 636);

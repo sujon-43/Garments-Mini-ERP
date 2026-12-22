@@ -28,9 +28,9 @@
         /// </summary>
         private void InitializeComponent()
         {
-            DataGridViewCellStyle dataGridViewCellStyle4 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle5 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle6 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle10 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle11 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle12 = new DataGridViewCellStyle();
             pnlHeader = new Panel();
             btnMark = new Button();
             lblEmployeeSubtitle = new Label();
@@ -85,8 +85,9 @@
             pnlHeader.Controls.Add(lblEmployeeTitle);
             pnlHeader.Dock = DockStyle.Top;
             pnlHeader.Location = new Point(0, 0);
+            pnlHeader.Margin = new Padding(3, 4, 3, 4);
             pnlHeader.Name = "pnlHeader";
-            pnlHeader.Size = new Size(1239, 89);
+            pnlHeader.Size = new Size(1416, 119);
             pnlHeader.TabIndex = 0;
             // 
             // btnMark
@@ -99,9 +100,10 @@
             btnMark.FlatStyle = FlatStyle.Flat;
             btnMark.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnMark.ForeColor = Color.White;
-            btnMark.Location = new Point(1016, 27);
+            btnMark.Location = new Point(1161, 36);
+            btnMark.Margin = new Padding(3, 4, 3, 4);
             btnMark.Name = "btnMark";
-            btnMark.Size = new Size(175, 40);
+            btnMark.Size = new Size(200, 53);
             btnMark.TabIndex = 4;
             btnMark.Text = "Mark Attendance";
             btnMark.UseVisualStyleBackColor = false;
@@ -111,9 +113,9 @@
             lblEmployeeSubtitle.AutoSize = true;
             lblEmployeeSubtitle.BackColor = Color.Transparent;
             lblEmployeeSubtitle.ForeColor = Color.FromArgb(184, 209, 206);
-            lblEmployeeSubtitle.Location = new Point(18, 61);
+            lblEmployeeSubtitle.Location = new Point(21, 81);
             lblEmployeeSubtitle.Name = "lblEmployeeSubtitle";
-            lblEmployeeSubtitle.Size = new Size(195, 15);
+            lblEmployeeSubtitle.Size = new Size(239, 20);
             lblEmployeeSubtitle.TabIndex = 2;
             lblEmployeeSubtitle.Text = "Track daily check-in and check-out.";
             // 
@@ -123,9 +125,9 @@
             lblEmployeeTitle.BackColor = Color.Transparent;
             lblEmployeeTitle.Font = new Font("Segoe UI", 20.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblEmployeeTitle.ForeColor = Color.FromArgb(53, 217, 208);
-            lblEmployeeTitle.Location = new Point(18, 14);
+            lblEmployeeTitle.Location = new Point(21, 19);
             lblEmployeeTitle.Name = "lblEmployeeTitle";
-            lblEmployeeTitle.Size = new Size(164, 37);
+            lblEmployeeTitle.Size = new Size(202, 46);
             lblEmployeeTitle.TabIndex = 3;
             lblEmployeeTitle.Text = "Attendance";
             // 
@@ -139,12 +141,13 @@
             tlpStats.Controls.Add(pnlCard2, 1, 0);
             tlpStats.Controls.Add(pnlCard1, 0, 0);
             tlpStats.Dock = DockStyle.Top;
-            tlpStats.Location = new Point(0, 89);
+            tlpStats.Location = new Point(0, 119);
+            tlpStats.Margin = new Padding(3, 4, 3, 4);
             tlpStats.Name = "tlpStats";
             tlpStats.RowCount = 1;
             tlpStats.RowStyles.Add(new RowStyle(SizeType.Percent, 100F));
-            tlpStats.RowStyles.Add(new RowStyle(SizeType.Absolute, 20F));
-            tlpStats.Size = new Size(1239, 135);
+            tlpStats.RowStyles.Add(new RowStyle(SizeType.Absolute, 180F));
+            tlpStats.Size = new Size(1416, 180);
             tlpStats.TabIndex = 8;
             // 
             // pnlCard3
@@ -153,10 +156,10 @@
             pnlCard3.Controls.Add(lblLeave);
             pnlCard3.Controls.Add(label2);
             pnlCard3.Dock = DockStyle.Fill;
-            pnlCard3.Location = new Point(825, 8);
-            pnlCard3.Margin = new Padding(0, 8, 8, 8);
+            pnlCard3.Location = new Point(943, 11);
+            pnlCard3.Margin = new Padding(0, 11, 9, 11);
             pnlCard3.Name = "pnlCard3";
-            pnlCard3.Size = new Size(406, 119);
+            pnlCard3.Size = new Size(464, 158);
             pnlCard3.TabIndex = 0;
             // 
             // lblLeave
@@ -165,9 +168,9 @@
             lblLeave.BackColor = Color.Transparent;
             lblLeave.Font = new Font("Segoe UI", 24F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblLeave.ForeColor = SystemColors.ButtonHighlight;
-            lblLeave.Location = new Point(154, 47);
+            lblLeave.Location = new Point(176, 63);
             lblLeave.Name = "lblLeave";
-            lblLeave.Size = new Size(56, 45);
+            lblLeave.Size = new Size(69, 54);
             lblLeave.TabIndex = 12;
             lblLeave.Text = "00";
             // 
@@ -177,9 +180,9 @@
             label2.BackColor = Color.Transparent;
             label2.Font = new Font("Segoe UI", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label2.ForeColor = Color.FromArgb(213, 227, 224);
-            label2.Location = new Point(154, 16);
+            label2.Location = new Point(176, 21);
             label2.Name = "label2";
-            label2.Size = new Size(70, 20);
+            label2.Size = new Size(90, 25);
             label2.TabIndex = 13;
             label2.Text = "On Leave";
             // 
@@ -189,10 +192,10 @@
             pnlCard2.Controls.Add(lblAbsent);
             pnlCard2.Controls.Add(label3);
             pnlCard2.Dock = DockStyle.Fill;
-            pnlCard2.Location = new Point(412, 8);
-            pnlCard2.Margin = new Padding(0, 8, 8, 8);
+            pnlCard2.Location = new Point(471, 11);
+            pnlCard2.Margin = new Padding(0, 11, 9, 11);
             pnlCard2.Name = "pnlCard2";
-            pnlCard2.Size = new Size(405, 119);
+            pnlCard2.Size = new Size(463, 158);
             pnlCard2.TabIndex = 0;
             // 
             // lblAbsent
@@ -201,9 +204,9 @@
             lblAbsent.BackColor = Color.Transparent;
             lblAbsent.Font = new Font("Segoe UI", 24F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblAbsent.ForeColor = SystemColors.ButtonHighlight;
-            lblAbsent.Location = new Point(152, 47);
+            lblAbsent.Location = new Point(174, 63);
             lblAbsent.Name = "lblAbsent";
-            lblAbsent.Size = new Size(56, 45);
+            lblAbsent.Size = new Size(69, 54);
             lblAbsent.TabIndex = 10;
             lblAbsent.Text = "00";
             // 
@@ -213,9 +216,9 @@
             label3.BackColor = Color.Transparent;
             label3.Font = new Font("Segoe UI", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label3.ForeColor = Color.FromArgb(213, 227, 224);
-            label3.Location = new Point(152, 16);
+            label3.Location = new Point(174, 21);
             label3.Name = "label3";
-            label3.Size = new Size(99, 20);
+            label3.Size = new Size(124, 25);
             label3.TabIndex = 11;
             label3.Text = "Absent Today";
             // 
@@ -225,10 +228,10 @@
             pnlCard1.Controls.Add(lblPresent);
             pnlCard1.Controls.Add(label4);
             pnlCard1.Dock = DockStyle.Fill;
-            pnlCard1.Location = new Point(0, 8);
-            pnlCard1.Margin = new Padding(0, 8, 8, 8);
+            pnlCard1.Location = new Point(0, 11);
+            pnlCard1.Margin = new Padding(0, 11, 9, 11);
             pnlCard1.Name = "pnlCard1";
-            pnlCard1.Size = new Size(404, 119);
+            pnlCard1.Size = new Size(462, 158);
             pnlCard1.TabIndex = 0;
             // 
             // lblPresent
@@ -237,9 +240,9 @@
             lblPresent.BackColor = Color.Transparent;
             lblPresent.Font = new Font("Segoe UI", 24F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblPresent.ForeColor = SystemColors.ButtonHighlight;
-            lblPresent.Location = new Point(137, 52);
+            lblPresent.Location = new Point(157, 69);
             lblPresent.Name = "lblPresent";
-            lblPresent.Size = new Size(56, 45);
+            lblPresent.Size = new Size(69, 54);
             lblPresent.TabIndex = 8;
             lblPresent.Text = "00";
             // 
@@ -249,9 +252,9 @@
             label4.BackColor = Color.Transparent;
             label4.Font = new Font("Segoe UI", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label4.ForeColor = Color.FromArgb(213, 227, 224);
-            label4.Location = new Point(137, 21);
+            label4.Location = new Point(157, 28);
             label4.Name = "label4";
-            label4.Size = new Size(101, 20);
+            label4.Size = new Size(129, 25);
             label4.TabIndex = 9;
             label4.Text = "Present Today";
             // 
@@ -260,80 +263,88 @@
             pnlBody.Controls.Add(dgvAttendance);
             pnlBody.Controls.Add(pnlForm);
             pnlBody.Dock = DockStyle.Fill;
-            pnlBody.Location = new Point(0, 224);
+            pnlBody.Location = new Point(0, 299);
+            pnlBody.Margin = new Padding(3, 4, 3, 4);
             pnlBody.Name = "pnlBody";
-            pnlBody.Padding = new Padding(0, 16, 0, 0);
-            pnlBody.Size = new Size(1239, 588);
+            pnlBody.Padding = new Padding(0, 21, 0, 0);
+            pnlBody.Size = new Size(1416, 784);
             pnlBody.TabIndex = 14;
             // 
             // dgvAttendance
             // 
             dgvAttendance.AllowUserToAddRows = false;
             dgvAttendance.AllowUserToDeleteRows = false;
-            dataGridViewCellStyle4.BackColor = Color.FromArgb(27, 51, 46);
-            dataGridViewCellStyle4.ForeColor = Color.White;
-            dgvAttendance.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle4;
+            dataGridViewCellStyle10.BackColor = Color.FromArgb(27, 51, 46);
+            dataGridViewCellStyle10.ForeColor = Color.White;
+            dgvAttendance.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle10;
             dgvAttendance.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             dgvAttendance.BackgroundColor = Color.FromArgb(23, 42, 39);
             dgvAttendance.BorderStyle = BorderStyle.None;
-            dataGridViewCellStyle5.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle5.BackColor = Color.FromArgb(16, 44, 41);
-            dataGridViewCellStyle5.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            dataGridViewCellStyle5.ForeColor = Color.White;
-            dataGridViewCellStyle5.SelectionBackColor = SystemColors.Highlight;
-            dataGridViewCellStyle5.SelectionForeColor = SystemColors.HighlightText;
-            dataGridViewCellStyle5.WrapMode = DataGridViewTriState.True;
-            dgvAttendance.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle5;
+            dataGridViewCellStyle11.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle11.BackColor = Color.FromArgb(16, 44, 41);
+            dataGridViewCellStyle11.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            dataGridViewCellStyle11.ForeColor = Color.White;
+            dataGridViewCellStyle11.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle11.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle11.WrapMode = DataGridViewTriState.True;
+            dgvAttendance.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle11;
             dgvAttendance.ColumnHeadersHeight = 45;
             dgvAttendance.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
             dgvAttendance.Columns.AddRange(new DataGridViewColumn[] { colEmpId, colName, colDept, colCheckIn, colStatus });
-            dataGridViewCellStyle6.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle6.BackColor = Color.FromArgb(23, 42, 39);
-            dataGridViewCellStyle6.Font = new Font("Segoe UI", 9F);
-            dataGridViewCellStyle6.ForeColor = Color.White;
-            dataGridViewCellStyle6.SelectionBackColor = Color.FromArgb(8, 123, 87);
-            dataGridViewCellStyle6.SelectionForeColor = Color.White;
-            dataGridViewCellStyle6.WrapMode = DataGridViewTriState.False;
-            dgvAttendance.DefaultCellStyle = dataGridViewCellStyle6;
+            dataGridViewCellStyle12.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle12.BackColor = Color.FromArgb(23, 42, 39);
+            dataGridViewCellStyle12.Font = new Font("Segoe UI", 9F);
+            dataGridViewCellStyle12.ForeColor = Color.White;
+            dataGridViewCellStyle12.SelectionBackColor = Color.FromArgb(8, 123, 87);
+            dataGridViewCellStyle12.SelectionForeColor = Color.White;
+            dataGridViewCellStyle12.WrapMode = DataGridViewTriState.False;
+            dgvAttendance.DefaultCellStyle = dataGridViewCellStyle12;
             dgvAttendance.Dock = DockStyle.Fill;
             dgvAttendance.EnableHeadersVisualStyles = false;
             dgvAttendance.GridColor = Color.FromArgb(41, 65, 59);
-            dgvAttendance.Location = new Point(0, 16);
+            dgvAttendance.Location = new Point(0, 21);
+            dgvAttendance.Margin = new Padding(3, 4, 3, 4);
             dgvAttendance.Name = "dgvAttendance";
             dgvAttendance.ReadOnly = true;
             dgvAttendance.RowHeadersVisible = false;
+            dgvAttendance.RowHeadersWidth = 51;
             dgvAttendance.RowTemplate.Height = 40;
             dgvAttendance.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dgvAttendance.Size = new Size(825, 572);
+            dgvAttendance.Size = new Size(943, 763);
             dgvAttendance.TabIndex = 13;
             // 
             // colEmpId
             // 
             colEmpId.HeaderText = "Emp ID";
+            colEmpId.MinimumWidth = 6;
             colEmpId.Name = "colEmpId";
             colEmpId.ReadOnly = true;
             // 
             // colName
             // 
             colName.HeaderText = "Name";
+            colName.MinimumWidth = 6;
             colName.Name = "colName";
             colName.ReadOnly = true;
             // 
             // colDept
             // 
             colDept.HeaderText = "Department";
+            colDept.MinimumWidth = 6;
             colDept.Name = "colDept";
             colDept.ReadOnly = true;
             // 
             // colCheckIn
             // 
             colCheckIn.HeaderText = "Check-in";
+            colCheckIn.MinimumWidth = 6;
             colCheckIn.Name = "colCheckIn";
             colCheckIn.ReadOnly = true;
             // 
             // colStatus
             // 
             colStatus.HeaderText = "Status";
+            colStatus.MinimumWidth = 6;
             colStatus.Name = "colStatus";
             colStatus.ReadOnly = true;
             // 
@@ -354,9 +365,10 @@
             pnlForm.Controls.Add(label1);
             pnlForm.Controls.Add(label5);
             pnlForm.Dock = DockStyle.Right;
-            pnlForm.Location = new Point(825, 16);
+            pnlForm.Location = new Point(943, 21);
+            pnlForm.Margin = new Padding(3, 4, 3, 4);
             pnlForm.Name = "pnlForm";
-            pnlForm.Size = new Size(414, 572);
+            pnlForm.Size = new Size(473, 763);
             pnlForm.TabIndex = 0;
             // 
             // btnClear
@@ -368,9 +380,10 @@
             btnClear.FlatStyle = FlatStyle.Flat;
             btnClear.Font = new Font("Segoe UI", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnClear.ForeColor = Color.White;
-            btnClear.Location = new Point(232, 511);
+            btnClear.Location = new Point(249, 539);
+            btnClear.Margin = new Padding(3, 4, 3, 4);
             btnClear.Name = "btnClear";
-            btnClear.Size = new Size(148, 48);
+            btnClear.Size = new Size(169, 64);
             btnClear.TabIndex = 25;
             btnClear.Text = "Clear";
             btnClear.UseVisualStyleBackColor = false;
@@ -385,12 +398,14 @@
             btnSave.FlatStyle = FlatStyle.Flat;
             btnSave.Font = new Font("Segoe UI", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnSave.ForeColor = Color.White;
-            btnSave.Location = new Point(24, 511);
+            btnSave.Location = new Point(27, 539);
+            btnSave.Margin = new Padding(3, 4, 3, 4);
             btnSave.Name = "btnSave";
-            btnSave.Size = new Size(154, 48);
+            btnSave.Size = new Size(176, 64);
             btnSave.TabIndex = 24;
             btnSave.Text = "Save";
             btnSave.UseVisualStyleBackColor = false;
+            //btnSave.Click += btnSave_Click;
             // 
             // cmbStatus
             // 
@@ -401,9 +416,10 @@
             cmbStatus.ForeColor = Color.White;
             cmbStatus.FormattingEnabled = true;
             cmbStatus.Items.AddRange(new object[] { "Present", "Absent", "Leave" });
-            cmbStatus.Location = new Point(22, 453);
+            cmbStatus.Location = new Point(27, 477);
+            cmbStatus.Margin = new Padding(3, 4, 3, 4);
             cmbStatus.Name = "cmbStatus";
-            cmbStatus.Size = new Size(202, 25);
+            cmbStatus.Size = new Size(230, 29);
             cmbStatus.TabIndex = 23;
             // 
             // label9
@@ -411,19 +427,20 @@
             label9.AutoSize = true;
             label9.BackColor = Color.Transparent;
             label9.ForeColor = Color.White;
-            label9.Location = new Point(22, 422);
+            label9.Location = new Point(25, 453);
             label9.Name = "label9";
-            label9.Size = new Size(39, 15);
+            label9.Size = new Size(49, 20);
             label9.TabIndex = 22;
             label9.Text = "Status";
             // 
             // dtpCheckOut
             // 
             dtpCheckOut.Format = DateTimePickerFormat.Time;
-            dtpCheckOut.Location = new Point(22, 379);
+            dtpCheckOut.Location = new Point(25, 390);
+            dtpCheckOut.Margin = new Padding(3, 4, 3, 4);
             dtpCheckOut.Name = "dtpCheckOut";
             dtpCheckOut.ShowUpDown = true;
-            dtpCheckOut.Size = new Size(200, 23);
+            dtpCheckOut.Size = new Size(228, 27);
             dtpCheckOut.TabIndex = 20;
             // 
             // label7
@@ -431,19 +448,20 @@
             label7.AutoSize = true;
             label7.BackColor = Color.Transparent;
             label7.ForeColor = Color.White;
-            label7.Location = new Point(22, 336);
+            label7.Location = new Point(25, 366);
             label7.Name = "label7";
-            label7.Size = new Size(92, 15);
+            label7.Size = new Size(112, 20);
             label7.TabIndex = 19;
             label7.Text = "Check-Out time";
             // 
             // dtpCheckIn
             // 
             dtpCheckIn.Format = DateTimePickerFormat.Time;
-            dtpCheckIn.Location = new Point(22, 294);
+            dtpCheckIn.Location = new Point(27, 305);
+            dtpCheckIn.Margin = new Padding(3, 4, 3, 4);
             dtpCheckIn.Name = "dtpCheckIn";
             dtpCheckIn.ShowUpDown = true;
-            dtpCheckIn.Size = new Size(200, 23);
+            dtpCheckIn.Size = new Size(228, 27);
             dtpCheckIn.TabIndex = 18;
             // 
             // label6
@@ -451,9 +469,9 @@
             label6.AutoSize = true;
             label6.BackColor = Color.Transparent;
             label6.ForeColor = Color.White;
-            label6.Location = new Point(24, 259);
+            label6.Location = new Point(25, 269);
             label6.Name = "label6";
-            label6.Size = new Size(82, 15);
+            label6.Size = new Size(100, 20);
             label6.TabIndex = 17;
             label6.Text = "Check-in time";
             label6.Click += label6_Click;
@@ -465,9 +483,10 @@
             dtpDate.CalendarMonthBackground = Color.FromArgb(36, 59, 64);
             dtpDate.CalendarTrailingForeColor = Color.Gray;
             dtpDate.Format = DateTimePickerFormat.Short;
-            dtpDate.Location = new Point(22, 216);
+            dtpDate.Location = new Point(25, 215);
+            dtpDate.Margin = new Padding(3, 4, 3, 4);
             dtpDate.Name = "dtpDate";
-            dtpDate.Size = new Size(200, 23);
+            dtpDate.Size = new Size(228, 27);
             dtpDate.TabIndex = 16;
             // 
             // label8
@@ -475,9 +494,9 @@
             label8.AutoSize = true;
             label8.BackColor = Color.Transparent;
             label8.ForeColor = Color.White;
-            label8.Location = new Point(22, 181);
+            label8.Location = new Point(25, 191);
             label8.Name = "label8";
-            label8.Size = new Size(34, 15);
+            label8.Size = new Size(45, 20);
             label8.TabIndex = 15;
             label8.Text = " Date";
             // 
@@ -487,9 +506,10 @@
             txtEmpId.BorderStyle = BorderStyle.FixedSingle;
             txtEmpId.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             txtEmpId.ForeColor = Color.White;
-            txtEmpId.Location = new Point(22, 140);
+            txtEmpId.Location = new Point(25, 136);
+            txtEmpId.Margin = new Padding(3, 4, 3, 4);
             txtEmpId.Name = "txtEmpId";
-            txtEmpId.Size = new Size(318, 25);
+            txtEmpId.Size = new Size(363, 29);
             txtEmpId.TabIndex = 8;
             // 
             // txtEmpName
@@ -498,10 +518,11 @@
             txtEmpName.BorderStyle = BorderStyle.FixedSingle;
             txtEmpName.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             txtEmpName.ForeColor = Color.White;
-            txtEmpName.Location = new Point(22, 55);
+            txtEmpName.Location = new Point(25, 56);
+            txtEmpName.Margin = new Padding(3, 4, 3, 4);
             txtEmpName.Name = "txtEmpName";
             txtEmpName.ReadOnly = true;
-            txtEmpName.Size = new Size(318, 25);
+            txtEmpName.Size = new Size(363, 29);
             txtEmpName.TabIndex = 7;
             // 
             // label1
@@ -509,9 +530,9 @@
             label1.AutoSize = true;
             label1.BackColor = Color.Transparent;
             label1.ForeColor = Color.White;
-            label1.Location = new Point(22, 24);
+            label1.Location = new Point(25, 32);
             label1.Name = "label1";
-            label1.Size = new Size(94, 15);
+            label1.Size = new Size(119, 20);
             label1.TabIndex = 6;
             label1.Text = "Employee Name";
             // 
@@ -520,22 +541,23 @@
             label5.AutoSize = true;
             label5.BackColor = Color.Transparent;
             label5.ForeColor = Color.White;
-            label5.Location = new Point(22, 104);
+            label5.Location = new Point(25, 112);
             label5.Name = "label5";
-            label5.Size = new Size(73, 15);
+            label5.Size = new Size(94, 20);
             label5.TabIndex = 5;
             label5.Text = "Employee ID";
             // 
             // AttendanceControl
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.FromArgb(19, 28, 27);
             Controls.Add(pnlBody);
             Controls.Add(tlpStats);
             Controls.Add(pnlHeader);
+            Margin = new Padding(3, 4, 3, 4);
             Name = "AttendanceControl";
-            Size = new Size(1239, 812);
+            Size = new Size(1416, 1083);
             pnlHeader.ResumeLayout(false);
             pnlHeader.PerformLayout();
             tlpStats.ResumeLayout(false);
