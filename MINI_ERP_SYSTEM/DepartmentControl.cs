@@ -39,6 +39,7 @@ namespace MINI_ERP_SYSTEM
         {
             AddDepartmentForm adddept=new AddDepartmentForm();
             adddept.ShowDialog();
+            LoadDepartments();
         }
     }
 }
