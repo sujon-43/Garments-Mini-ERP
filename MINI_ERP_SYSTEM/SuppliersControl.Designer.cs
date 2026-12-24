@@ -28,9 +28,9 @@
         /// </summary>
         private void InitializeComponent()
         {
-            DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle3 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle4 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle5 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle6 = new DataGridViewCellStyle();
             pnlHeader = new Panel();
             label1 = new Label();
             btnAddSupplier = new Button();
@@ -62,7 +62,7 @@
             label8 = new Label();
             txtName = new TextBox();
             label10 = new Label();
-            dgvCustomers = new DataGridView();
+            dgvSupplier = new DataGridView();
             colSupplierId = new DataGridViewTextBoxColumn();
             colSupplierName = new DataGridViewTextBoxColumn();
             colContactPerson = new DataGridViewTextBoxColumn();
@@ -75,7 +75,7 @@
             pnlCard2.SuspendLayout();
             pnlCard1.SuspendLayout();
             pnlForm.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)dgvCustomers).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)dgvSupplier).BeginInit();
             SuspendLayout();
             // 
             // pnlHeader
@@ -87,8 +87,9 @@
             pnlHeader.Controls.Add(lblEmployeeTitle);
             pnlHeader.Dock = DockStyle.Top;
             pnlHeader.Location = new Point(0, 0);
+            pnlHeader.Margin = new Padding(3, 4, 3, 4);
             pnlHeader.Name = "pnlHeader";
-            pnlHeader.Size = new Size(1100, 89);
+            pnlHeader.Size = new Size(1257, 119);
             pnlHeader.TabIndex = 3;
             // 
             // label1
@@ -96,9 +97,9 @@
             label1.AutoSize = true;
             label1.BackColor = Color.Transparent;
             label1.ForeColor = Color.FromArgb(184, 209, 206);
-            label1.Location = new Point(24, 54);
+            label1.Location = new Point(27, 72);
             label1.Name = "label1";
-            label1.Size = new Size(202, 15);
+            label1.Size = new Size(256, 20);
             label1.TabIndex = 5;
             label1.Text = "manage fabric and material suppliers";
             // 
@@ -112,9 +113,10 @@
             btnAddSupplier.FlatStyle = FlatStyle.Flat;
             btnAddSupplier.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnAddSupplier.ForeColor = Color.White;
-            btnAddSupplier.Location = new Point(905, 29);
+            btnAddSupplier.Location = new Point(1034, 39);
+            btnAddSupplier.Margin = new Padding(3, 4, 3, 4);
             btnAddSupplier.Name = "btnAddSupplier";
-            btnAddSupplier.Size = new Size(175, 40);
+            btnAddSupplier.Size = new Size(200, 53);
             btnAddSupplier.TabIndex = 4;
             btnAddSupplier.Text = "Add Supplier";
             btnAddSupplier.UseVisualStyleBackColor = false;
@@ -124,9 +126,9 @@
             lblEmployeeSubtitle.AutoSize = true;
             lblEmployeeSubtitle.BackColor = Color.Transparent;
             lblEmployeeSubtitle.ForeColor = Color.FromArgb(184, 209, 206);
-            lblEmployeeSubtitle.Location = new Point(18, 63);
+            lblEmployeeSubtitle.Location = new Point(21, 84);
             lblEmployeeSubtitle.Name = "lblEmployeeSubtitle";
-            lblEmployeeSubtitle.Size = new Size(0, 15);
+            lblEmployeeSubtitle.Size = new Size(0, 20);
             lblEmployeeSubtitle.TabIndex = 2;
             // 
             // lblEmployeeTitle
@@ -135,9 +137,9 @@
             lblEmployeeTitle.BackColor = Color.Transparent;
             lblEmployeeTitle.Font = new Font("Segoe UI", 21.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblEmployeeTitle.ForeColor = Color.FromArgb(53, 217, 208);
-            lblEmployeeTitle.Location = new Point(18, 14);
+            lblEmployeeTitle.Location = new Point(21, 19);
             lblEmployeeTitle.Name = "lblEmployeeTitle";
-            lblEmployeeTitle.Size = new Size(144, 40);
+            lblEmployeeTitle.Size = new Size(184, 50);
             lblEmployeeTitle.TabIndex = 3;
             lblEmployeeTitle.Text = "Suppliers";
             lblEmployeeTitle.TextAlign = ContentAlignment.MiddleLeft;
@@ -152,12 +154,13 @@
             tableLayoutPanel1.Controls.Add(pnlCard2, 1, 0);
             tableLayoutPanel1.Controls.Add(pnlCard1, 0, 0);
             tableLayoutPanel1.Dock = DockStyle.Top;
-            tableLayoutPanel1.Location = new Point(0, 89);
+            tableLayoutPanel1.Location = new Point(0, 119);
+            tableLayoutPanel1.Margin = new Padding(3, 4, 3, 4);
             tableLayoutPanel1.Name = "tableLayoutPanel1";
             tableLayoutPanel1.RowCount = 1;
             tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Percent, 100F));
-            tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Absolute, 20F));
-            tableLayoutPanel1.Size = new Size(1100, 129);
+            tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Absolute, 172F));
+            tableLayoutPanel1.Size = new Size(1257, 172);
             tableLayoutPanel1.TabIndex = 6;
             // 
             // pnlCard3
@@ -166,10 +169,10 @@
             pnlCard3.Controls.Add(lblActiveSupplier);
             pnlCard3.Controls.Add(label2);
             pnlCard3.Dock = DockStyle.Fill;
-            pnlCard3.Location = new Point(732, 8);
-            pnlCard3.Margin = new Padding(0, 8, 8, 8);
+            pnlCard3.Location = new Point(838, 11);
+            pnlCard3.Margin = new Padding(0, 11, 9, 11);
             pnlCard3.Name = "pnlCard3";
-            pnlCard3.Size = new Size(360, 113);
+            pnlCard3.Size = new Size(410, 150);
             pnlCard3.TabIndex = 5;
             // 
             // lblActiveSupplier
@@ -178,9 +181,9 @@
             lblActiveSupplier.BackColor = Color.Transparent;
             lblActiveSupplier.Font = new Font("Segoe UI", 24F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblActiveSupplier.ForeColor = SystemColors.ButtonHighlight;
-            lblActiveSupplier.Location = new Point(154, 47);
+            lblActiveSupplier.Location = new Point(176, 63);
             lblActiveSupplier.Name = "lblActiveSupplier";
-            lblActiveSupplier.Size = new Size(56, 45);
+            lblActiveSupplier.Size = new Size(69, 54);
             lblActiveSupplier.TabIndex = 12;
             lblActiveSupplier.Text = "00";
             // 
@@ -190,9 +193,9 @@
             label2.BackColor = Color.Transparent;
             label2.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label2.ForeColor = Color.FromArgb(213, 227, 224);
-            label2.Location = new Point(119, 16);
+            label2.Location = new Point(136, 21);
             label2.Name = "label2";
-            label2.Size = new Size(131, 21);
+            label2.Size = new Size(163, 28);
             label2.TabIndex = 13;
             label2.Text = "Active suppliers";
             // 
@@ -202,10 +205,10 @@
             pnlCard2.Controls.Add(lblPending);
             pnlCard2.Controls.Add(label3);
             pnlCard2.Dock = DockStyle.Fill;
-            pnlCard2.Location = new Point(366, 8);
-            pnlCard2.Margin = new Padding(0, 8, 8, 8);
+            pnlCard2.Location = new Point(419, 11);
+            pnlCard2.Margin = new Padding(0, 11, 9, 11);
             pnlCard2.Name = "pnlCard2";
-            pnlCard2.Size = new Size(358, 113);
+            pnlCard2.Size = new Size(410, 150);
             pnlCard2.TabIndex = 4;
             // 
             // lblPending
@@ -214,9 +217,9 @@
             lblPending.BackColor = Color.Transparent;
             lblPending.Font = new Font("Segoe UI", 24F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblPending.ForeColor = SystemColors.ButtonHighlight;
-            lblPending.Location = new Point(152, 47);
+            lblPending.Location = new Point(174, 63);
             lblPending.Name = "lblPending";
-            lblPending.Size = new Size(56, 45);
+            lblPending.Size = new Size(69, 54);
             lblPending.TabIndex = 10;
             lblPending.Text = "00";
             // 
@@ -226,9 +229,9 @@
             label3.BackColor = Color.Transparent;
             label3.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label3.ForeColor = Color.FromArgb(213, 227, 224);
-            label3.Location = new Point(122, 16);
+            label3.Location = new Point(139, 21);
             label3.Name = "label3";
-            label3.Size = new Size(153, 21);
+            label3.Size = new Size(186, 28);
             label3.TabIndex = 11;
             label3.Text = "Pending Payments";
             // 
@@ -238,10 +241,10 @@
             pnlCard1.Controls.Add(lblTotal);
             pnlCard1.Controls.Add(label4);
             pnlCard1.Dock = DockStyle.Fill;
-            pnlCard1.Location = new Point(0, 8);
-            pnlCard1.Margin = new Padding(0, 8, 8, 8);
+            pnlCard1.Location = new Point(0, 11);
+            pnlCard1.Margin = new Padding(0, 11, 9, 11);
             pnlCard1.Name = "pnlCard1";
-            pnlCard1.Size = new Size(358, 113);
+            pnlCard1.Size = new Size(410, 150);
             pnlCard1.TabIndex = 3;
             // 
             // lblTotal
@@ -250,9 +253,9 @@
             lblTotal.BackColor = Color.Transparent;
             lblTotal.Font = new Font("Segoe UI", 24F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblTotal.ForeColor = SystemColors.ButtonHighlight;
-            lblTotal.Location = new Point(137, 52);
+            lblTotal.Location = new Point(157, 69);
             lblTotal.Name = "lblTotal";
-            lblTotal.Size = new Size(56, 45);
+            lblTotal.Size = new Size(69, 54);
             lblTotal.TabIndex = 8;
             lblTotal.Text = "00";
             // 
@@ -262,9 +265,9 @@
             label4.BackColor = Color.Transparent;
             label4.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label4.ForeColor = Color.FromArgb(213, 227, 224);
-            label4.Location = new Point(112, 16);
+            label4.Location = new Point(128, 21);
             label4.Name = "label4";
-            label4.Size = new Size(123, 21);
+            label4.Size = new Size(152, 28);
             label4.TabIndex = 9;
             label4.Text = "Total Suppliers";
             // 
@@ -287,9 +290,10 @@
             pnlForm.Controls.Add(txtName);
             pnlForm.Controls.Add(label10);
             pnlForm.Dock = DockStyle.Right;
-            pnlForm.Location = new Point(700, 218);
+            pnlForm.Location = new Point(800, 291);
+            pnlForm.Margin = new Padding(3, 4, 3, 4);
             pnlForm.Name = "pnlForm";
-            pnlForm.Size = new Size(400, 482);
+            pnlForm.Size = new Size(457, 642);
             pnlForm.TabIndex = 8;
             // 
             // label11
@@ -298,9 +302,9 @@
             label11.BackColor = Color.Transparent;
             label11.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label11.ForeColor = Color.FromArgb(213, 227, 224);
-            label11.Location = new Point(21, 3);
+            label11.Location = new Point(24, 4);
             label11.Name = "label11";
-            label11.Size = new Size(129, 25);
+            label11.Size = new Size(163, 32);
             label11.TabIndex = 33;
             label11.Text = "Add Supplier";
             // 
@@ -310,9 +314,10 @@
             txtAddress.BorderStyle = BorderStyle.FixedSingle;
             txtAddress.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             txtAddress.ForeColor = Color.White;
-            txtAddress.Location = new Point(21, 345);
+            txtAddress.Location = new Point(24, 460);
+            txtAddress.Margin = new Padding(3, 4, 3, 4);
             txtAddress.Name = "txtAddress";
-            txtAddress.Size = new Size(318, 25);
+            txtAddress.Size = new Size(363, 29);
             txtAddress.TabIndex = 32;
             // 
             // txtPaymentterm
@@ -321,9 +326,10 @@
             txtPaymentterm.BorderStyle = BorderStyle.FixedSingle;
             txtPaymentterm.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             txtPaymentterm.ForeColor = Color.White;
-            txtPaymentterm.Location = new Point(21, 286);
+            txtPaymentterm.Location = new Point(24, 381);
+            txtPaymentterm.Margin = new Padding(3, 4, 3, 4);
             txtPaymentterm.Name = "txtPaymentterm";
-            txtPaymentterm.Size = new Size(318, 25);
+            txtPaymentterm.Size = new Size(363, 29);
             txtPaymentterm.TabIndex = 31;
             // 
             // txtMaterial
@@ -332,9 +338,10 @@
             txtMaterial.BorderStyle = BorderStyle.FixedSingle;
             txtMaterial.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             txtMaterial.ForeColor = Color.White;
-            txtMaterial.Location = new Point(21, 224);
+            txtMaterial.Location = new Point(24, 299);
+            txtMaterial.Margin = new Padding(3, 4, 3, 4);
             txtMaterial.Name = "txtMaterial";
-            txtMaterial.Size = new Size(318, 25);
+            txtMaterial.Size = new Size(363, 29);
             txtMaterial.TabIndex = 29;
             // 
             // txtPhone
@@ -343,9 +350,10 @@
             txtPhone.BorderStyle = BorderStyle.FixedSingle;
             txtPhone.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             txtPhone.ForeColor = Color.White;
-            txtPhone.Location = new Point(21, 167);
+            txtPhone.Location = new Point(24, 223);
+            txtPhone.Margin = new Padding(3, 4, 3, 4);
             txtPhone.Name = "txtPhone";
-            txtPhone.Size = new Size(318, 25);
+            txtPhone.Size = new Size(363, 29);
             txtPhone.TabIndex = 28;
             // 
             // txtContact
@@ -354,9 +362,10 @@
             txtContact.BorderStyle = BorderStyle.FixedSingle;
             txtContact.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             txtContact.ForeColor = Color.White;
-            txtContact.Location = new Point(21, 112);
+            txtContact.Location = new Point(24, 149);
+            txtContact.Margin = new Padding(3, 4, 3, 4);
             txtContact.Name = "txtContact";
-            txtContact.Size = new Size(318, 25);
+            txtContact.Size = new Size(363, 29);
             txtContact.TabIndex = 27;
             // 
             // label5
@@ -364,9 +373,9 @@
             label5.AutoSize = true;
             label5.BackColor = Color.Transparent;
             label5.ForeColor = Color.White;
-            label5.Location = new Point(21, 94);
+            label5.Location = new Point(24, 125);
             label5.Name = "label5";
-            label5.Size = new Size(88, 15);
+            label5.Size = new Size(109, 20);
             label5.TabIndex = 26;
             label5.Text = "Contact person";
             // 
@@ -379,9 +388,10 @@
             btnClear.FlatStyle = FlatStyle.Flat;
             btnClear.Font = new Font("Segoe UI", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnClear.ForeColor = Color.White;
-            btnClear.Location = new Point(173, 394);
+            btnClear.Location = new Point(198, 525);
+            btnClear.Margin = new Padding(3, 4, 3, 4);
             btnClear.Name = "btnClear";
-            btnClear.Size = new Size(109, 41);
+            btnClear.Size = new Size(125, 55);
             btnClear.TabIndex = 25;
             btnClear.Text = "Clear";
             btnClear.UseVisualStyleBackColor = false;
@@ -395,21 +405,23 @@
             btnSave.FlatStyle = FlatStyle.Flat;
             btnSave.Font = new Font("Segoe UI", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnSave.ForeColor = Color.White;
-            btnSave.Location = new Point(21, 394);
+            btnSave.Location = new Point(24, 525);
+            btnSave.Margin = new Padding(3, 4, 3, 4);
             btnSave.Name = "btnSave";
-            btnSave.Size = new Size(105, 41);
+            btnSave.Size = new Size(120, 55);
             btnSave.TabIndex = 24;
             btnSave.Text = "Save";
             btnSave.UseVisualStyleBackColor = false;
+            btnSave.Click += btnSave_Click;
             // 
             // label9
             // 
             label9.AutoSize = true;
             label9.BackColor = Color.Transparent;
             label9.ForeColor = Color.White;
-            label9.Location = new Point(19, 327);
+            label9.Location = new Point(22, 436);
             label9.Name = "label9";
-            label9.Size = new Size(49, 15);
+            label9.Size = new Size(62, 20);
             label9.TabIndex = 22;
             label9.Text = "Address";
             // 
@@ -418,9 +430,9 @@
             label7.AutoSize = true;
             label7.BackColor = Color.Transparent;
             label7.ForeColor = Color.White;
-            label7.Location = new Point(19, 268);
+            label7.Location = new Point(22, 357);
             label7.Name = "label7";
-            label7.Size = new Size(87, 15);
+            label7.Size = new Size(106, 20);
             label7.TabIndex = 19;
             label7.Text = "Payment terms";
             // 
@@ -429,9 +441,9 @@
             label6.AutoSize = true;
             label6.BackColor = Color.Transparent;
             label6.ForeColor = Color.White;
-            label6.Location = new Point(21, 206);
+            label6.Location = new Point(24, 275);
             label6.Name = "label6";
-            label6.Size = new Size(76, 15);
+            label6.Size = new Size(97, 20);
             label6.TabIndex = 17;
             label6.Text = "Material type";
             // 
@@ -440,9 +452,9 @@
             label8.AutoSize = true;
             label8.BackColor = Color.Transparent;
             label8.ForeColor = Color.White;
-            label8.Location = new Point(21, 149);
+            label8.Location = new Point(24, 199);
             label8.Name = "label8";
-            label8.Size = new Size(41, 15);
+            label8.Size = new Size(50, 20);
             label8.TabIndex = 15;
             label8.Text = "Phone";
             // 
@@ -452,9 +464,10 @@
             txtName.BorderStyle = BorderStyle.FixedSingle;
             txtName.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             txtName.ForeColor = Color.FromArgb(230, 241, 239);
-            txtName.Location = new Point(21, 56);
+            txtName.Location = new Point(24, 75);
+            txtName.Margin = new Padding(3, 4, 3, 4);
             txtName.Name = "txtName";
-            txtName.Size = new Size(318, 25);
+            txtName.Size = new Size(363, 29);
             txtName.TabIndex = 8;
             // 
             // label10
@@ -462,56 +475,59 @@
             label10.AutoSize = true;
             label10.BackColor = Color.Transparent;
             label10.ForeColor = Color.White;
-            label10.Location = new Point(21, 38);
+            label10.Location = new Point(24, 51);
             label10.Name = "label10";
-            label10.Size = new Size(85, 15);
+            label10.Size = new Size(108, 20);
             label10.TabIndex = 5;
             label10.Text = "Supplier Name";
             // 
-            // dgvCustomers
+            // dgvSupplier
             // 
-            dgvCustomers.AllowUserToAddRows = false;
-            dgvCustomers.AllowUserToDeleteRows = false;
-            dataGridViewCellStyle1.BackColor = Color.FromArgb(27, 51, 46);
-            dataGridViewCellStyle1.ForeColor = Color.White;
-            dgvCustomers.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
-            dgvCustomers.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
-            dgvCustomers.BackgroundColor = Color.FromArgb(23, 42, 39);
-            dgvCustomers.BorderStyle = BorderStyle.None;
-            dataGridViewCellStyle2.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle2.BackColor = Color.FromArgb(16, 44, 41);
-            dataGridViewCellStyle2.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            dataGridViewCellStyle2.ForeColor = Color.White;
-            dataGridViewCellStyle2.SelectionBackColor = SystemColors.Highlight;
-            dataGridViewCellStyle2.SelectionForeColor = SystemColors.HighlightText;
-            dataGridViewCellStyle2.WrapMode = DataGridViewTriState.True;
-            dgvCustomers.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
-            dgvCustomers.ColumnHeadersHeight = 45;
-            dgvCustomers.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
-            dgvCustomers.Columns.AddRange(new DataGridViewColumn[] { colSupplierId, colSupplierName, colContactPerson, colPhone, colMaterialType, colPaymentTerms });
-            dataGridViewCellStyle3.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle3.BackColor = Color.FromArgb(23, 42, 39);
-            dataGridViewCellStyle3.Font = new Font("Segoe UI", 9F);
-            dataGridViewCellStyle3.ForeColor = Color.White;
-            dataGridViewCellStyle3.SelectionBackColor = Color.FromArgb(8, 123, 87);
-            dataGridViewCellStyle3.SelectionForeColor = Color.White;
-            dataGridViewCellStyle3.WrapMode = DataGridViewTriState.False;
-            dgvCustomers.DefaultCellStyle = dataGridViewCellStyle3;
-            dgvCustomers.Dock = DockStyle.Fill;
-            dgvCustomers.EnableHeadersVisualStyles = false;
-            dgvCustomers.GridColor = Color.FromArgb(41, 65, 59);
-            dgvCustomers.Location = new Point(0, 218);
-            dgvCustomers.Name = "dgvCustomers";
-            dgvCustomers.ReadOnly = true;
-            dgvCustomers.RowHeadersVisible = false;
-            dgvCustomers.RowTemplate.Height = 40;
-            dgvCustomers.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dgvCustomers.Size = new Size(700, 482);
-            dgvCustomers.TabIndex = 16;
+            dgvSupplier.AllowUserToAddRows = false;
+            dgvSupplier.AllowUserToDeleteRows = false;
+            dataGridViewCellStyle4.BackColor = Color.FromArgb(27, 51, 46);
+            dataGridViewCellStyle4.ForeColor = Color.White;
+            dgvSupplier.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle4;
+            dgvSupplier.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dgvSupplier.BackgroundColor = Color.FromArgb(23, 42, 39);
+            dgvSupplier.BorderStyle = BorderStyle.None;
+            dataGridViewCellStyle5.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle5.BackColor = Color.FromArgb(16, 44, 41);
+            dataGridViewCellStyle5.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            dataGridViewCellStyle5.ForeColor = Color.White;
+            dataGridViewCellStyle5.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle5.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle5.WrapMode = DataGridViewTriState.True;
+            dgvSupplier.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle5;
+            dgvSupplier.ColumnHeadersHeight = 45;
+            dgvSupplier.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
+            dgvSupplier.Columns.AddRange(new DataGridViewColumn[] { colSupplierId, colSupplierName, colContactPerson, colPhone, colMaterialType, colPaymentTerms });
+            dataGridViewCellStyle6.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle6.BackColor = Color.FromArgb(23, 42, 39);
+            dataGridViewCellStyle6.Font = new Font("Segoe UI", 9F);
+            dataGridViewCellStyle6.ForeColor = Color.White;
+            dataGridViewCellStyle6.SelectionBackColor = Color.FromArgb(8, 123, 87);
+            dataGridViewCellStyle6.SelectionForeColor = Color.White;
+            dataGridViewCellStyle6.WrapMode = DataGridViewTriState.False;
+            dgvSupplier.DefaultCellStyle = dataGridViewCellStyle6;
+            dgvSupplier.Dock = DockStyle.Fill;
+            dgvSupplier.EnableHeadersVisualStyles = false;
+            dgvSupplier.GridColor = Color.FromArgb(41, 65, 59);
+            dgvSupplier.Location = new Point(0, 291);
+            dgvSupplier.Margin = new Padding(3, 4, 3, 4);
+            dgvSupplier.Name = "dgvSupplier";
+            dgvSupplier.ReadOnly = true;
+            dgvSupplier.RowHeadersVisible = false;
+            dgvSupplier.RowHeadersWidth = 51;
+            dgvSupplier.RowTemplate.Height = 40;
+            dgvSupplier.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            dgvSupplier.Size = new Size(800, 642);
+            dgvSupplier.TabIndex = 16;
             // 
             // colSupplierId
             // 
             colSupplierId.HeaderText = "Id";
+            colSupplierId.MinimumWidth = 6;
             colSupplierId.Name = "colSupplierId";
             colSupplierId.ReadOnly = true;
             colSupplierId.Visible = false;
@@ -519,12 +535,14 @@
             // colSupplierName
             // 
             colSupplierName.HeaderText = "Supplier";
+            colSupplierName.MinimumWidth = 6;
             colSupplierName.Name = "colSupplierName";
             colSupplierName.ReadOnly = true;
             // 
             // colContactPerson
             // 
             colContactPerson.HeaderText = "Contact person";
+            colContactPerson.MinimumWidth = 6;
             colContactPerson.Name = "colContactPerson";
             colContactPerson.ReadOnly = true;
             // 
@@ -532,6 +550,7 @@
             // 
             colPhone.FillWeight = 120F;
             colPhone.HeaderText = "Phone";
+            colPhone.MinimumWidth = 6;
             colPhone.Name = "colPhone";
             colPhone.ReadOnly = true;
             // 
@@ -539,6 +558,7 @@
             // 
             colMaterialType.FillWeight = 80F;
             colMaterialType.HeaderText = "Material";
+            colMaterialType.MinimumWidth = 6;
             colMaterialType.Name = "colMaterialType";
             colMaterialType.ReadOnly = true;
             // 
@@ -546,20 +566,22 @@
             // 
             colPaymentTerms.FillWeight = 70F;
             colPaymentTerms.HeaderText = "Terms";
+            colPaymentTerms.MinimumWidth = 6;
             colPaymentTerms.Name = "colPaymentTerms";
             colPaymentTerms.ReadOnly = true;
             // 
             // SuppliersControl
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.FromArgb(15, 26, 28);
-            Controls.Add(dgvCustomers);
+            Controls.Add(dgvSupplier);
             Controls.Add(pnlForm);
             Controls.Add(tableLayoutPanel1);
             Controls.Add(pnlHeader);
+            Margin = new Padding(3, 4, 3, 4);
             Name = "SuppliersControl";
-            Size = new Size(1100, 700);
+            Size = new Size(1257, 933);
             pnlHeader.ResumeLayout(false);
             pnlHeader.PerformLayout();
             tableLayoutPanel1.ResumeLayout(false);
@@ -571,7 +593,7 @@
             pnlCard1.PerformLayout();
             pnlForm.ResumeLayout(false);
             pnlForm.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)dgvCustomers).EndInit();
+            ((System.ComponentModel.ISupportInitialize)dgvSupplier).EndInit();
             ResumeLayout(false);
         }
 
@@ -608,7 +630,7 @@
         private Label label8;
         private TextBox txtName;
         private Label label10;
-        private DataGridView dgvCustomers;
+        private DataGridView dgvSupplier;
         private DataGridViewTextBoxColumn colSupplierId;
         private DataGridViewTextBoxColumn colSupplierName;
         private DataGridViewTextBoxColumn colContactPerson;

@@ -24,7 +24,7 @@ namespace MINI_ERP_SYSTEM
             String quary = "Insert into Purchasing(PoNo, Supplier, Item, Quantity, ExpectedDate, Status)values('" + PoNo + "','" + Supplier + "','" + Item + "','" + Quantity + "','" + ExpectedDate + "','" + Status + "')";
             SqlCommand cmd = new SqlCommand(quary, conn);
             cmd.ExecuteNonQuery();
-            MessageBox.Show("Database connecteed succesfully");
+            MessageBox.Show("Information added succesfully");
             conn.Close();
         }
 
