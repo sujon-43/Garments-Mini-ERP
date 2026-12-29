@@ -29,7 +29,12 @@ namespace MINI_ERP_SYSTEM
       TrustServerCertificate=True;");
 
             conn.Open();
-            string query = "SELECT * FROM Employees";
+            string query = @"SELECT E.EmployeeID, E.EmployeeName, E.Email, E.Phone,
+                        E.Gender, D.DepartmentName AS Department, E.JoiningDate,
+                        E.Salary, E.Designation, E.Status
+                 FROM Employees E
+                 LEFT JOIN Departments D
+                 ON E.DepartmentID = D.DepartmentID";
             SqlCommand cmd = new SqlCommand(query, conn);
             SqlDataReader reader = cmd.ExecuteReader();
             dgvEmployees.Rows.Clear();
@@ -112,7 +117,7 @@ namespace MINI_ERP_SYSTEM
             lblEmployeeSubtitle.ForeColor = Color.FromArgb(184, 209, 206);
             lblEmployeeSubtitle.Location = new Point(36, 73);
             lblEmployeeSubtitle.Name = "lblEmployeeSubtitle";
-            lblEmployeeSubtitle.Size = new Size(277, 15);
+            lblEmployeeSubtitle.Size = new Size(347, 20);
             lblEmployeeSubtitle.TabIndex = 1;
             lblEmployeeSubtitle.Text = "Manage your workforce and employee information";
             // 
@@ -124,7 +129,7 @@ namespace MINI_ERP_SYSTEM
             lblEmployeeTitle.ForeColor = Color.FromArgb(53, 217, 208);
             lblEmployeeTitle.Location = new Point(25, 26);
             lblEmployeeTitle.Name = "lblEmployeeTitle";
-            lblEmployeeTitle.Size = new Size(321, 37);
+            lblEmployeeTitle.Size = new Size(396, 46);
             lblEmployeeTitle.TabIndex = 1;
             lblEmployeeTitle.Text = "\tEmployee Management";
             // 
@@ -147,7 +152,7 @@ namespace MINI_ERP_SYSTEM
             pnlInactiveEmployees.Controls.Add(label7);
             pnlInactiveEmployees.Location = new Point(900, 14);
             pnlInactiveEmployees.Name = "pnlInactiveEmployees";
-            pnlInactiveEmployees.Size = new Size(280, 120);
+            pnlInactiveEmployees.Size = new Size(313, 120);
             pnlInactiveEmployees.TabIndex = 3;
             // 
             // lblInactiveInfo
@@ -158,7 +163,7 @@ namespace MINI_ERP_SYSTEM
             lblInactiveInfo.ForeColor = SystemColors.ButtonHighlight;
             lblInactiveInfo.Location = new Point(130, 52);
             lblInactiveInfo.Name = "lblInactiveInfo";
-            lblInactiveInfo.Size = new Size(38, 45);
+            lblInactiveInfo.Size = new Size(46, 54);
             lblInactiveInfo.TabIndex = 11;
             lblInactiveInfo.Text = "0";
             lblInactiveInfo.Click += label1_Click;
@@ -192,7 +197,7 @@ namespace MINI_ERP_SYSTEM
             label7.ForeColor = Color.FromArgb(184, 209, 206);
             label7.Location = new Point(112, 23);
             label7.Name = "label7";
-            label7.Size = new Size(154, 20);
+            label7.Size = new Size(198, 25);
             label7.TabIndex = 12;
             label7.Text = "INACTIVE EMPLOYEES";
             // 
@@ -204,7 +209,7 @@ namespace MINI_ERP_SYSTEM
             pnlActiveEmployees.Controls.Add(lblActiveTitle);
             pnlActiveEmployees.Location = new Point(433, 14);
             pnlActiveEmployees.Name = "pnlActiveEmployees";
-            pnlActiveEmployees.Size = new Size(280, 120);
+            pnlActiveEmployees.Size = new Size(329, 120);
             pnlActiveEmployees.TabIndex = 3;
             // 
             // lblActiveCount
@@ -215,7 +220,7 @@ namespace MINI_ERP_SYSTEM
             lblActiveCount.ForeColor = SystemColors.ButtonHighlight;
             lblActiveCount.Location = new Point(142, 52);
             lblActiveCount.Name = "lblActiveCount";
-            lblActiveCount.Size = new Size(38, 45);
+            lblActiveCount.Size = new Size(46, 54);
             lblActiveCount.TabIndex = 8;
             lblActiveCount.Text = "0";
             // 
@@ -248,7 +253,7 @@ namespace MINI_ERP_SYSTEM
             lblActiveTitle.ForeColor = Color.FromArgb(184, 209, 206);
             lblActiveTitle.Location = new Point(124, 23);
             lblActiveTitle.Name = "lblActiveTitle";
-            lblActiveTitle.Size = new Size(139, 20);
+            lblActiveTitle.Size = new Size(179, 25);
             lblActiveTitle.TabIndex = 9;
             lblActiveTitle.Text = "\tACTIVE EMPLOYEES";
             // 
@@ -260,7 +265,7 @@ namespace MINI_ERP_SYSTEM
             pnlTotalEmployees.Controls.Add(label4);
             pnlTotalEmployees.Location = new Point(3, 14);
             pnlTotalEmployees.Name = "pnlTotalEmployees";
-            pnlTotalEmployees.Size = new Size(280, 120);
+            pnlTotalEmployees.Size = new Size(305, 120);
             pnlTotalEmployees.TabIndex = 2;
             // 
             // label2
@@ -271,7 +276,7 @@ namespace MINI_ERP_SYSTEM
             label2.ForeColor = SystemColors.ButtonHighlight;
             label2.Location = new Point(142, 52);
             label2.Name = "label2";
-            label2.Size = new Size(74, 45);
+            label2.Size = new Size(92, 54);
             label2.TabIndex = 5;
             label2.Text = "248";
             // 
@@ -304,7 +309,7 @@ namespace MINI_ERP_SYSTEM
             label4.ForeColor = Color.FromArgb(184, 209, 206);
             label4.Location = new Point(122, 23);
             label4.Name = "label4";
-            label4.Size = new Size(118, 20);
+            label4.Size = new Size(147, 25);
             label4.TabIndex = 6;
             label4.Text = "Total Employees";
             // 
@@ -315,7 +320,7 @@ namespace MINI_ERP_SYSTEM
             pnlEmployeeToolbar.Controls.Add(txtSearch);
             pnlEmployeeToolbar.Location = new Point(96, 348);
             pnlEmployeeToolbar.Name = "pnlEmployeeToolbar";
-            pnlEmployeeToolbar.Size = new Size(1180, 65);
+            pnlEmployeeToolbar.Size = new Size(1210, 65);
             pnlEmployeeToolbar.TabIndex = 2;
             // 
             // btnAddEmployee
@@ -328,7 +333,7 @@ namespace MINI_ERP_SYSTEM
             btnAddEmployee.FlatStyle = FlatStyle.Flat;
             btnAddEmployee.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnAddEmployee.ForeColor = Color.White;
-            btnAddEmployee.Location = new Point(963, 11);
+            btnAddEmployee.Location = new Point(1030, 14);
             btnAddEmployee.Name = "btnAddEmployee";
             btnAddEmployee.Size = new Size(175, 40);
             btnAddEmployee.TabIndex = 1;
@@ -345,7 +350,7 @@ namespace MINI_ERP_SYSTEM
             txtSearch.Location = new Point(22, 19);
             txtSearch.Name = "txtSearch";
             txtSearch.PlaceholderText = "Search by name or ID...";
-            txtSearch.Size = new Size(920, 27);
+            txtSearch.Size = new Size(920, 32);
             txtSearch.TabIndex = 0;
             // 
             // pnlEmployeeList
@@ -355,7 +360,7 @@ namespace MINI_ERP_SYSTEM
             pnlEmployeeList.Controls.Add(lblDirectoryTitle);
             pnlEmployeeList.Location = new Point(96, 419);
             pnlEmployeeList.Name = "pnlEmployeeList";
-            pnlEmployeeList.Size = new Size(1180, 400);
+            pnlEmployeeList.Size = new Size(1210, 400);
             pnlEmployeeList.TabIndex = 3;
             // 
             // dgvEmployees
@@ -384,43 +389,50 @@ namespace MINI_ERP_SYSTEM
             dgvEmployees.DefaultCellStyle = dataGridViewCellStyle2;
             dgvEmployees.EnableHeadersVisualStyles = false;
             dgvEmployees.GridColor = Color.FromArgb(49, 80, 75);
-            dgvEmployees.Location = new Point(3, 65);
+            dgvEmployees.Location = new Point(0, 58);
             dgvEmployees.MultiSelect = false;
             dgvEmployees.Name = "dgvEmployees";
             dgvEmployees.RowHeadersVisible = false;
+            dgvEmployees.RowHeadersWidth = 51;
             dgvEmployees.RowTemplate.Height = 42;
             dgvEmployees.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dgvEmployees.Size = new Size(1177, 310);
+            dgvEmployees.Size = new Size(1210, 310);
             dgvEmployees.TabIndex = 1;
             // 
             // colEmpID
             // 
             colEmpID.HeaderText = "Employee ID";
+            colEmpID.MinimumWidth = 6;
             colEmpID.Name = "colEmpID";
             // 
             // colEmpName
             // 
             colEmpName.HeaderText = "Employee Name";
+            colEmpName.MinimumWidth = 6;
             colEmpName.Name = "colEmpName";
             // 
             // colDepartment
             // 
             colDepartment.HeaderText = "Department";
+            colDepartment.MinimumWidth = 6;
             colDepartment.Name = "colDepartment";
             // 
             // colPhone
             // 
             colPhone.HeaderText = "Phone";
+            colPhone.MinimumWidth = 6;
             colPhone.Name = "colPhone";
             // 
             // colStatus
             // 
             colStatus.HeaderText = "Status";
+            colStatus.MinimumWidth = 6;
             colStatus.Name = "colStatus";
             // 
             // colDesignation
             // 
             colDesignation.HeaderText = "Designation";
+            colDesignation.MinimumWidth = 6;
             colDesignation.Name = "colDesignation";
             // 
             // lblDirectoryTitle
@@ -431,7 +443,7 @@ namespace MINI_ERP_SYSTEM
             lblDirectoryTitle.ForeColor = Color.White;
             lblDirectoryTitle.Location = new Point(20, 18);
             lblDirectoryTitle.Name = "lblDirectoryTitle";
-            lblDirectoryTitle.Size = new Size(241, 30);
+            lblDirectoryTitle.Size = new Size(317, 37);
             lblDirectoryTitle.TabIndex = 0;
             lblDirectoryTitle.Text = "👥 Employee Directory";
             // 
@@ -444,7 +456,7 @@ namespace MINI_ERP_SYSTEM
             Controls.Add(pnlEmployeeCards);
             Controls.Add(pnlEmployeeHeader);
             Name = "EmployeeControl";
-            Size = new Size(1623, 764);
+            Size = new Size(1602, 743);
             pnlEmployeeHeader.ResumeLayout(false);
             pnlEmployeeHeader.PerformLayout();
             pnlEmployeeCards.ResumeLayout(false);
@@ -475,6 +487,7 @@ namespace MINI_ERP_SYSTEM
         {
             AddEmployeeForm addForm = new AddEmployeeForm();
             addForm.ShowDialog();
+            LoadEmployees();
         }
     }
 }

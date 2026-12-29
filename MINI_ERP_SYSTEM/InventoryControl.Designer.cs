@@ -342,7 +342,7 @@
             cmbItemName.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             cmbItemName.ForeColor = Color.White;
             cmbItemName.FormattingEnabled = true;
-            cmbItemName.Items.AddRange(new object[] { "Present", "Absent", "Leave" });
+            cmbItemName.Items.AddRange(new object[] { "Cotton Fabric", "", "Polyester Fabric", "", "Sewing Thread", "", "Buttons", "", "Zipper", "", "Rib ", "Fabric", " ", "Interlining", "", "Label", "", "Poly Bag", "", "Carton Box", "", "Elastic", "", "Needle" });
             cmbItemName.Location = new Point(24, 161);
             cmbItemName.Margin = new Padding(3, 4, 3, 4);
             cmbItemName.Name = "cmbItemName";

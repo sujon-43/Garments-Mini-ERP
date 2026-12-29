@@ -304,7 +304,6 @@
             cmbCustomer.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             cmbCustomer.ForeColor = Color.White;
             cmbCustomer.FormattingEnabled = true;
-            cmbCustomer.Items.AddRange(new object[] { "Customer 1", "Customer 2", "Customer 3" });
             cmbCustomer.Location = new Point(22, 149);
             cmbCustomer.Margin = new Padding(3, 4, 3, 4);
             cmbCustomer.Name = "cmbCustomer";

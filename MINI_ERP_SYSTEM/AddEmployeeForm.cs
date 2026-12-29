@@ -16,9 +16,30 @@ namespace MINI_ERP_SYSTEM
         string EmployeeId, EmployeeName, Email, Phone, Gender, Department, Designation, Status;
         DateTime JoiningDate;
         decimal Salary;
+        int DepartmentID;
+
+        public void LoadDepartments()
+        {
+            using (SqlConnection conn = new SqlConnection(@"Data Source=localhost\SQLEXPRESS;Initial Catalog=GarmentsERP;Integrated Security=True;TrustServerCertificate=True;"))
+            {
+                conn.Open();
+
+                string query = "SELECT DepartmentID, DepartmentName FROM Departments";
+
+                SqlDataAdapter da = new SqlDataAdapter(query, conn);
+                DataTable dt = new DataTable();
+
+                da.Fill(dt);
+
+                cmbDepartment.DataSource = dt;
+                cmbDepartment.DisplayMember = "DepartmentName";
+                cmbDepartment.ValueMember = "DepartmentID";
+            }
+        }
         public AddEmployeeForm()
         {
             InitializeComponent();
+            LoadDepartments();
         }
         private void txtname_TextChanged(object sender, EventArgs e)
         {
@@ -41,12 +62,12 @@ namespace MINI_ERP_SYSTEM
       Password=1234;
       TrustServerCertificate=True;");
             conn.Open();
-            string query = "INSERT INTO Employees (EmployeeId,EmployeeName, Email, Phone,Gender,Department,JoiningDate,Salary,Designation,Status) VALUES ('" + EmployeeId + "','" + EmployeeName + "', '" + Email + "', '" + Phone + "','" + Gender + "','" + Department + "','" + JoiningDate + "','" + Salary + "','" + Designation + "','" + Status + "')";
+            string query = "INSERT INTO Employees (EmployeeId,EmployeeName, Email, Phone,Gender,Department,DepartmentID,JoiningDate,Salary,Designation,Status) VALUES ('" + EmployeeId + "','" + EmployeeName + "', '" + Email + "', '" + Phone + "','" + Gender + "','" + Department + "','" + DepartmentID + "','" + JoiningDate + "','" + Salary + "','" + Designation + "','" + Status + "')";
             SqlCommand cmd = new SqlCommand(query, conn);
             cmd.ExecuteNonQuery();
-            MessageBox.Show("Employee added successfully");
+         
             conn.Close();
-
+            MessageBox.Show("Employee Added Successfully");
 
         }
        
@@ -90,7 +111,10 @@ namespace MINI_ERP_SYSTEM
             if (cmbDepartment.Text == "")
                 lblDepartmentError.Text = "Please select Department";
             else
+            {
                 Department = cmbDepartment.Text;
+                DepartmentID = Convert.ToInt32(cmbDepartment.SelectedValue);
+            }
 
             JoiningDate = dtpJoiningDate.Value.Date;
 
@@ -119,7 +143,7 @@ namespace MINI_ERP_SYSTEM
                 lblDesignationError.Text == "" &&
                 lblStatusError.Text == "")
             {
-                MessageBox.Show("Employee Added Successfully");
+               
 
                 Connect();
             }

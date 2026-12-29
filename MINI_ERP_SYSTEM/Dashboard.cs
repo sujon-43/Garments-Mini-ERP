@@ -5,6 +5,7 @@ using System.Data;
 using System.Drawing;
 using System.Text;
 using System.Windows.Forms;
+using Microsoft.Data.SqlClient;
 
 namespace MINI_ERP_SYSTEM
 {
@@ -13,6 +14,7 @@ namespace MINI_ERP_SYSTEM
         public Dashboard()
         {
             InitializeComponent();
+            LoadDashboard();
             this.FormClosed += (s, e) => Application.Exit();
         }
 
@@ -128,6 +130,28 @@ namespace MINI_ERP_SYSTEM
             InventoryControl inventory = new InventoryControl();
             inventory.Dock = DockStyle.Fill;
             pnlContent.Controls.Add(inventory);
+        }
+        public void LoadDashboard()
+        {
+            using (SqlConnection conn = new SqlConnection(@"Data Source=localhost\SQLEXPRESS;Initial Catalog=GarmentsERP;Integrated Security=True;TrustServerCertificate=True;")) 
+            {
+                conn.Open();
+                string query = "SELECT COUNT(*) FROM Employees";
+                SqlCommand cmd = new SqlCommand(query, conn);
+                int totalEmployees = Convert.ToInt32(cmd.ExecuteScalar());
+                label2.Text = totalEmployees.ToString();
+                lblEmployeeCount.Text = totalEmployees.ToString();
+                string orderQuery = "SELECT COUNT(*) FROM OrderProcessing";
+                SqlCommand orderCmd = new SqlCommand(orderQuery, conn);
+                int totalOrders = Convert.ToInt32(orderCmd.ExecuteScalar());
+                lblorder.Text = totalOrders.ToString();
+                string productionQuery = "SELECT ISNULL(SUM(QuantityDone), 0) FROM Production WHERE BatchDate = CAST(GETDATE() AS DATE)";
+                SqlCommand productionCmd = new SqlCommand(productionQuery, conn);
+                int todayProduction = Convert.ToInt32(productionCmd.ExecuteScalar());
+                pnlproduction.Text = todayProduction.ToString();
+
+            }
+
         }
     }
 }

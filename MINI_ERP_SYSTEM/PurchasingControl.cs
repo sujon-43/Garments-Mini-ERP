@@ -16,18 +16,63 @@ namespace MINI_ERP_SYSTEM
         {
             InitializeComponent();
             LoadPurchasing();
+            LoadSupplier();
         }
+
         public void Connect()
         {
             SqlConnection conn = new SqlConnection(@"Data Source=localhost\SQLEXPRESS;Initial Catalog=GarmentsERP;Integrated Security=True;TrustServerCertificate=True;");
             conn.Open();
-            String quary = "Insert into Purchasing(PoNo, Supplier, Item, Quantity, ExpectedDate, Status)values('" + PoNo + "','" + Supplier + "','" + Item + "','" + Quantity + "','" + ExpectedDate + "','" + Status + "')";
+
+           
+            string itemQuery = "SELECT ItemCode FROM Inventory WHERE ItemName = '" + Item + "'";
+            SqlCommand itemCmd = new SqlCommand(itemQuery, conn);
+            object itemResult = itemCmd.ExecuteScalar();
+
+            if (itemResult == null)
+            {
+                MessageBox.Show("Item not found");
+                conn.Close();
+                return;
+            }
+
+            string itemCode = itemResult.ToString();
+
+            
+            string supplierQuery = "SELECT SupplierId FROM Supplier WHERE SupplierName = '" + Supplier + "'";
+            SqlCommand supplierCmd = new SqlCommand(supplierQuery, conn);
+            object supplierResult = supplierCmd.ExecuteScalar();
+
+            if (supplierResult == null)
+            {
+                MessageBox.Show("Supplier not found");
+                conn.Close();
+                return;
+            }
+
+            string supplierId = supplierResult.ToString();
+
+            
+            string quary = "Insert into Purchasing(PoNo, Supplier, Item, Quantity, ExpectedDate, Status, SupplierId, ItemCode) values('"
+                + PoNo + "','" + Supplier + "','" + Item + "','" + Quantity + "','"
+                + ExpectedDate + "','" + Status + "','" + supplierId + "','" + itemCode + "')";
+
             SqlCommand cmd = new SqlCommand(quary, conn);
             cmd.ExecuteNonQuery();
+            if (Status == "Received")
+            {
+                string updateQuery = "UPDATE Inventory SET Quantity = Quantity + " + Quantity + " WHERE ItemCode = '" + itemCode + "'";
+                SqlCommand updateCmd = new SqlCommand(updateQuery, conn);
+                updateCmd.ExecuteNonQuery();
+
+                MessageBox.Show("Inventory Stock Updated");
+            }
             MessageBox.Show("Information added succesfully");
+
+            LoadPurchasing();
+
             conn.Close();
         }
-
         private void btnSave_Click(object sender, EventArgs e)
         {
             PoNo = txtPono.Text;
@@ -36,12 +81,14 @@ namespace MINI_ERP_SYSTEM
             Quantity = txtQuantity.Text;
             ExpectedDate = dtpExpectedDate.Value.ToString("yyyy-MM-dd");
             Status = cmbStatus.Text;
+           
             Connect();
         }
         private void LoadPurchasing()
         {
             SqlConnection conn = new SqlConnection(@"Data Source=localhost\SQLEXPRESS;Initial Catalog=GarmentsERP;Integrated Security=True;TrustServerCertificate=True;");
             conn.Open();
+
             string quary = "select * from Purchasing";
             SqlCommand cmd = new SqlCommand(quary, conn);
             SqlDataReader reader = cmd.ExecuteReader();
@@ -59,7 +106,26 @@ namespace MINI_ERP_SYSTEM
             conn.Close();
 
         }
-        
+        public void LoadSupplier()
+        {
+            SqlConnection conn = new SqlConnection(@"Data Source=localhost\SQLEXPRESS;Initial Catalog=GarmentsERP;Integrated Security=True;TrustServerCertificate=True;");
+            conn.Open();
+
+            string query = "SELECT SupplierId, SupplierName FROM Supplier";
+            SqlCommand cmd = new SqlCommand(query, conn);
+
+            SqlDataReader reader = cmd.ExecuteReader();
+
+            DataTable dt = new DataTable();
+            dt.Load(reader);
+
+            cmbSupplier.DataSource = dt;
+            cmbSupplier.DisplayMember = "SupplierName";
+            cmbSupplier.ValueMember = "SupplierId";
+
+            conn.Close();
+        }
+
 
     }
 }

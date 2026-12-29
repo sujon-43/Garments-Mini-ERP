@@ -17,6 +17,7 @@ namespace MINI_ERP_SYSTEM
         {
             InitializeComponent();
             LoadInventory();
+            
         }
         public void Connect()
         {
@@ -28,7 +29,7 @@ namespace MINI_ERP_SYSTEM
             MessageBox.Show("Item added succesfully");
             conn.Close();
         }
-
+      
         private void btnSave_Click(object sender, EventArgs e)
         {
             ItemCode = txtItemCode.Text;

@@ -17,16 +17,36 @@ namespace MINI_ERP_SYSTEM
         {
             InitializeComponent();
             LoadOrder();
+            LoadCustomers();
         }
-        public void Connect()
+        public void Connect(int customerId)
         {
             SqlConnection conn = new SqlConnection(@"Data Source=localhost\SQLEXPRESS;Initial Catalog=GarmentsERP;Integrated Security=True;TrustServerCertificate=True;");
             conn.Open();
-            String quary = "Insert into OrderProcessing(OrderNo, Customer, Style, Quantity, DeliveryDate, Status)values('" + OrderNo + "','" + Customer + "','" + Style + "','" + Quantity + "','" + DeliveryDate + "','" + Status + "')";
+            String quary = "Insert into OrderProcessing(OrderNo, Customer, CustomerId, Style, Quantity, DeliveryDate, Status) values('" + OrderNo + "','" + Customer + "','" + customerId + "','" + Style + "','" + Quantity + "','" + DeliveryDate + "','" + Status + "')";
             SqlCommand cmd = new SqlCommand(quary, conn);
             cmd.ExecuteNonQuery();
             MessageBox.Show("Order added succesfully");
+            LoadOrder();
             conn.Close();
+        }
+        public void LoadCustomers()
+        {
+            using (SqlConnection conn = new SqlConnection(@"Data Source=localhost\SQLEXPRESS;Initial Catalog=GarmentsERP;Integrated Security=True;TrustServerCertificate=True;"))
+            {
+                conn.Open();
+
+                string query = "SELECT CustomerId, CustomerName FROM Customers";
+
+                SqlDataAdapter da = new SqlDataAdapter(query, conn);
+                DataTable dt = new DataTable();
+
+                da.Fill(dt);
+
+                cmbCustomer.DataSource = dt;
+                cmbCustomer.DisplayMember = "CustomerName";
+                cmbCustomer.ValueMember = "CustomerId";
+            }
         }
 
         private void btnSave_Click(object sender, EventArgs e)
@@ -37,7 +57,8 @@ namespace MINI_ERP_SYSTEM
             Quantity = txtQuantity.Text;
             DeliveryDate = dtpDelivaryDate.Value.ToString("yyyy-MM-dd");
             Status = cmbStatus.Text;
-            Connect();
+            int customerId = Convert.ToInt32(cmbCustomer.SelectedValue);
+            Connect(customerId);
         }
         public void LoadOrder()
         {

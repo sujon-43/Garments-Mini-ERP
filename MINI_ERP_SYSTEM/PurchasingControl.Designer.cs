@@ -316,7 +316,7 @@
             cmbStatus.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             cmbStatus.ForeColor = Color.White;
             cmbStatus.FormattingEnabled = true;
-            cmbStatus.Items.AddRange(new object[] { "Pending", "Received", "Cancelled" });
+            cmbStatus.Items.AddRange(new object[] { "Pending", "Ordered", "Cancelled", "Received" });
             cmbStatus.Location = new Point(22, 460);
             cmbStatus.Margin = new Padding(3, 4, 3, 4);
             cmbStatus.Name = "cmbStatus";
@@ -331,7 +331,6 @@
             cmbSupplier.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             cmbSupplier.ForeColor = Color.White;
             cmbSupplier.FormattingEnabled = true;
-            cmbSupplier.Items.AddRange(new object[] { "Present", "Absent", "Leave" });
             cmbSupplier.Location = new Point(26, 149);
             cmbSupplier.Margin = new Padding(3, 4, 3, 4);
             cmbSupplier.Name = "cmbSupplier";

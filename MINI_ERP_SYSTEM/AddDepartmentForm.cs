@@ -11,6 +11,7 @@ namespace MINI_ERP_SYSTEM
 {
     public partial class AddDepartmentForm : Form
     { string DepartmentName;
+       
         public AddDepartmentForm()
         {
             InitializeComponent();
