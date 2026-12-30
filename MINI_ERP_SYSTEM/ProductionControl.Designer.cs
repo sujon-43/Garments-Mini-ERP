@@ -472,6 +472,7 @@
             txtBatchNo.Location = new Point(24, 75);
             txtBatchNo.Margin = new Padding(3, 4, 3, 4);
             txtBatchNo.Name = "txtBatchNo";
+            txtBatchNo.ReadOnly = true;
             txtBatchNo.Size = new Size(363, 29);
             txtBatchNo.TabIndex = 8;
             // 

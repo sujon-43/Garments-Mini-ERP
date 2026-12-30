@@ -50,6 +50,10 @@ namespace MINI_ERP_SYSTEM
                 conn.Close();
                 return;
             }
+            string idQuery = "SELECT ISNULL(MAX(BatchNo), 0) + 1 FROM Production";
+            SqlCommand idCmd = new SqlCommand(idQuery, conn);
+
+            BatchNo = idCmd.ExecuteScalar().ToString();
             string quary = "INSERT INTO Production(BatchNo, OrderNo, Stage, Line, QuantityDone, BatchDate) VALUES('" + BatchNo + "','" + OrderNo + "','" + Stage + "','" + Line + "','" + QuantityDone + "','" + BatchDate + "')";
             SqlCommand cmd = new SqlCommand(quary, conn);
             cmd.ExecuteNonQuery();

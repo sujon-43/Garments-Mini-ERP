@@ -55,7 +55,10 @@ TrustServerCertificate=True;");
 
             else if (!System.Text.RegularExpressions.Regex.IsMatch(
                 txtemail.Text.Trim(),
-                @"^[^@\s]+@[^@\s]+\.[^@\s]+$")) ;
+                @"^[^@\s]+@[^@\s]+\.[^@\s]+$"))
+            {
+                lblemailerror.Text = "Please enter valid Email";
+            }
 
             else
                 email = txtemail.Text;
@@ -90,6 +93,11 @@ TrustServerCertificate=True;");
                 MessageBox.Show("Registation Successful");
 
                 Connect();
+                
+                LoginForm   login=new LoginForm();
+                login.Show();
+                
+                
                 //LoginForm login = new LoginForm();
                 //login.ShowDialog();
             }

@@ -472,6 +472,7 @@
             txtPono.Location = new Point(24, 75);
             txtPono.Margin = new Padding(3, 4, 3, 4);
             txtPono.Name = "txtPono";
+            txtPono.ReadOnly = true;
             txtPono.Size = new Size(363, 29);
             txtPono.TabIndex = 8;
             // 

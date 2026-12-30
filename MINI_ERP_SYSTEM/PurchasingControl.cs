@@ -51,8 +51,11 @@ namespace MINI_ERP_SYSTEM
             }
 
             string supplierId = supplierResult.ToString();
+            string idQuery = "SELECT ISNULL(MAX(PoNo), 0) + 1 FROM Purchasing";
+            SqlCommand idCmd = new SqlCommand(idQuery, conn);
 
-            
+            PoNo = idCmd.ExecuteScalar().ToString();
+
             string quary = "Insert into Purchasing(PoNo, Supplier, Item, Quantity, ExpectedDate, Status, SupplierId, ItemCode) values('"
                 + PoNo + "','" + Supplier + "','" + Item + "','" + Quantity + "','"
                 + ExpectedDate + "','" + Status + "','" + supplierId + "','" + itemCode + "')";
@@ -75,7 +78,7 @@ namespace MINI_ERP_SYSTEM
         }
         private void btnSave_Click(object sender, EventArgs e)
         {
-            PoNo = txtPono.Text;
+           
             Supplier = cmbSupplier.Text;
             Item = txtItem.Text;
             Quantity = txtQuantity.Text;
