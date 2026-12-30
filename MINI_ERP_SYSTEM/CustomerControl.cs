@@ -36,18 +36,18 @@ namespace MINI_ERP_SYSTEM
 
         private void Connect()
         {
-            //SqlConnection conn = new SqlConnection(
-            //    @"Data Source=localhost\SQLEXPRESS;
-            //      Initial Catalog=GarmentsERP;
-            //      Integrated Security=True;
-            //      TrustServerCertificate=True;");
-
             SqlConnection conn = new SqlConnection(
-                @"Data Source=192.168.0.191,1433;
+                @"Data Source=localhost\SQLEXPRESS;
                   Initial Catalog=GarmentsERP;
-                  User ID=erpuser;
-                  Password=1234;
+                  Integrated Security=True;
                   TrustServerCertificate=True;");
+
+            //SqlConnection conn = new SqlConnection(
+            //    @"Data Source=192.168.0.191,1433;
+            //      Initial Catalog=GarmentsERP;
+            //      User ID=erpuser;
+            //      Password=1234;
+            //      TrustServerCertificate=True;");
 
             conn.Open();
 
