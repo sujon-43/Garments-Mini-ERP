@@ -133,7 +133,7 @@ namespace MINI_ERP_SYSTEM
         }
         public void LoadDashboard()
         {
-            using (SqlConnection conn = new SqlConnection(@"Data Source=localhost\SQLEXPRESS;Initial Catalog=GarmentsERP;Integrated Security=True;TrustServerCertificate=True;")) 
+            using (SqlConnection conn = new SqlConnection(@"Data Source=localhost\SQLEXPRESS;Initial Catalog=GarmentsERP;Integrated Security=True;TrustServerCertificate=True;"))
             {
                 conn.Open();
                 string query = "SELECT COUNT(*) FROM Employees";
@@ -152,6 +152,12 @@ namespace MINI_ERP_SYSTEM
 
             }
 
+        }
+
+        private void btnDashboard_Click(object sender, EventArgs e)
+        {
+            Dashboard dashboard = new Dashboard();
+            dashboard.Show();
         }
     }
 }

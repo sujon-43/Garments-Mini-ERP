@@ -147,9 +147,10 @@
             pnlSide.Controls.Add(flowNavigation);
             pnlSide.Dock = DockStyle.Left;
             pnlSide.Location = new Point(0, 0);
+            pnlSide.Margin = new Padding(3, 4, 3, 4);
             pnlSide.Name = "pnlSide";
-            pnlSide.Padding = new Padding(12);
-            pnlSide.Size = new Size(201, 902);
+            pnlSide.Padding = new Padding(14, 16, 14, 16);
+            pnlSide.Size = new Size(230, 1055);
             pnlSide.TabIndex = 0;
             // 
             // picLogo
@@ -157,10 +158,10 @@
             picLogo.BackColor = Color.Transparent;
             picLogo.Dock = DockStyle.Top;
             picLogo.Image = (Image)resources.GetObject("picLogo.Image");
-            picLogo.Location = new Point(12, 12);
-            picLogo.Margin = new Padding(10);
+            picLogo.Location = new Point(14, 16);
+            picLogo.Margin = new Padding(11, 13, 11, 13);
             picLogo.Name = "picLogo";
-            picLogo.Size = new Size(177, 70);
+            picLogo.Size = new Size(202, 93);
             picLogo.SizeMode = PictureBoxSizeMode.Zoom;
             picLogo.TabIndex = 0;
             picLogo.TabStop = false;
@@ -184,11 +185,11 @@
             flowNavigation.Controls.Add(btnSettings);
             flowNavigation.Controls.Add(pnlFooter);
             flowNavigation.FlowDirection = FlowDirection.TopDown;
-            flowNavigation.Location = new Point(-11, 82);
+            flowNavigation.Location = new Point(-13, 109);
             flowNavigation.Margin = new Padding(0);
             flowNavigation.Name = "flowNavigation";
-            flowNavigation.Padding = new Padding(5, 10, 5, 10);
-            flowNavigation.Size = new Size(231, 847);
+            flowNavigation.Padding = new Padding(6, 13, 6, 13);
+            flowNavigation.Size = new Size(264, 1129);
             flowNavigation.TabIndex = 0;
             flowNavigation.WrapContents = false;
             flowNavigation.Paint += flowNavigation_Paint;
@@ -198,10 +199,10 @@
             lblWorkspace.BackColor = Color.Transparent;
             lblWorkspace.Font = new Font("Segoe UI", 8.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblWorkspace.ForeColor = Color.FromArgb(130, 156, 146);
-            lblWorkspace.Location = new Point(10, 18);
-            lblWorkspace.Margin = new Padding(5, 8, 0, 2);
+            lblWorkspace.Location = new Point(12, 24);
+            lblWorkspace.Margin = new Padding(6, 11, 0, 3);
             lblWorkspace.Name = "lblWorkspace";
-            lblWorkspace.Size = new Size(100, 23);
+            lblWorkspace.Size = new Size(114, 31);
             lblWorkspace.TabIndex = 0;
             lblWorkspace.Text = "WORKSPACE";
             lblWorkspace.TextAlign = ContentAlignment.MiddleLeft;
@@ -216,25 +217,26 @@
             btnDashboard.FlatStyle = FlatStyle.Flat;
             btnDashboard.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnDashboard.ImageAlign = ContentAlignment.MiddleLeft;
-            btnDashboard.Location = new Point(5, 45);
-            btnDashboard.Margin = new Padding(0, 2, 0, 5);
+            btnDashboard.Location = new Point(6, 61);
+            btnDashboard.Margin = new Padding(0, 3, 0, 7);
             btnDashboard.Name = "btnDashboard";
-            btnDashboard.Size = new Size(220, 44);
+            btnDashboard.Size = new Size(251, 59);
             btnDashboard.TabIndex = 0;
             btnDashboard.Text = "Dashboard";
             btnDashboard.TextAlign = ContentAlignment.MiddleLeft;
             btnDashboard.TextImageRelation = TextImageRelation.ImageBeforeText;
             btnDashboard.UseVisualStyleBackColor = false;
+            btnDashboard.Click += btnDashboard_Click;
             // 
             // lblManagement
             // 
             lblManagement.BackColor = Color.Transparent;
             lblManagement.Font = new Font("Segoe UI", 8.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblManagement.ForeColor = Color.FromArgb(130, 156, 146);
-            lblManagement.Location = new Point(10, 102);
-            lblManagement.Margin = new Padding(5, 8, 0, 2);
+            lblManagement.Location = new Point(12, 138);
+            lblManagement.Margin = new Padding(6, 11, 0, 3);
             lblManagement.Name = "lblManagement";
-            lblManagement.Size = new Size(100, 23);
+            lblManagement.Size = new Size(114, 31);
             lblManagement.TabIndex = 1;
             lblManagement.Text = "MANAGEMENT";
             lblManagement.TextAlign = ContentAlignment.MiddleLeft;
@@ -250,10 +252,11 @@
             btnHR.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnHR.ForeColor = Color.FromArgb(220, 232, 227);
             btnHR.ImageAlign = ContentAlignment.MiddleLeft;
-            btnHR.Location = new Point(8, 130);
+            btnHR.Location = new Point(9, 176);
+            btnHR.Margin = new Padding(3, 4, 3, 4);
             btnHR.Name = "btnHR";
-            btnHR.Padding = new Padding(12, 0, 0, 0);
-            btnHR.Size = new Size(193, 44);
+            btnHR.Padding = new Padding(14, 0, 0, 0);
+            btnHR.Size = new Size(221, 59);
             btnHR.TabIndex = 0;
             btnHR.Text = "HR Management";
             btnHR.TextAlign = ContentAlignment.MiddleLeft;
@@ -267,9 +270,10 @@
             pnlHrSubMenu.Controls.Add(btnAttendance);
             pnlHrSubMenu.Controls.Add(btnDepartment);
             pnlHrSubMenu.Controls.Add(btnEmployee);
-            pnlHrSubMenu.Location = new Point(8, 180);
+            pnlHrSubMenu.Location = new Point(9, 243);
+            pnlHrSubMenu.Margin = new Padding(3, 4, 3, 4);
             pnlHrSubMenu.Name = "pnlHrSubMenu";
-            pnlHrSubMenu.Size = new Size(178, 187);
+            pnlHrSubMenu.Size = new Size(203, 249);
             pnlHrSubMenu.TabIndex = 1;
             pnlHrSubMenu.Visible = false;
             pnlHrSubMenu.Paint += pnlHrSubMenu_Paint;
@@ -284,10 +288,11 @@
             btnPayroll.Font = new Font("Segoe UI", 8.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnPayroll.ForeColor = Color.FromArgb(220, 232, 227);
             btnPayroll.ImageAlign = ContentAlignment.MiddleLeft;
-            btnPayroll.Location = new Point(-6, 140);
+            btnPayroll.Location = new Point(-7, 187);
+            btnPayroll.Margin = new Padding(3, 4, 3, 4);
             btnPayroll.Name = "btnPayroll";
-            btnPayroll.Padding = new Padding(12, 0, 0, 0);
-            btnPayroll.Size = new Size(193, 44);
+            btnPayroll.Padding = new Padding(14, 0, 0, 0);
+            btnPayroll.Size = new Size(221, 59);
             btnPayroll.TabIndex = 5;
             btnPayroll.Text = "Payroll";
             btnPayroll.TextAlign = ContentAlignment.MiddleLeft;
@@ -305,10 +310,11 @@
             btnAttendance.Font = new Font("Segoe UI", 8.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnAttendance.ForeColor = Color.FromArgb(220, 232, 227);
             btnAttendance.ImageAlign = ContentAlignment.MiddleLeft;
-            btnAttendance.Location = new Point(-8, 93);
+            btnAttendance.Location = new Point(-9, 124);
+            btnAttendance.Margin = new Padding(3, 4, 3, 4);
             btnAttendance.Name = "btnAttendance";
-            btnAttendance.Padding = new Padding(12, 0, 0, 0);
-            btnAttendance.Size = new Size(193, 44);
+            btnAttendance.Padding = new Padding(14, 0, 0, 0);
+            btnAttendance.Size = new Size(221, 59);
             btnAttendance.TabIndex = 4;
             btnAttendance.Text = "Attendance";
             btnAttendance.TextAlign = ContentAlignment.MiddleLeft;
@@ -326,10 +332,11 @@
             btnDepartment.Font = new Font("Segoe UI", 8.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnDepartment.ForeColor = Color.FromArgb(220, 232, 227);
             btnDepartment.ImageAlign = ContentAlignment.MiddleLeft;
-            btnDepartment.Location = new Point(-7, 46);
+            btnDepartment.Location = new Point(-8, 61);
+            btnDepartment.Margin = new Padding(3, 4, 3, 4);
             btnDepartment.Name = "btnDepartment";
-            btnDepartment.Padding = new Padding(12, 0, 0, 0);
-            btnDepartment.Size = new Size(193, 44);
+            btnDepartment.Padding = new Padding(14, 0, 0, 0);
+            btnDepartment.Size = new Size(221, 59);
             btnDepartment.TabIndex = 3;
             btnDepartment.Text = "Department";
             btnDepartment.TextAlign = ContentAlignment.MiddleLeft;
@@ -347,10 +354,11 @@
             btnEmployee.Font = new Font("Segoe UI", 8.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnEmployee.ForeColor = Color.FromArgb(220, 232, 227);
             btnEmployee.ImageAlign = ContentAlignment.MiddleLeft;
-            btnEmployee.Location = new Point(-6, 4);
+            btnEmployee.Location = new Point(-7, 5);
+            btnEmployee.Margin = new Padding(3, 4, 3, 4);
             btnEmployee.Name = "btnEmployee";
-            btnEmployee.Padding = new Padding(12, 0, 0, 0);
-            btnEmployee.Size = new Size(193, 44);
+            btnEmployee.Padding = new Padding(14, 0, 0, 0);
+            btnEmployee.Size = new Size(221, 59);
             btnEmployee.TabIndex = 2;
             btnEmployee.Text = "Employee";
             btnEmployee.TextAlign = ContentAlignment.MiddleLeft;
@@ -368,10 +376,11 @@
             btnCustomers.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnCustomers.ForeColor = Color.FromArgb(220, 232, 227);
             btnCustomers.ImageAlign = ContentAlignment.MiddleLeft;
-            btnCustomers.Location = new Point(8, 373);
+            btnCustomers.Location = new Point(9, 500);
+            btnCustomers.Margin = new Padding(3, 4, 3, 4);
             btnCustomers.Name = "btnCustomers";
-            btnCustomers.Padding = new Padding(12, 0, 0, 0);
-            btnCustomers.Size = new Size(193, 44);
+            btnCustomers.Padding = new Padding(14, 0, 0, 0);
+            btnCustomers.Size = new Size(221, 59);
             btnCustomers.TabIndex = 1;
             btnCustomers.Text = "Customers";
             btnCustomers.TextAlign = ContentAlignment.MiddleLeft;
@@ -389,10 +398,11 @@
             btnSuppliers.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnSuppliers.ForeColor = Color.FromArgb(220, 232, 227);
             btnSuppliers.ImageAlign = ContentAlignment.MiddleLeft;
-            btnSuppliers.Location = new Point(8, 423);
+            btnSuppliers.Location = new Point(9, 567);
+            btnSuppliers.Margin = new Padding(3, 4, 3, 4);
             btnSuppliers.Name = "btnSuppliers";
-            btnSuppliers.Padding = new Padding(12, 0, 0, 0);
-            btnSuppliers.Size = new Size(193, 44);
+            btnSuppliers.Padding = new Padding(14, 0, 0, 0);
+            btnSuppliers.Size = new Size(221, 59);
             btnSuppliers.TabIndex = 2;
             btnSuppliers.Text = "Suppliers";
             btnSuppliers.TextAlign = ContentAlignment.MiddleLeft;
@@ -410,10 +420,11 @@
             btnPurchasing.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnPurchasing.ForeColor = Color.FromArgb(220, 232, 227);
             btnPurchasing.ImageAlign = ContentAlignment.MiddleLeft;
-            btnPurchasing.Location = new Point(8, 473);
+            btnPurchasing.Location = new Point(9, 634);
+            btnPurchasing.Margin = new Padding(3, 4, 3, 4);
             btnPurchasing.Name = "btnPurchasing";
-            btnPurchasing.Padding = new Padding(12, 0, 0, 0);
-            btnPurchasing.Size = new Size(193, 44);
+            btnPurchasing.Padding = new Padding(14, 0, 0, 0);
+            btnPurchasing.Size = new Size(221, 59);
             btnPurchasing.TabIndex = 3;
             btnPurchasing.Text = "Purchasing";
             btnPurchasing.TextAlign = ContentAlignment.MiddleLeft;
@@ -431,10 +442,11 @@
             btnOrders.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnOrders.ForeColor = Color.FromArgb(220, 232, 227);
             btnOrders.ImageAlign = ContentAlignment.MiddleLeft;
-            btnOrders.Location = new Point(8, 523);
+            btnOrders.Location = new Point(9, 701);
+            btnOrders.Margin = new Padding(3, 4, 3, 4);
             btnOrders.Name = "btnOrders";
-            btnOrders.Padding = new Padding(12, 0, 0, 0);
-            btnOrders.Size = new Size(193, 44);
+            btnOrders.Padding = new Padding(14, 0, 0, 0);
+            btnOrders.Size = new Size(221, 59);
             btnOrders.TabIndex = 4;
             btnOrders.Text = "Order Processing";
             btnOrders.TextAlign = ContentAlignment.MiddleLeft;
@@ -452,10 +464,11 @@
             btnProduction.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnProduction.ForeColor = Color.FromArgb(220, 232, 227);
             btnProduction.ImageAlign = ContentAlignment.MiddleLeft;
-            btnProduction.Location = new Point(8, 573);
+            btnProduction.Location = new Point(9, 768);
+            btnProduction.Margin = new Padding(3, 4, 3, 4);
             btnProduction.Name = "btnProduction";
-            btnProduction.Padding = new Padding(12, 0, 0, 0);
-            btnProduction.Size = new Size(193, 44);
+            btnProduction.Padding = new Padding(14, 0, 0, 0);
+            btnProduction.Size = new Size(221, 59);
             btnProduction.TabIndex = 5;
             btnProduction.Text = "Production";
             btnProduction.TextAlign = ContentAlignment.MiddleLeft;
@@ -473,10 +486,11 @@
             btnInventory.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnInventory.ForeColor = Color.FromArgb(220, 232, 227);
             btnInventory.ImageAlign = ContentAlignment.MiddleLeft;
-            btnInventory.Location = new Point(8, 623);
+            btnInventory.Location = new Point(9, 835);
+            btnInventory.Margin = new Padding(3, 4, 3, 4);
             btnInventory.Name = "btnInventory";
-            btnInventory.Padding = new Padding(12, 0, 0, 0);
-            btnInventory.Size = new Size(193, 44);
+            btnInventory.Padding = new Padding(14, 0, 0, 0);
+            btnInventory.Size = new Size(221, 59);
             btnInventory.TabIndex = 6;
             btnInventory.Text = "Inventory";
             btnInventory.TextAlign = ContentAlignment.MiddleLeft;
@@ -489,10 +503,10 @@
             lblSystem.BackColor = Color.Transparent;
             lblSystem.Font = new Font("Segoe UI", 8.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblSystem.ForeColor = Color.FromArgb(130, 156, 146);
-            lblSystem.Location = new Point(10, 678);
-            lblSystem.Margin = new Padding(5, 8, 0, 2);
+            lblSystem.Location = new Point(12, 909);
+            lblSystem.Margin = new Padding(6, 11, 0, 3);
             lblSystem.Name = "lblSystem";
-            lblSystem.Size = new Size(100, 23);
+            lblSystem.Size = new Size(114, 31);
             lblSystem.TabIndex = 7;
             lblSystem.Text = "SYSTEM";
             lblSystem.TextAlign = ContentAlignment.MiddleLeft;
@@ -507,10 +521,11 @@
             btnReports.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnReports.ForeColor = Color.FromArgb(220, 232, 227);
             btnReports.ImageAlign = ContentAlignment.MiddleLeft;
-            btnReports.Location = new Point(8, 706);
+            btnReports.Location = new Point(9, 947);
+            btnReports.Margin = new Padding(3, 4, 3, 4);
             btnReports.Name = "btnReports";
-            btnReports.Padding = new Padding(12, 0, 0, 0);
-            btnReports.Size = new Size(193, 44);
+            btnReports.Padding = new Padding(14, 0, 0, 0);
+            btnReports.Size = new Size(221, 59);
             btnReports.TabIndex = 8;
             btnReports.Text = "Reports & Analytics";
             btnReports.TextAlign = ContentAlignment.MiddleLeft;
@@ -527,10 +542,11 @@
             btnSettings.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnSettings.ForeColor = Color.FromArgb(220, 232, 227);
             btnSettings.ImageAlign = ContentAlignment.MiddleLeft;
-            btnSettings.Location = new Point(8, 756);
+            btnSettings.Location = new Point(9, 1014);
+            btnSettings.Margin = new Padding(3, 4, 3, 4);
             btnSettings.Name = "btnSettings";
-            btnSettings.Padding = new Padding(12, 0, 0, 0);
-            btnSettings.Size = new Size(193, 44);
+            btnSettings.Padding = new Padding(14, 0, 0, 0);
+            btnSettings.Size = new Size(221, 59);
             btnSettings.TabIndex = 9;
             btnSettings.Text = "Settings";
             btnSettings.TextAlign = ContentAlignment.MiddleLeft;
@@ -541,9 +557,10 @@
             // 
             pnlFooter.Controls.Add(btnLogout);
             pnlFooter.Dock = DockStyle.Bottom;
-            pnlFooter.Location = new Point(8, 806);
+            pnlFooter.Location = new Point(9, 1081);
+            pnlFooter.Margin = new Padding(3, 4, 3, 4);
             pnlFooter.Name = "pnlFooter";
-            pnlFooter.Size = new Size(214, 137);
+            pnlFooter.Size = new Size(245, 183);
             pnlFooter.TabIndex = 10;
             // 
             // btnLogout
@@ -557,9 +574,10 @@
             btnLogout.ForeColor = Color.FromArgb(220, 232, 227);
             btnLogout.ImageAlign = ContentAlignment.MiddleLeft;
             btnLogout.Location = new Point(0, 0);
+            btnLogout.Margin = new Padding(3, 4, 3, 4);
             btnLogout.Name = "btnLogout";
-            btnLogout.Padding = new Padding(12, 0, 0, 0);
-            btnLogout.Size = new Size(193, 37);
+            btnLogout.Padding = new Padding(14, 0, 0, 0);
+            btnLogout.Size = new Size(221, 49);
             btnLogout.TabIndex = 10;
             btnLogout.Text = "Logout";
             btnLogout.TextAlign = ContentAlignment.MiddleLeft;
@@ -571,9 +589,10 @@
             // 
             pnltop.BackColor = Color.FromArgb(20, 32, 31);
             pnltop.Dock = DockStyle.Top;
-            pnltop.Location = new Point(201, 0);
+            pnltop.Location = new Point(230, 0);
+            pnltop.Margin = new Padding(3, 4, 3, 4);
             pnltop.Name = "pnltop";
-            pnltop.Size = new Size(1295, 82);
+            pnltop.Size = new Size(1480, 109);
             pnltop.TabIndex = 1;
             // 
             // pnlHeader
@@ -581,9 +600,10 @@
             pnlHeader.BackColor = Color.FromArgb(11, 32, 34);
             pnlHeader.Controls.Add(label1);
             pnlHeader.Controls.Add(lblWelcome);
-            pnlHeader.Location = new Point(32, 6);
+            pnlHeader.Location = new Point(37, 8);
+            pnlHeader.Margin = new Padding(3, 4, 3, 4);
             pnlHeader.Name = "pnlHeader";
-            pnlHeader.Size = new Size(900, 80);
+            pnlHeader.Size = new Size(1029, 107);
             pnlHeader.TabIndex = 0;
             // 
             // label1
@@ -591,9 +611,9 @@
             label1.AutoSize = true;
             label1.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label1.ForeColor = Color.FromArgb(167, 185, 190);
-            label1.Location = new Point(17, 45);
+            label1.Location = new Point(19, 60);
             label1.Name = "label1";
-            label1.Size = new Size(279, 17);
+            label1.Size = new Size(364, 23);
             label1.TabIndex = 1;
             label1.Text = "Here's what's happening in your factory today.";
             // 
@@ -602,9 +622,9 @@
             lblWelcome.AutoSize = true;
             lblWelcome.Font = new Font("Segoe UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblWelcome.ForeColor = Color.FromArgb(53, 217, 208);
-            lblWelcome.Location = new Point(17, 10);
+            lblWelcome.Location = new Point(19, 13);
             lblWelcome.Name = "lblWelcome";
-            lblWelcome.Size = new Size(241, 30);
+            lblWelcome.Size = new Size(312, 37);
             lblWelcome.TabIndex = 0;
             lblWelcome.Text = "Welcome Back, Admin!";
             lblWelcome.UseMnemonic = false;
@@ -616,9 +636,10 @@
             flpSummaryCards.Controls.Add(panel3);
             flpSummaryCards.Controls.Add(panel7);
             flpSummaryCards.Controls.Add(panel11);
-            flpSummaryCards.Location = new Point(32, 115);
+            flpSummaryCards.Location = new Point(37, 153);
+            flpSummaryCards.Margin = new Padding(3, 4, 3, 4);
             flpSummaryCards.Name = "flpSummaryCards";
-            flpSummaryCards.Size = new Size(1200, 135);
+            flpSummaryCards.Size = new Size(1371, 180);
             flpSummaryCards.TabIndex = 1;
             flpSummaryCards.WrapContents = false;
             // 
@@ -630,10 +651,10 @@
             pnlEmployeeCard.Controls.Add(lblEmployeeCount);
             pnlEmployeeCard.Controls.Add(pnlEmployeeIcon);
             pnlEmployeeCard.Controls.Add(lblEmployeeTitle);
-            pnlEmployeeCard.Location = new Point(8, 5);
-            pnlEmployeeCard.Margin = new Padding(8, 5, 8, 5);
+            pnlEmployeeCard.Location = new Point(9, 7);
+            pnlEmployeeCard.Margin = new Padding(9, 7, 9, 7);
             pnlEmployeeCard.Name = "pnlEmployeeCard";
-            pnlEmployeeCard.Size = new Size(280, 120);
+            pnlEmployeeCard.Size = new Size(320, 159);
             pnlEmployeeCard.TabIndex = 2;
             // 
             // panel1
@@ -644,18 +665,18 @@
             panel1.Controls.Add(panel2);
             panel1.Controls.Add(label4);
             panel1.Location = new Point(-1, -1);
-            panel1.Margin = new Padding(8, 5, 8, 5);
+            panel1.Margin = new Padding(9, 7, 9, 7);
             panel1.Name = "panel1";
-            panel1.Size = new Size(280, 120);
+            panel1.Size = new Size(320, 159);
             panel1.TabIndex = 4;
             // 
             // label2
             // 
             label2.AutoSize = true;
             label2.Font = new Font("Segoe UI", 24F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label2.Location = new Point(116, 54);
+            label2.Location = new Point(133, 72);
             label2.Name = "label2";
-            label2.Size = new Size(74, 45);
+            label2.Size = new Size(92, 54);
             label2.TabIndex = 2;
             label2.Text = "248";
             // 
@@ -663,9 +684,10 @@
             // 
             panel2.BackColor = Color.FromArgb(8, 127, 112);
             panel2.Controls.Add(label3);
-            panel2.Location = new Point(15, 25);
+            panel2.Location = new Point(17, 33);
+            panel2.Margin = new Padding(3, 4, 3, 4);
             panel2.Name = "panel2";
-            panel2.Size = new Size(55, 55);
+            panel2.Size = new Size(63, 73);
             panel2.TabIndex = 0;
             // 
             // label3
@@ -674,7 +696,7 @@
             label3.Font = new Font("Segoe UI", 21.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label3.Location = new Point(0, 0);
             label3.Name = "label3";
-            label3.Size = new Size(55, 55);
+            label3.Size = new Size(63, 73);
             label3.TabIndex = 0;
             label3.Text = "👥";
             label3.TextAlign = ContentAlignment.MiddleCenter;
@@ -684,9 +706,9 @@
             label4.AutoSize = true;
             label4.Font = new Font("Segoe UI", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label4.ForeColor = Color.FromArgb(184, 209, 206);
-            label4.Location = new Point(96, 25);
+            label4.Location = new Point(110, 33);
             label4.Name = "label4";
-            label4.Size = new Size(118, 20);
+            label4.Size = new Size(147, 25);
             label4.TabIndex = 3;
             label4.Text = "Total Employees";
             // 
@@ -694,9 +716,9 @@
             // 
             lblEmployeeCount.AutoSize = true;
             lblEmployeeCount.Font = new Font("Segoe UI", 24F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblEmployeeCount.Location = new Point(116, 54);
+            lblEmployeeCount.Location = new Point(133, 72);
             lblEmployeeCount.Name = "lblEmployeeCount";
-            lblEmployeeCount.Size = new Size(74, 45);
+            lblEmployeeCount.Size = new Size(92, 54);
             lblEmployeeCount.TabIndex = 2;
             lblEmployeeCount.Text = "248";
             // 
@@ -704,9 +726,10 @@
             // 
             pnlEmployeeIcon.BackColor = Color.FromArgb(8, 127, 112);
             pnlEmployeeIcon.Controls.Add(lblEmployeeIcon);
-            pnlEmployeeIcon.Location = new Point(15, 25);
+            pnlEmployeeIcon.Location = new Point(17, 33);
+            pnlEmployeeIcon.Margin = new Padding(3, 4, 3, 4);
             pnlEmployeeIcon.Name = "pnlEmployeeIcon";
-            pnlEmployeeIcon.Size = new Size(55, 55);
+            pnlEmployeeIcon.Size = new Size(63, 73);
             pnlEmployeeIcon.TabIndex = 0;
             // 
             // lblEmployeeIcon
@@ -715,7 +738,7 @@
             lblEmployeeIcon.Font = new Font("Segoe UI", 21.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             lblEmployeeIcon.Location = new Point(0, 0);
             lblEmployeeIcon.Name = "lblEmployeeIcon";
-            lblEmployeeIcon.Size = new Size(55, 55);
+            lblEmployeeIcon.Size = new Size(63, 73);
             lblEmployeeIcon.TabIndex = 0;
             lblEmployeeIcon.Text = "👥";
             lblEmployeeIcon.TextAlign = ContentAlignment.MiddleCenter;
@@ -725,9 +748,9 @@
             lblEmployeeTitle.AutoSize = true;
             lblEmployeeTitle.Font = new Font("Segoe UI", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             lblEmployeeTitle.ForeColor = Color.FromArgb(184, 209, 206);
-            lblEmployeeTitle.Location = new Point(96, 25);
+            lblEmployeeTitle.Location = new Point(110, 33);
             lblEmployeeTitle.Name = "lblEmployeeTitle";
-            lblEmployeeTitle.Size = new Size(118, 20);
+            lblEmployeeTitle.Size = new Size(147, 25);
             lblEmployeeTitle.TabIndex = 3;
             lblEmployeeTitle.Text = "Total Employees";
             // 
@@ -739,10 +762,10 @@
             panel3.Controls.Add(label8);
             panel3.Controls.Add(panel6);
             panel3.Controls.Add(label10);
-            panel3.Location = new Point(304, 5);
-            panel3.Margin = new Padding(8, 5, 8, 5);
+            panel3.Location = new Point(347, 7);
+            panel3.Margin = new Padding(9, 7, 9, 7);
             panel3.Name = "panel3";
-            panel3.Size = new Size(280, 120);
+            panel3.Size = new Size(320, 159);
             panel3.TabIndex = 5;
             // 
             // pnlOrderCard
@@ -754,26 +777,25 @@
             pnlOrderCard.Controls.Add(panel5);
             pnlOrderCard.Controls.Add(label7);
             pnlOrderCard.Location = new Point(-1, -1);
-            pnlOrderCard.Margin = new Padding(8, 5, 8, 5);
+            pnlOrderCard.Margin = new Padding(9, 7, 9, 7);
             pnlOrderCard.Name = "pnlOrderCard";
-            pnlOrderCard.Size = new Size(280, 120);
+            pnlOrderCard.Size = new Size(320, 159);
             pnlOrderCard.TabIndex = 4;
             // 
             // flowLayoutPanel1
             // 
-            flowLayoutPanel1.Location = new Point(138, 22);
-            flowLayoutPanel1.Margin = new Padding(3, 2, 3, 2);
+            flowLayoutPanel1.Location = new Point(158, 29);
             flowLayoutPanel1.Name = "flowLayoutPanel1";
-            flowLayoutPanel1.Size = new Size(7, 6);
+            flowLayoutPanel1.Size = new Size(8, 8);
             flowLayoutPanel1.TabIndex = 4;
             // 
             // lblorder
             // 
             lblorder.AutoSize = true;
             lblorder.Font = new Font("Segoe UI", 24F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblorder.Location = new Point(100, 54);
+            lblorder.Location = new Point(114, 72);
             lblorder.Name = "lblorder";
-            lblorder.Size = new Size(74, 45);
+            lblorder.Size = new Size(92, 54);
             lblorder.TabIndex = 2;
             lblorder.Text = "126";
             // 
@@ -781,9 +803,10 @@
             // 
             panel5.BackColor = Color.FromArgb(8, 127, 112);
             panel5.Controls.Add(label6);
-            panel5.Location = new Point(15, 25);
+            panel5.Location = new Point(17, 33);
+            panel5.Margin = new Padding(3, 4, 3, 4);
             panel5.Name = "panel5";
-            panel5.Size = new Size(55, 55);
+            panel5.Size = new Size(63, 73);
             panel5.TabIndex = 0;
             // 
             // label6
@@ -793,7 +816,7 @@
             label6.Font = new Font("Segoe UI", 21.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label6.Location = new Point(0, 0);
             label6.Name = "label6";
-            label6.Size = new Size(55, 55);
+            label6.Size = new Size(63, 73);
             label6.TabIndex = 0;
             label6.Text = "\U0001f6d2";
             label6.TextAlign = ContentAlignment.MiddleCenter;
@@ -803,9 +826,9 @@
             label7.AutoSize = true;
             label7.Font = new Font("Segoe UI", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label7.ForeColor = Color.FromArgb(184, 209, 206);
-            label7.Location = new Point(100, 25);
+            label7.Location = new Point(114, 33);
             label7.Name = "label7";
-            label7.Size = new Size(90, 20);
+            label7.Size = new Size(114, 25);
             label7.TabIndex = 3;
             label7.Text = "Total Orders";
             // 
@@ -813,9 +836,9 @@
             // 
             label8.AutoSize = true;
             label8.Font = new Font("Segoe UI", 24F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label8.Location = new Point(116, 54);
+            label8.Location = new Point(133, 72);
             label8.Name = "label8";
-            label8.Size = new Size(74, 45);
+            label8.Size = new Size(92, 54);
             label8.TabIndex = 2;
             label8.Text = "248";
             // 
@@ -823,9 +846,10 @@
             // 
             panel6.BackColor = Color.FromArgb(8, 127, 112);
             panel6.Controls.Add(label9);
-            panel6.Location = new Point(15, 25);
+            panel6.Location = new Point(17, 33);
+            panel6.Margin = new Padding(3, 4, 3, 4);
             panel6.Name = "panel6";
-            panel6.Size = new Size(55, 55);
+            panel6.Size = new Size(63, 73);
             panel6.TabIndex = 0;
             // 
             // label9
@@ -834,7 +858,7 @@
             label9.Font = new Font("Segoe UI", 21.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label9.Location = new Point(0, 0);
             label9.Name = "label9";
-            label9.Size = new Size(55, 55);
+            label9.Size = new Size(63, 73);
             label9.TabIndex = 0;
             label9.Text = "👥";
             label9.TextAlign = ContentAlignment.MiddleCenter;
@@ -844,9 +868,9 @@
             label10.AutoSize = true;
             label10.Font = new Font("Segoe UI", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label10.ForeColor = Color.FromArgb(184, 209, 206);
-            label10.Location = new Point(96, 25);
+            label10.Location = new Point(110, 33);
             label10.Name = "label10";
-            label10.Size = new Size(118, 20);
+            label10.Size = new Size(147, 25);
             label10.TabIndex = 3;
             label10.Text = "Total Employees";
             // 
@@ -858,10 +882,10 @@
             panel7.Controls.Add(label14);
             panel7.Controls.Add(panel10);
             panel7.Controls.Add(label16);
-            panel7.Location = new Point(600, 5);
-            panel7.Margin = new Padding(8, 5, 8, 5);
+            panel7.Location = new Point(685, 7);
+            panel7.Margin = new Padding(9, 7, 9, 7);
             panel7.Name = "panel7";
-            panel7.Size = new Size(280, 120);
+            panel7.Size = new Size(320, 159);
             panel7.TabIndex = 5;
             // 
             // pnlProductionCard
@@ -872,18 +896,18 @@
             pnlProductionCard.Controls.Add(panel9);
             pnlProductionCard.Controls.Add(label13);
             pnlProductionCard.Location = new Point(-1, -1);
-            pnlProductionCard.Margin = new Padding(8, 5, 8, 5);
+            pnlProductionCard.Margin = new Padding(9, 7, 9, 7);
             pnlProductionCard.Name = "pnlProductionCard";
-            pnlProductionCard.Size = new Size(280, 120);
+            pnlProductionCard.Size = new Size(320, 159);
             pnlProductionCard.TabIndex = 4;
             // 
             // pnlproduction
             // 
             pnlproduction.AutoSize = true;
             pnlproduction.Font = new Font("Segoe UI", 24F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            pnlproduction.Location = new Point(116, 54);
+            pnlproduction.Location = new Point(133, 72);
             pnlproduction.Name = "pnlproduction";
-            pnlproduction.Size = new Size(92, 45);
+            pnlproduction.Size = new Size(115, 54);
             pnlproduction.TabIndex = 2;
             pnlproduction.Text = "8450";
             // 
@@ -891,9 +915,10 @@
             // 
             panel9.BackColor = Color.FromArgb(8, 127, 112);
             panel9.Controls.Add(label12);
-            panel9.Location = new Point(15, 25);
+            panel9.Location = new Point(17, 33);
+            panel9.Margin = new Padding(3, 4, 3, 4);
             panel9.Name = "panel9";
-            panel9.Size = new Size(55, 55);
+            panel9.Size = new Size(63, 73);
             panel9.TabIndex = 0;
             // 
             // label12
@@ -903,7 +928,7 @@
             label12.Font = new Font("Segoe UI", 21.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label12.Location = new Point(0, 0);
             label12.Name = "label12";
-            label12.Size = new Size(55, 55);
+            label12.Size = new Size(63, 73);
             label12.TabIndex = 0;
             label12.Text = "🏭";
             label12.TextAlign = ContentAlignment.MiddleCenter;
@@ -913,9 +938,9 @@
             label13.AutoSize = true;
             label13.Font = new Font("Segoe UI", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label13.ForeColor = Color.FromArgb(184, 209, 206);
-            label13.Location = new Point(96, 25);
+            label13.Location = new Point(110, 33);
             label13.Name = "label13";
-            label13.Size = new Size(125, 20);
+            label13.Size = new Size(159, 25);
             label13.TabIndex = 3;
             label13.Text = "\tProduction Today";
             // 
@@ -923,9 +948,9 @@
             // 
             label14.AutoSize = true;
             label14.Font = new Font("Segoe UI", 24F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label14.Location = new Point(116, 54);
+            label14.Location = new Point(133, 72);
             label14.Name = "label14";
-            label14.Size = new Size(74, 45);
+            label14.Size = new Size(92, 54);
             label14.TabIndex = 2;
             label14.Text = "248";
             // 
@@ -933,9 +958,10 @@
             // 
             panel10.BackColor = Color.FromArgb(8, 127, 112);
             panel10.Controls.Add(label15);
-            panel10.Location = new Point(15, 25);
+            panel10.Location = new Point(17, 33);
+            panel10.Margin = new Padding(3, 4, 3, 4);
             panel10.Name = "panel10";
-            panel10.Size = new Size(55, 55);
+            panel10.Size = new Size(63, 73);
             panel10.TabIndex = 0;
             // 
             // label15
@@ -944,7 +970,7 @@
             label15.Font = new Font("Segoe UI", 21.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label15.Location = new Point(0, 0);
             label15.Name = "label15";
-            label15.Size = new Size(55, 55);
+            label15.Size = new Size(63, 73);
             label15.TabIndex = 0;
             label15.Text = "👥";
             label15.TextAlign = ContentAlignment.MiddleCenter;
@@ -954,9 +980,9 @@
             label16.AutoSize = true;
             label16.Font = new Font("Segoe UI", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label16.ForeColor = Color.FromArgb(184, 209, 206);
-            label16.Location = new Point(96, 25);
+            label16.Location = new Point(110, 33);
             label16.Name = "label16";
-            label16.Size = new Size(118, 20);
+            label16.Size = new Size(147, 25);
             label16.TabIndex = 3;
             label16.Text = "Total Employees";
             // 
@@ -968,10 +994,10 @@
             panel11.Controls.Add(label20);
             panel11.Controls.Add(panel14);
             panel11.Controls.Add(label22);
-            panel11.Location = new Point(896, 5);
-            panel11.Margin = new Padding(8, 5, 8, 5);
+            panel11.Location = new Point(1023, 7);
+            panel11.Margin = new Padding(9, 7, 9, 7);
             panel11.Name = "panel11";
-            panel11.Size = new Size(280, 120);
+            panel11.Size = new Size(320, 159);
             panel11.TabIndex = 5;
             // 
             // pnlRevenueCard
@@ -982,18 +1008,18 @@
             pnlRevenueCard.Controls.Add(panel13);
             pnlRevenueCard.Controls.Add(label19);
             pnlRevenueCard.Location = new Point(-1, -1);
-            pnlRevenueCard.Margin = new Padding(8, 5, 8, 5);
+            pnlRevenueCard.Margin = new Padding(9, 7, 9, 7);
             pnlRevenueCard.Name = "pnlRevenueCard";
-            pnlRevenueCard.Size = new Size(280, 120);
+            pnlRevenueCard.Size = new Size(320, 159);
             pnlRevenueCard.TabIndex = 4;
             // 
             // label17
             // 
             label17.AutoSize = true;
             label17.Font = new Font("Segoe UI", 24F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label17.Location = new Point(116, 54);
+            label17.Location = new Point(133, 72);
             label17.Name = "label17";
-            label17.Size = new Size(101, 45);
+            label17.Size = new Size(126, 54);
             label17.TabIndex = 2;
             label17.Text = "$12.5";
             // 
@@ -1001,9 +1027,10 @@
             // 
             panel13.BackColor = Color.FromArgb(8, 127, 112);
             panel13.Controls.Add(label18);
-            panel13.Location = new Point(15, 25);
+            panel13.Location = new Point(17, 33);
+            panel13.Margin = new Padding(3, 4, 3, 4);
             panel13.Name = "panel13";
-            panel13.Size = new Size(55, 55);
+            panel13.Size = new Size(63, 73);
             panel13.TabIndex = 0;
             // 
             // label18
@@ -1013,7 +1040,7 @@
             label18.Font = new Font("Segoe UI", 21.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label18.Location = new Point(0, 0);
             label18.Name = "label18";
-            label18.Size = new Size(55, 55);
+            label18.Size = new Size(63, 73);
             label18.TabIndex = 0;
             label18.Text = "$";
             label18.TextAlign = ContentAlignment.MiddleCenter;
@@ -1023,9 +1050,9 @@
             label19.AutoSize = true;
             label19.Font = new Font("Segoe UI", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label19.ForeColor = Color.FromArgb(184, 209, 206);
-            label19.Location = new Point(96, 25);
+            label19.Location = new Point(110, 33);
             label19.Name = "label19";
-            label19.Size = new Size(102, 20);
+            label19.Size = new Size(128, 25);
             label19.TabIndex = 3;
             label19.Text = "Total Revenue";
             // 
@@ -1033,9 +1060,9 @@
             // 
             label20.AutoSize = true;
             label20.Font = new Font("Segoe UI", 24F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label20.Location = new Point(116, 54);
+            label20.Location = new Point(133, 72);
             label20.Name = "label20";
-            label20.Size = new Size(74, 45);
+            label20.Size = new Size(92, 54);
             label20.TabIndex = 2;
             label20.Text = "248";
             // 
@@ -1043,9 +1070,10 @@
             // 
             panel14.BackColor = Color.FromArgb(8, 127, 112);
             panel14.Controls.Add(label21);
-            panel14.Location = new Point(15, 25);
+            panel14.Location = new Point(17, 33);
+            panel14.Margin = new Padding(3, 4, 3, 4);
             panel14.Name = "panel14";
-            panel14.Size = new Size(55, 55);
+            panel14.Size = new Size(63, 73);
             panel14.TabIndex = 0;
             // 
             // label21
@@ -1054,7 +1082,7 @@
             label21.Font = new Font("Segoe UI", 21.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label21.Location = new Point(0, 0);
             label21.Name = "label21";
-            label21.Size = new Size(55, 55);
+            label21.Size = new Size(63, 73);
             label21.TabIndex = 0;
             label21.Text = "👥";
             label21.TextAlign = ContentAlignment.MiddleCenter;
@@ -1064,9 +1092,9 @@
             label22.AutoSize = true;
             label22.Font = new Font("Segoe UI", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label22.ForeColor = Color.FromArgb(184, 209, 206);
-            label22.Location = new Point(96, 25);
+            label22.Location = new Point(110, 33);
             label22.Name = "label22";
-            label22.Size = new Size(118, 20);
+            label22.Size = new Size(147, 25);
             label22.TabIndex = 3;
             label22.Text = "Total Employees";
             // 
@@ -1076,9 +1104,10 @@
             panelproduction.BorderStyle = BorderStyle.FixedSingle;
             panelproduction.Controls.Add(chartProduction);
             panelproduction.Controls.Add(lblProductionTitle);
-            panelproduction.Location = new Point(32, 273);
+            panelproduction.Location = new Point(37, 364);
+            panelproduction.Margin = new Padding(3, 4, 3, 4);
             panelproduction.Name = "panelproduction";
-            panelproduction.Size = new Size(1200, 220);
+            panelproduction.Size = new Size(1371, 293);
             panelproduction.TabIndex = 2;
             // 
             // chartProduction
@@ -1092,7 +1121,8 @@
             chartProduction.ChartAreas.Add(chartArea1);
             legend1.Name = "Legend1";
             chartProduction.Legends.Add(legend1);
-            chartProduction.Location = new Point(21, 50);
+            chartProduction.Location = new Point(24, 67);
+            chartProduction.Margin = new Padding(3, 4, 3, 4);
             chartProduction.Name = "chartProduction";
             chartProduction.Palette = System.Windows.Forms.DataVisualization.Charting.ChartColorPalette.None;
             series1.ChartArea = "ChartArea1";
@@ -1101,16 +1131,16 @@
             series1.Name = "Series1";
             series1.YValuesPerPoint = 2;
             chartProduction.Series.Add(series1);
-            chartProduction.Size = new Size(1150, 150);
+            chartProduction.Size = new Size(1314, 200);
             chartProduction.TabIndex = 4;
             // 
             // lblProductionTitle
             // 
             lblProductionTitle.AutoSize = true;
             lblProductionTitle.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblProductionTitle.Location = new Point(15, 15);
+            lblProductionTitle.Location = new Point(17, 20);
             lblProductionTitle.Name = "lblProductionTitle";
-            lblProductionTitle.Size = new Size(236, 21);
+            lblProductionTitle.Size = new Size(292, 28);
             lblProductionTitle.TabIndex = 3;
             lblProductionTitle.Text = "Production Trend (This Week)";
             // 
@@ -1119,18 +1149,19 @@
             pnlRecentOrders.BackColor = Color.FromArgb(16, 37, 40);
             pnlRecentOrders.BorderStyle = BorderStyle.FixedSingle;
             pnlRecentOrders.Controls.Add(lblRecentOrdersTitle);
-            pnlRecentOrders.Location = new Point(35, 525);
+            pnlRecentOrders.Location = new Point(40, 700);
+            pnlRecentOrders.Margin = new Padding(3, 4, 3, 4);
             pnlRecentOrders.Name = "pnlRecentOrders";
-            pnlRecentOrders.Size = new Size(730, 230);
+            pnlRecentOrders.Size = new Size(834, 306);
             pnlRecentOrders.TabIndex = 3;
             // 
             // lblRecentOrdersTitle
             // 
             lblRecentOrdersTitle.AutoSize = true;
             lblRecentOrdersTitle.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblRecentOrdersTitle.Location = new Point(13, 23);
+            lblRecentOrdersTitle.Location = new Point(15, 31);
             lblRecentOrdersTitle.Name = "lblRecentOrdersTitle";
-            lblRecentOrdersTitle.Size = new Size(116, 21);
+            lblRecentOrdersTitle.Size = new Size(146, 28);
             lblRecentOrdersTitle.TabIndex = 0;
             lblRecentOrdersTitle.Text = "Recent Orders";
             // 
@@ -1139,18 +1170,19 @@
             pnlQuickActions.BackColor = Color.FromArgb(16, 37, 40);
             pnlQuickActions.BorderStyle = BorderStyle.FixedSingle;
             pnlQuickActions.Controls.Add(lblQuickActionsTitle);
-            pnlQuickActions.Location = new Point(797, 525);
+            pnlQuickActions.Location = new Point(911, 700);
+            pnlQuickActions.Margin = new Padding(3, 4, 3, 4);
             pnlQuickActions.Name = "pnlQuickActions";
-            pnlQuickActions.Size = new Size(435, 230);
+            pnlQuickActions.Size = new Size(497, 306);
             pnlQuickActions.TabIndex = 4;
             // 
             // lblQuickActionsTitle
             // 
             lblQuickActionsTitle.AutoSize = true;
             lblQuickActionsTitle.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblQuickActionsTitle.Location = new Point(22, 22);
+            lblQuickActionsTitle.Location = new Point(25, 29);
             lblQuickActionsTitle.Name = "lblQuickActionsTitle";
-            lblQuickActionsTitle.Size = new Size(167, 21);
+            lblQuickActionsTitle.Size = new Size(212, 28);
             lblQuickActionsTitle.TabIndex = 1;
             lblQuickActionsTitle.Text = "Quick Actions & Alerts";
             // 
@@ -1162,22 +1194,24 @@
             pnlContent.Controls.Add(flpSummaryCards);
             pnlContent.Controls.Add(pnlHeader);
             pnlContent.Dock = DockStyle.Fill;
-            pnlContent.Location = new Point(201, 82);
+            pnlContent.Location = new Point(230, 109);
+            pnlContent.Margin = new Padding(3, 4, 3, 4);
             pnlContent.Name = "pnlContent";
-            pnlContent.Size = new Size(1295, 820);
+            pnlContent.Size = new Size(1480, 946);
             pnlContent.TabIndex = 1;
             // 
             // Dashboard
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.FromArgb(16, 25, 24);
-            ClientSize = new Size(1496, 902);
+            ClientSize = new Size(1710, 1055);
             Controls.Add(pnlContent);
             Controls.Add(pnltop);
             Controls.Add(pnlSide);
             ForeColor = Color.White;
-            MinimumSize = new Size(1200, 698);
+            Margin = new Padding(3, 4, 3, 4);
+            MinimumSize = new Size(1369, 915);
             Name = "Dashboard";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "GarmentsPro ERP";
