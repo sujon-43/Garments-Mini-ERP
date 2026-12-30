@@ -20,24 +20,43 @@ namespace MINI_ERP_SYSTEM
         }
         private void LoadEmployees()
         {
-            //SqlConnection conn = new SqlConnection(@"Data Source=localhost\SQLEXPRESS;Initial Catalog=GarmentsERP;Integrated Security=True;TrustServerCertificate=True;");
             SqlConnection conn = new SqlConnection(
                 @"Data Source=192.168.0.191,1433;
-      Initial Catalog=GarmentsERP;
-      User ID=erpuser;
-      Password=1234;
-      TrustServerCertificate=True;");
+        Initial Catalog=GarmentsERP;
+        User ID=erpuser;
+        Password=1234;
+        TrustServerCertificate=True;");
 
             conn.Open();
+
+            
+            string totalQuery = "SELECT COUNT(*) FROM Employees";
+            SqlCommand totalCmd = new SqlCommand(totalQuery, conn);
+            lbltotal.Text = totalCmd.ExecuteScalar().ToString();
+
+            
+            string activeQuery = "SELECT COUNT(*) FROM Employees WHERE Status = 'Active'";
+            SqlCommand activeCmd = new SqlCommand(activeQuery, conn);
+            lblActiveCount.Text = activeCmd.ExecuteScalar().ToString();
+
+            
+            string inactiveQuery = "SELECT COUNT(*) FROM Employees WHERE Status = 'Inactive'";
+            SqlCommand inactiveCmd = new SqlCommand(inactiveQuery, conn);
+            lblInactiveInfo.Text = inactiveCmd.ExecuteScalar().ToString();
+
+            
             string query = @"SELECT E.EmployeeID, E.EmployeeName, E.Email, E.Phone,
-                        E.Gender, D.DepartmentName AS Department, E.JoiningDate,
-                        E.Salary, E.Designation, E.Status
-                 FROM Employees E
-                 LEFT JOIN Departments D
-                 ON E.DepartmentID = D.DepartmentID";
+                     E.Gender, D.DepartmentName AS Department, E.JoiningDate,
+                     E.Salary, E.Designation, E.Status
+                     FROM Employees E
+                     LEFT JOIN Departments D
+                     ON E.DepartmentID = D.DepartmentID";
+
             SqlCommand cmd = new SqlCommand(query, conn);
             SqlDataReader reader = cmd.ExecuteReader();
+
             dgvEmployees.Rows.Clear();
+
             while (reader.Read())
             {
                 dgvEmployees.Rows.Add(
@@ -49,13 +68,15 @@ namespace MINI_ERP_SYSTEM
                     reader["Designation"]
                 );
             }
+
+            reader.Close();
             conn.Close();
         }
 
         private void InitializeComponent()
         {
-            DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle3 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle4 = new DataGridViewCellStyle();
             pnlEmployeeHeader = new Panel();
             lblEmployeeSubtitle = new Label();
             lblEmployeeTitle = new Label();
@@ -71,7 +92,7 @@ namespace MINI_ERP_SYSTEM
             label5 = new Label();
             lblActiveTitle = new Label();
             pnlTotalEmployees = new Panel();
-            label2 = new Label();
+            lbltotal = new Label();
             panel2 = new Panel();
             label3 = new Label();
             label4 = new Label();
@@ -260,7 +281,7 @@ namespace MINI_ERP_SYSTEM
             // pnlTotalEmployees
             // 
             pnlTotalEmployees.BackColor = Color.FromArgb(16, 59, 54);
-            pnlTotalEmployees.Controls.Add(label2);
+            pnlTotalEmployees.Controls.Add(lbltotal);
             pnlTotalEmployees.Controls.Add(panel2);
             pnlTotalEmployees.Controls.Add(label4);
             pnlTotalEmployees.Location = new Point(3, 14);
@@ -268,17 +289,17 @@ namespace MINI_ERP_SYSTEM
             pnlTotalEmployees.Size = new Size(305, 120);
             pnlTotalEmployees.TabIndex = 2;
             // 
-            // label2
+            // lbltotal
             // 
-            label2.AutoSize = true;
-            label2.BackColor = Color.Transparent;
-            label2.Font = new Font("Segoe UI", 24F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label2.ForeColor = SystemColors.ButtonHighlight;
-            label2.Location = new Point(142, 52);
-            label2.Name = "label2";
-            label2.Size = new Size(92, 54);
-            label2.TabIndex = 5;
-            label2.Text = "248";
+            lbltotal.AutoSize = true;
+            lbltotal.BackColor = Color.Transparent;
+            lbltotal.Font = new Font("Segoe UI", 24F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lbltotal.ForeColor = SystemColors.ButtonHighlight;
+            lbltotal.Location = new Point(142, 52);
+            lbltotal.Name = "lbltotal";
+            lbltotal.Size = new Size(92, 54);
+            lbltotal.TabIndex = 5;
+            lbltotal.Text = "248";
             // 
             // panel2
             // 
@@ -369,24 +390,24 @@ namespace MINI_ERP_SYSTEM
             dgvEmployees.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             dgvEmployees.BackgroundColor = Color.FromArgb(16, 37, 40);
             dgvEmployees.BorderStyle = BorderStyle.None;
-            dataGridViewCellStyle1.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle1.BackColor = Color.FromArgb(23, 98, 78);
-            dataGridViewCellStyle1.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            dataGridViewCellStyle1.ForeColor = Color.White;
-            dataGridViewCellStyle1.SelectionBackColor = SystemColors.Highlight;
-            dataGridViewCellStyle1.SelectionForeColor = SystemColors.HighlightText;
-            dataGridViewCellStyle1.WrapMode = DataGridViewTriState.True;
-            dgvEmployees.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
+            dataGridViewCellStyle3.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle3.BackColor = Color.FromArgb(23, 98, 78);
+            dataGridViewCellStyle3.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            dataGridViewCellStyle3.ForeColor = Color.White;
+            dataGridViewCellStyle3.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle3.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle3.WrapMode = DataGridViewTriState.True;
+            dgvEmployees.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle3;
             dgvEmployees.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dgvEmployees.Columns.AddRange(new DataGridViewColumn[] { colEmpID, colEmpName, colDepartment, colPhone, colStatus, colDesignation });
-            dataGridViewCellStyle2.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle2.BackColor = Color.FromArgb(16, 37, 40);
-            dataGridViewCellStyle2.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            dataGridViewCellStyle2.ForeColor = Color.White;
-            dataGridViewCellStyle2.SelectionBackColor = Color.FromArgb(23, 98, 78);
-            dataGridViewCellStyle2.SelectionForeColor = Color.White;
-            dataGridViewCellStyle2.WrapMode = DataGridViewTriState.False;
-            dgvEmployees.DefaultCellStyle = dataGridViewCellStyle2;
+            dataGridViewCellStyle4.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle4.BackColor = Color.FromArgb(16, 37, 40);
+            dataGridViewCellStyle4.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            dataGridViewCellStyle4.ForeColor = Color.White;
+            dataGridViewCellStyle4.SelectionBackColor = Color.FromArgb(23, 98, 78);
+            dataGridViewCellStyle4.SelectionForeColor = Color.White;
+            dataGridViewCellStyle4.WrapMode = DataGridViewTriState.False;
+            dgvEmployees.DefaultCellStyle = dataGridViewCellStyle4;
             dgvEmployees.EnableHeadersVisualStyles = false;
             dgvEmployees.GridColor = Color.FromArgb(49, 80, 75);
             dgvEmployees.Location = new Point(0, 58);
@@ -456,7 +477,7 @@ namespace MINI_ERP_SYSTEM
             Controls.Add(pnlEmployeeCards);
             Controls.Add(pnlEmployeeHeader);
             Name = "EmployeeControl";
-            Size = new Size(1602, 743);
+            Size = new Size(1581, 722);
             pnlEmployeeHeader.ResumeLayout(false);
             pnlEmployeeHeader.PerformLayout();
             pnlEmployeeCards.ResumeLayout(false);

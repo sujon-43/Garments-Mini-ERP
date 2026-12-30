@@ -41,6 +41,7 @@ namespace MINI_ERP_SYSTEM
             PaymentTerms = txtPaymentterm.Text;
             Address = txtAddress.Text;
             Connect();
+            LoadSupplier();
         }
         private void LoadSupplier()
         {

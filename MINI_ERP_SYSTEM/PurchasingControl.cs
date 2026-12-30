@@ -67,7 +67,7 @@ namespace MINI_ERP_SYSTEM
 
                 MessageBox.Show("Inventory Stock Updated");
             }
-            MessageBox.Show("Information added succesfully");
+            
 
             LoadPurchasing();
 
@@ -83,6 +83,7 @@ namespace MINI_ERP_SYSTEM
             Status = cmbStatus.Text;
            
             Connect();
+            LoadPurchasing();
         }
         private void LoadPurchasing()
         {

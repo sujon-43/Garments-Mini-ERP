@@ -28,7 +28,7 @@
         private Panel pnlTotalEmployees;
         private Panel pnlInactiveEmployees;
         private Panel pnlActiveEmployees;
-        private Label label2;
+        private Label lbltotal;
         private Panel panel2;
         private Label label3;
         private Label label4;

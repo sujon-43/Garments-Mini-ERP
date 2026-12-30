@@ -101,6 +101,7 @@ namespace MINI_ERP_SYSTEM
             BatchDate = dtpBatchDate.Value.ToString("yyyy-MM-dd");
 
             Connect();
+            LoadProduction();
         }
     }
 }

@@ -17,7 +17,9 @@ namespace MINI_ERP_SYSTEM
         {
             InitializeComponent();
             LoadInventory();
-            
+            LoadStockSummary();
+
+
         }
         public void Connect()
         {
@@ -39,6 +41,7 @@ namespace MINI_ERP_SYSTEM
             Quantity = txtQuantity.Text;
             ReorderLevel = txtReorderLevel.Text;
             Connect();
+            LoadInventory();
         }
 
         private void btnClear_Click(object sender, EventArgs e)
@@ -71,6 +74,25 @@ namespace MINI_ERP_SYSTEM
                 );
             }
             reader.Close();
+            conn.Close();
+        }
+        public void LoadStockSummary()
+        {
+            SqlConnection conn = new SqlConnection(@"Data Source=localhost\SQLEXPRESS;Initial Catalog=GarmentsERP;Integrated Security=True;TrustServerCertificate=True;");
+            conn.Open();
+
+            string query = "SELECT COUNT(*) FROM Inventory";
+            SqlCommand cmd = new SqlCommand(query, conn);
+            lblTotal.Text = cmd.ExecuteScalar().ToString();
+
+            string query2 = "SELECT COUNT(*) FROM Inventory WHERE Quantity > 0 AND Quantity <= ReorderLevel";
+            SqlCommand cmd2 = new SqlCommand(query2, conn);
+            lblLowStock.Text = cmd2.ExecuteScalar().ToString();
+
+            string query3 = "SELECT COUNT(*) FROM Inventory WHERE Quantity = 0";
+            SqlCommand cmd3 = new SqlCommand(query3, conn);
+            lblOFStock.Text = cmd3.ExecuteScalar().ToString();
+
             conn.Close();
         }
     }
